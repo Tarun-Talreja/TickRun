@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-30T20:49:32Z",
+  "generated_at": "2026-11-30T21:04:48Z",
   "checked": 65,
   "flagged": 2,
   "quality": {
+    "ADP": {
+      "ok": true,
+      "flags": []
+    },
     "AMD": {
       "ok": true,
       "flags": []
     },
     "AAPL": {
-      "ok": true,
-      "flags": []
-    },
-    "ADP": {
       "ok": true,
       "flags": []
     },
@@ -27,14 +27,6 @@
       "ok": true,
       "flags": []
     },
-    "BWXT": {
-      "ok": true,
-      "flags": []
-    },
-    "AVGO": {
-      "ok": true,
-      "flags": []
-    },
     "ASML": {
       "ok": false,
       "flags": [
@@ -43,6 +35,14 @@
           "msg": "Reports in EUR; figures converted to USD at 1.0886. Trailing P/E may mix currencies \u2014 verify against filings"
         }
       ]
+    },
+    "AVGO": {
+      "ok": true,
+      "flags": []
+    },
+    "BWXT": {
+      "ok": true,
+      "flags": []
     },
     "CEG": {
       "ok": true,
@@ -56,11 +56,11 @@
       "ok": true,
       "flags": []
     },
-    "CMCSA": {
+    "COHR": {
       "ok": true,
       "flags": []
     },
-    "COHR": {
+    "CMCSA": {
       "ok": true,
       "flags": []
     },
@@ -108,19 +108,7 @@
       "ok": true,
       "flags": []
     },
-    "GOOGL": {
-      "ok": true,
-      "flags": []
-    },
     "GIS": {
-      "ok": true,
-      "flags": []
-    },
-    "INVH": {
-      "ok": true,
-      "flags": []
-    },
-    "ISRG": {
       "ok": true,
       "flags": []
     },
@@ -128,7 +116,19 @@
       "ok": true,
       "flags": []
     },
+    "GOOGL": {
+      "ok": true,
+      "flags": []
+    },
+    "INVH": {
+      "ok": true,
+      "flags": []
+    },
     "LITE": {
+      "ok": true,
+      "flags": []
+    },
+    "ISRG": {
       "ok": true,
       "flags": []
     },
@@ -152,15 +152,15 @@
       "ok": true,
       "flags": []
     },
+    "MRVL": {
+      "ok": true,
+      "flags": []
+    },
     "MKTX": {
       "ok": true,
       "flags": []
     },
     "MSFT": {
-      "ok": true,
-      "flags": []
-    },
-    "MRVL": {
       "ok": true,
       "flags": []
     },
@@ -188,15 +188,11 @@
       "ok": true,
       "flags": []
     },
-    "PAYX": {
-      "ok": true,
-      "flags": []
-    },
     "OKLO": {
       "ok": true,
       "flags": []
     },
-    "PODD": {
+    "PAYX": {
       "ok": true,
       "flags": []
     },
@@ -205,6 +201,10 @@
       "flags": []
     },
     "QQQ": {
+      "ok": true,
+      "flags": []
+    },
+    "PODD": {
       "ok": true,
       "flags": []
     },
@@ -232,10 +232,6 @@
       "ok": true,
       "flags": []
     },
-    "TW": {
-      "ok": true,
-      "flags": []
-    },
     "TSM": {
       "ok": false,
       "flags": [
@@ -244,6 +240,10 @@
           "msg": "Reports in TWD; figures converted to USD at 0.0304. Trailing P/E may mix currencies \u2014 verify against filings"
         }
       ]
+    },
+    "TW": {
+      "ok": true,
+      "flags": []
     },
     "UNH": {
       "ok": true,
@@ -265,11 +265,11 @@
       "ok": true,
       "flags": []
     },
-    "ZBH": {
+    "^TNX": {
       "ok": true,
       "flags": []
     },
-    "^TNX": {
+    "ZBH": {
       "ok": true,
       "flags": []
     }
