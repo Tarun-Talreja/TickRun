@@ -1,12 +1,8 @@
 {
-  "generated_at": "2026-12-01T15:33:37Z",
+  "generated_at": "2026-12-01T15:48:52Z",
   "checked": 65,
   "flagged": 2,
   "quality": {
-    "ADP": {
-      "ok": true,
-      "flags": []
-    },
     "AMD": {
       "ok": true,
       "flags": []
@@ -15,15 +11,19 @@
       "ok": true,
       "flags": []
     },
+    "ADP": {
+      "ok": true,
+      "flags": []
+    },
     "AMZN": {
       "ok": true,
       "flags": []
     },
-    "ANT": {
+    "APP": {
       "ok": true,
       "flags": []
     },
-    "APP": {
+    "ANT": {
       "ok": true,
       "flags": []
     },
@@ -36,7 +36,7 @@
       "flags": [
         {
           "level": "low",
-          "msg": "Reports in EUR; figures converted to USD at 1.0871. Trailing P/E may mix currencies \u2014 verify against filings"
+          "msg": "Reports in EUR; figures converted to USD at 1.0878. Trailing P/E may mix currencies \u2014 verify against filings"
         }
       ]
     },
@@ -48,11 +48,11 @@
       "ok": true,
       "flags": []
     },
-    "CEG": {
+    "CLS": {
       "ok": true,
       "flags": []
     },
-    "CLS": {
+    "CEG": {
       "ok": true,
       "flags": []
     },
@@ -68,11 +68,11 @@
       "ok": true,
       "flags": []
     },
-    "CRDO": {
+    "DECK": {
       "ok": true,
       "flags": []
     },
-    "DECK": {
+    "CRDO": {
       "ok": true,
       "flags": []
     },
@@ -92,11 +92,11 @@
       "ok": true,
       "flags": []
     },
-    "FIX": {
+    "FLUT": {
       "ok": true,
       "flags": []
     },
-    "FLUT": {
+    "FIX": {
       "ok": true,
       "flags": []
     },
@@ -108,19 +108,11 @@
       "ok": true,
       "flags": []
     },
-    "GIS": {
-      "ok": true,
-      "flags": []
-    },
-    "IBM": {
-      "ok": true,
-      "flags": []
-    },
     "GOOGL": {
       "ok": true,
       "flags": []
     },
-    "INVH": {
+    "GIS": {
       "ok": true,
       "flags": []
     },
@@ -128,7 +120,11 @@
       "ok": true,
       "flags": []
     },
-    "LLY": {
+    "INVH": {
+      "ok": true,
+      "flags": []
+    },
+    "IBM": {
       "ok": true,
       "flags": []
     },
@@ -137,6 +133,10 @@
       "flags": []
     },
     "LMB": {
+      "ok": true,
+      "flags": []
+    },
+    "LLY": {
       "ok": true,
       "flags": []
     },
@@ -172,6 +172,10 @@
       "ok": true,
       "flags": []
     },
+    "NFLX": {
+      "ok": true,
+      "flags": []
+    },
     "NOW": {
       "ok": true,
       "flags": []
@@ -197,10 +201,6 @@
       "flags": []
     },
     "POWL": {
-      "ok": true,
-      "flags": []
-    },
-    "NFLX": {
       "ok": true,
       "flags": []
     },
@@ -232,10 +232,6 @@
       "ok": true,
       "flags": []
     },
-    "TW": {
-      "ok": true,
-      "flags": []
-    },
     "TSM": {
       "ok": false,
       "flags": [
@@ -245,7 +241,7 @@
         }
       ]
     },
-    "V": {
+    "TW": {
       "ok": true,
       "flags": []
     },
@@ -253,15 +249,19 @@
       "ok": true,
       "flags": []
     },
+    "V": {
+      "ok": true,
+      "flags": []
+    },
     "VRT": {
       "ok": true,
       "flags": []
     },
-    "VTI": {
+    "VST": {
       "ok": true,
       "flags": []
     },
-    "VST": {
+    "VTI": {
       "ok": true,
       "flags": []
     },
