@@ -1,8 +1,12 @@
 {
-  "generated_at": "2026-12-01T17:48:44Z",
+  "generated_at": "2026-12-01T18:04:13Z",
   "checked": 65,
   "flagged": 2,
   "quality": {
+    "AMD": {
+      "ok": true,
+      "flags": []
+    },
     "AAPL": {
       "ok": true,
       "flags": []
@@ -11,7 +15,7 @@
       "ok": true,
       "flags": []
     },
-    "AMD": {
+    "AMZN": {
       "ok": true,
       "flags": []
     },
@@ -19,15 +23,7 @@
       "ok": true,
       "flags": []
     },
-    "AMZN": {
-      "ok": true,
-      "flags": []
-    },
     "APP": {
-      "ok": true,
-      "flags": []
-    },
-    "AVGO": {
       "ok": true,
       "flags": []
     },
@@ -40,11 +36,11 @@
         }
       ]
     },
-    "BWXT": {
+    "AVGO": {
       "ok": true,
       "flags": []
     },
-    "CBRS": {
+    "BWXT": {
       "ok": true,
       "flags": []
     },
@@ -53,6 +49,10 @@
       "flags": []
     },
     "CLS": {
+      "ok": true,
+      "flags": []
+    },
+    "CBRS": {
       "ok": true,
       "flags": []
     },
@@ -92,11 +92,11 @@
       "ok": true,
       "flags": []
     },
-    "FLUT": {
+    "FIX": {
       "ok": true,
       "flags": []
     },
-    "FIX": {
+    "FLUT": {
       "ok": true,
       "flags": []
     },
@@ -152,10 +152,6 @@
       "ok": true,
       "flags": []
     },
-    "MSFT": {
-      "ok": true,
-      "flags": []
-    },
     "MKTX": {
       "ok": true,
       "flags": []
@@ -164,15 +160,19 @@
       "ok": true,
       "flags": []
     },
+    "MSFT": {
+      "ok": true,
+      "flags": []
+    },
+    "MU": {
+      "ok": true,
+      "flags": []
+    },
     "NBIS": {
       "ok": true,
       "flags": []
     },
     "NFLX": {
-      "ok": true,
-      "flags": []
-    },
-    "MU": {
       "ok": true,
       "flags": []
     },
@@ -188,6 +188,10 @@
       "ok": true,
       "flags": []
     },
+    "OKLO": {
+      "ok": true,
+      "flags": []
+    },
     "PAYX": {
       "ok": true,
       "flags": []
@@ -196,7 +200,7 @@
       "ok": true,
       "flags": []
     },
-    "OKLO": {
+    "POWL": {
       "ok": true,
       "flags": []
     },
@@ -208,7 +212,7 @@
       "ok": true,
       "flags": []
     },
-    "POWL": {
+    "SPY": {
       "ok": true,
       "flags": []
     },
@@ -217,10 +221,6 @@
       "flags": []
     },
     "STZ": {
-      "ok": true,
-      "flags": []
-    },
-    "SPY": {
       "ok": true,
       "flags": []
     },
