@@ -22,11 +22,14 @@
    "failures": []
   },
   "2026-12-01": {
-   "runs": 26,
-   "failed_runs": 2,
-   "claims": 18,
-   "checked_at": "2026-12-01T20:49:34Z",
-   "failures": []
+   "runs": 27,
+   "failed_runs": 3,
+   "claims": 16,
+   "checked_at": "2026-12-01T21:04:44Z",
+   "failures": [
+    "CRDO reports Tue Dec 1 but isn't in the earnings list",
+    "MRVL reports Tue Dec 1 but isn't in the earnings list"
+   ]
   }
  }
 }
