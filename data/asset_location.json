@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T21:04:43Z",
+  "generated_at": "2026-12-01T22:04:48Z",
   "rules": {
     "roth": "Highest-growth convictions, REITs, and high-yield payers \u2014 shelter what is taxed hardest.",
     "taxable": "Broad-market index ETFs and anything you may need before 59.5.",
     "high_yield_threshold_pct": 3.0
   },
   "counts": {
-    "roth": 56,
+    "roth": 55,
     "taxable": 2
   },
   "roth": [
@@ -101,16 +101,6 @@
       "reason": "Highest-conviction growth pick (28% revenue growth) \u2014 the names most likely to compound hardest belong where the gain is never taxed."
     },
     {
-      "ticker": "FIX",
-      "name": "Comfort Systems USA, Inc.",
-      "theme": "uncategorized",
-      "verdict": "RESEARCH-WORTHY",
-      "div_yield_pct": 0.33,
-      "account": "ROTH",
-      "priority": "high",
-      "reason": "Highest-conviction growth pick (54% revenue growth) \u2014 the names most likely to compound hardest belong where the gain is never taxed."
-    },
-    {
       "ticker": "GEV",
       "name": "GE Vernova Inc.",
       "theme": "power_grid",
@@ -135,7 +125,7 @@
       "name": "INVH",
       "theme": "real_estate",
       "verdict": "WATCHLIST",
-      "div_yield_pct": 4.35,
+      "div_yield_pct": 4.34,
       "account": "ROTH",
       "priority": "high",
       "reason": "REIT \u2014 distributions are largely non-qualified and taxed as ordinary income, making this the most tax-inefficient asset class you hold. Sheltering it is worth more than sheltering an equivalent amount of growth stock."
@@ -171,6 +161,16 @@
       "reason": "Highest-conviction growth pick (36% revenue growth) \u2014 the names most likely to compound hardest belong where the gain is never taxed."
     },
     {
+      "ticker": "NVT",
+      "name": "nVent Electric plc",
+      "theme": "power_grid",
+      "verdict": "RESEARCH-WORTHY",
+      "div_yield_pct": 0.71,
+      "account": "ROTH",
+      "priority": "high",
+      "reason": "Highest-conviction growth pick (44% revenue growth) \u2014 the names most likely to compound hardest belong where the gain is never taxed."
+    },
+    {
       "ticker": "PAYX",
       "name": "PAYX",
       "theme": "quality_compounder",
@@ -189,6 +189,16 @@
       "account": "ROTH",
       "priority": "high",
       "reason": "Highest-conviction growth pick (33% revenue growth) \u2014 the names most likely to compound hardest belong where the gain is never taxed."
+    },
+    {
+      "ticker": "RDDT",
+      "name": "Reddit, Inc.",
+      "theme": "platform_network",
+      "verdict": "RESEARCH-WORTHY",
+      "div_yield_pct": null,
+      "account": "ROTH",
+      "priority": "high",
+      "reason": "Highest-conviction growth pick (53% revenue growth) \u2014 the names most likely to compound hardest belong where the gain is never taxed."
     },
     {
       "ticker": "STZ",
@@ -351,6 +361,16 @@
       "reason": "Individual stock held for long-term gains \u2014 capital gains and any dividends go untaxed in the Roth. Default for single-name picks."
     },
     {
+      "ticker": "FIX",
+      "name": "Comfort Systems USA, Inc.",
+      "theme": "uncategorized",
+      "verdict": "WATCHLIST",
+      "div_yield_pct": 0.33,
+      "account": "ROTH",
+      "priority": "medium",
+      "reason": "Individual stock held for long-term gains \u2014 capital gains and any dividends go untaxed in the Roth. Default for single-name picks."
+    },
+    {
       "ticker": "GEHC",
       "name": "GEHC",
       "theme": "healthcare_innovation",
@@ -376,16 +396,6 @@
       "theme": "mega_cap_ai",
       "verdict": "WATCHLIST",
       "div_yield_pct": 2.74,
-      "account": "ROTH",
-      "priority": "medium",
-      "reason": "Individual stock held for long-term gains \u2014 capital gains and any dividends go untaxed in the Roth. Default for single-name picks."
-    },
-    {
-      "ticker": "LITE",
-      "name": "Lumentum Holdings Inc.",
-      "theme": "networking_infra",
-      "verdict": "WATCHLIST",
-      "div_yield_pct": null,
       "account": "ROTH",
       "priority": "medium",
       "reason": "Individual stock held for long-term gains \u2014 capital gains and any dividends go untaxed in the Roth. Default for single-name picks."
@@ -491,29 +501,9 @@
       "reason": "Individual stock held for long-term gains \u2014 capital gains and any dividends go untaxed in the Roth. Default for single-name picks."
     },
     {
-      "ticker": "NVT",
-      "name": "nVent Electric plc",
-      "theme": "power_grid",
-      "verdict": "WATCHLIST",
-      "div_yield_pct": 0.71,
-      "account": "ROTH",
-      "priority": "medium",
-      "reason": "Individual stock held for long-term gains \u2014 capital gains and any dividends go untaxed in the Roth. Default for single-name picks."
-    },
-    {
       "ticker": "PODD",
       "name": "Insulet Corporation",
       "theme": "healthcare_innovation",
-      "verdict": "WATCHLIST",
-      "div_yield_pct": null,
-      "account": "ROTH",
-      "priority": "medium",
-      "reason": "Individual stock held for long-term gains \u2014 capital gains and any dividends go untaxed in the Roth. Default for single-name picks."
-    },
-    {
-      "ticker": "RDDT",
-      "name": "Reddit, Inc.",
-      "theme": "platform_network",
       "verdict": "WATCHLIST",
       "div_yield_pct": null,
       "account": "ROTH",
@@ -619,7 +609,7 @@
       "name": "INVH",
       "theme": "real_estate",
       "verdict": "WATCHLIST",
-      "div_yield_pct": 4.35,
+      "div_yield_pct": 4.34,
       "account": "ROTH",
       "priority": "high",
       "reason": "REIT \u2014 distributions are largely non-qualified and taxed as ordinary income, making this the most tax-inefficient asset class you hold. Sheltering it is worth more than sheltering an equivalent amount of growth stock."
