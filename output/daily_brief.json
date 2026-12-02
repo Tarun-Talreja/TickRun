@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T20:04:26Z",
+  "generated_at": "2026-12-02T20:19:16Z",
   "date": "2026-12-02",
   "first_run": false,
   "items": [
@@ -7,7 +7,7 @@
       "priority": 3,
       "kind": "mover",
       "ticker": "CBRS",
-      "headline": "CBRS \u25b2 +5.7%",
+      "headline": "CBRS \u25b2 +6.4%",
       "detail": "Dec 2 headline: \u201cCerebras Systems' inference deal with Nvidia opens up greater opportunity: Wedbush (CBRS:NASDAQ)\u201d (Seeking Alpha).",
       "action": "Its AI opinion is from Tue Dec 1 and doesn't account for anything since."
     },
@@ -22,25 +22,17 @@
     {
       "priority": 5,
       "kind": "verdict_change",
-      "ticker": "V",
-      "headline": "V label changed: Serious news \u2192 Not enough data",
-      "detail": "Only 2 of 5 checks have figures",
-      "action": null
-    },
-    {
-      "priority": 5,
-      "kind": "verdict_change",
-      "ticker": "AMD",
-      "headline": "AMD label changed: Passes checks \u2192 Serious news",
-      "detail": "NVDA, AMD, MU, SMCI Slide Overnight: Retail Weighs DOJ\u2019s Move To Subpoena Nvidia In China Chip-Smuggling Probes (Yahoo Finance, 2026-12-02)",
-      "action": null
-    },
-    {
-      "priority": 5,
-      "kind": "verdict_change",
       "ticker": "RDDT",
       "headline": "RDDT label changed: Fails checks \u2192 Serious news",
       "detail": "Hedge Funds Flee Reddit (NYSE: RDDT) As Short Sellers Circle, Yet 75% Earnings Growth Complicates The Bear Case (Foreign Policy Journal, 2026-12-02)",
+      "action": null
+    },
+    {
+      "priority": 5,
+      "kind": "verdict_change",
+      "ticker": "MA",
+      "headline": "MA label changed: Not enough data \u2192 Serious news",
+      "detail": "Exclusive: Mastercard's CEO Says AI Has Started a Fraud Arms Race (The Motley Fool, 2026-12-01)",
       "action": null
     }
   ],
