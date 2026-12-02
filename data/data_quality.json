@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:18:49Z",
+  "generated_at": "2026-12-02T16:33:59Z",
   "checked": 65,
   "flagged": 2,
   "quality": {
@@ -19,22 +19,13 @@
       "ok": true,
       "flags": []
     },
-    "APP": {
-      "ok": true,
-      "flags": []
-    },
     "ANT": {
       "ok": true,
       "flags": []
     },
-    "ASML": {
-      "ok": false,
-      "flags": [
-        {
-          "level": "low",
-          "msg": "Reports in EUR; figures converted to USD at 1.0845. Trailing P/E may mix currencies \u2014 verify against filings"
-        }
-      ]
+    "APP": {
+      "ok": true,
+      "flags": []
     },
     "AVGO": {
       "ok": true,
@@ -44,15 +35,24 @@
       "ok": true,
       "flags": []
     },
+    "ASML": {
+      "ok": false,
+      "flags": [
+        {
+          "level": "low",
+          "msg": "Reports in EUR; figures converted to USD at 1.0851. Trailing P/E may mix currencies \u2014 verify against filings"
+        }
+      ]
+    },
     "CBRS": {
       "ok": true,
       "flags": []
     },
-    "CLS": {
+    "CEG": {
       "ok": true,
       "flags": []
     },
-    "CEG": {
+    "CLS": {
       "ok": true,
       "flags": []
     },
@@ -80,11 +80,11 @@
       "ok": true,
       "flags": []
     },
-    "EME": {
+    "EIX": {
       "ok": true,
       "flags": []
     },
-    "EIX": {
+    "EME": {
       "ok": true,
       "flags": []
     },
@@ -116,10 +116,6 @@
       "ok": true,
       "flags": []
     },
-    "IBM": {
-      "ok": true,
-      "flags": []
-    },
     "INVH": {
       "ok": true,
       "flags": []
@@ -128,15 +124,19 @@
       "ok": true,
       "flags": []
     },
+    "IBM": {
+      "ok": true,
+      "flags": []
+    },
     "LITE": {
       "ok": true,
       "flags": []
     },
-    "LMB": {
+    "LLY": {
       "ok": true,
       "flags": []
     },
-    "LLY": {
+    "LMB": {
       "ok": true,
       "flags": []
     },
@@ -220,11 +220,11 @@
       "ok": true,
       "flags": []
     },
-    "TLN": {
+    "STZ": {
       "ok": true,
       "flags": []
     },
-    "STZ": {
+    "TLN": {
       "ok": true,
       "flags": []
     },
@@ -249,11 +249,11 @@
       "ok": true,
       "flags": []
     },
-    "V": {
+    "VRT": {
       "ok": true,
       "flags": []
     },
-    "VRT": {
+    "V": {
       "ok": true,
       "flags": []
     },
