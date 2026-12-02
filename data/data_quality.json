@@ -1,8 +1,12 @@
 {
-  "generated_at": "2026-12-02T16:49:00Z",
+  "generated_at": "2026-12-02T17:04:21Z",
   "checked": 65,
   "flagged": 2,
   "quality": {
+    "AMD": {
+      "ok": true,
+      "flags": []
+    },
     "ADP": {
       "ok": true,
       "flags": []
@@ -11,11 +15,7 @@
       "ok": true,
       "flags": []
     },
-    "AMD": {
-      "ok": true,
-      "flags": []
-    },
-    "APP": {
+    "AMZN": {
       "ok": true,
       "flags": []
     },
@@ -23,7 +23,7 @@
       "ok": true,
       "flags": []
     },
-    "AMZN": {
+    "APP": {
       "ok": true,
       "flags": []
     },
@@ -44,11 +44,11 @@
       "ok": true,
       "flags": []
     },
-    "CEG": {
+    "CBRS": {
       "ok": true,
       "flags": []
     },
-    "CBRS": {
+    "CEG": {
       "ok": true,
       "flags": []
     },
@@ -56,19 +56,11 @@
       "ok": true,
       "flags": []
     },
-    "CMCSA": {
-      "ok": true,
-      "flags": []
-    },
-    "COST": {
-      "ok": true,
-      "flags": []
-    },
     "COHR": {
       "ok": true,
       "flags": []
     },
-    "DECK": {
+    "CMCSA": {
       "ok": true,
       "flags": []
     },
@@ -76,7 +68,19 @@
       "ok": true,
       "flags": []
     },
+    "DECK": {
+      "ok": true,
+      "flags": []
+    },
+    "COST": {
+      "ok": true,
+      "flags": []
+    },
     "DHR": {
+      "ok": true,
+      "flags": []
+    },
+    "EIX": {
       "ok": true,
       "flags": []
     },
@@ -84,7 +88,7 @@
       "ok": true,
       "flags": []
     },
-    "EIX": {
+    "FIX": {
       "ok": true,
       "flags": []
     },
@@ -96,15 +100,11 @@
       "ok": true,
       "flags": []
     },
-    "FIX": {
-      "ok": true,
-      "flags": []
-    },
     "GEHC": {
       "ok": true,
       "flags": []
     },
-    "GOOGL": {
+    "GEV": {
       "ok": true,
       "flags": []
     },
@@ -112,7 +112,11 @@
       "ok": true,
       "flags": []
     },
-    "GEV": {
+    "GOOGL": {
+      "ok": true,
+      "flags": []
+    },
+    "IBM": {
       "ok": true,
       "flags": []
     },
@@ -124,15 +128,7 @@
       "ok": true,
       "flags": []
     },
-    "IBM": {
-      "ok": true,
-      "flags": []
-    },
     "LITE": {
-      "ok": true,
-      "flags": []
-    },
-    "LMB": {
       "ok": true,
       "flags": []
     },
@@ -140,11 +136,11 @@
       "ok": true,
       "flags": []
     },
-    "LPLA": {
+    "LMB": {
       "ok": true,
       "flags": []
     },
-    "MA": {
+    "LPLA": {
       "ok": true,
       "flags": []
     },
@@ -152,11 +148,19 @@
       "ok": true,
       "flags": []
     },
-    "MRVL": {
+    "MA": {
       "ok": true,
       "flags": []
     },
     "MKTX": {
+      "ok": true,
+      "flags": []
+    },
+    "MRVL": {
+      "ok": true,
+      "flags": []
+    },
+    "MU": {
       "ok": true,
       "flags": []
     },
@@ -165,10 +169,6 @@
       "flags": []
     },
     "NBIS": {
-      "ok": true,
-      "flags": []
-    },
-    "MU": {
       "ok": true,
       "flags": []
     },
@@ -196,11 +196,11 @@
       "ok": true,
       "flags": []
     },
-    "PODD": {
+    "POWL": {
       "ok": true,
       "flags": []
     },
-    "POWL": {
+    "PODD": {
       "ok": true,
       "flags": []
     },
@@ -212,19 +212,19 @@
       "ok": true,
       "flags": []
     },
-    "SNDK": {
-      "ok": true,
-      "flags": []
-    },
     "SPY": {
       "ok": true,
       "flags": []
     },
-    "STZ": {
+    "SNDK": {
       "ok": true,
       "flags": []
     },
     "TLN": {
+      "ok": true,
+      "flags": []
+    },
+    "STZ": {
       "ok": true,
       "flags": []
     },
@@ -249,11 +249,11 @@
       "ok": true,
       "flags": []
     },
-    "V": {
+    "VRT": {
       "ok": true,
       "flags": []
     },
-    "VRT": {
+    "V": {
       "ok": true,
       "flags": []
     },
