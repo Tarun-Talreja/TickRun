@@ -36,12 +36,13 @@
    "failures": []
   },
   "2026-12-03": {
-   "runs": 26,
-   "failed_runs": 24,
+   "runs": 27,
+   "failed_runs": 25,
    "claims": 15,
-   "checked_at": "2026-12-03T20:34:40Z",
+   "checked_at": "2026-12-03T20:49:50Z",
    "failures": [
-    "headline for NBIS not found in the saved news for Dec 3: 'Nebius Needs a Rally to Avoid Nasdaq-100 Removal. Here\u2019s Wha'"
+    "headline is about FLUT, which isn't one of the listed movers",
+    "headline for FLUT not found in the saved news for Dec 3: 'Form 4 Flutter Entertainment PLC: Daniel Mark Taylor (Direct'"
    ]
   }
  }
