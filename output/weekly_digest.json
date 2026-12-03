@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T21:04:29Z",
-  "narrative": "Thu Dec 3: the S&P 500 rose 0.1% and the Nasdaq 100 rose 0.9%. Biggest moves you follow: SNDK +12.3%, NBIS +12.2%, IBM +8.8%, ANT +8.3%. IBM, Dec 3 headline: \u201cIBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today\u201d (PR Newswire). Earnings next: AVGO Wed Dec 9, COST Thu Dec 10.",
+  "generated_at": "2026-12-03T21:30:44Z",
+  "narrative": null,
   "buy_ready": [
     {
       "ticker": "META",
@@ -23,7 +23,7 @@
     {
       "ticker": "TSM",
       "name": "Taiwan Semiconductor Manufacturing Company",
-      "price": 375.74,
+      "price": 376.05,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "MEDIUM",
@@ -32,7 +32,7 @@
     {
       "ticker": "RDDT",
       "name": "Reddit, Inc.",
-      "price": 97.585,
+      "price": 97.57,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "MEDIUM",
@@ -50,7 +50,7 @@
     {
       "ticker": "COHR",
       "name": "Coherent Corp.",
-      "price": 270.125,
+      "price": 270.04,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "MEDIUM",
@@ -68,7 +68,7 @@
     {
       "ticker": "VST",
       "name": "Vistra Corp.",
-      "price": 133.76,
+      "price": 133.72,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "LOW",
@@ -77,7 +77,7 @@
     {
       "ticker": "VRT",
       "name": "Vertiv Holdings Co",
-      "price": 205.575,
+      "price": 205.54,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "MEDIUM",
@@ -86,7 +86,7 @@
     {
       "ticker": "ETN",
       "name": "Eaton Corporation plc",
-      "price": 356.035,
+      "price": 356.01,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "LOW",
@@ -104,7 +104,7 @@
     {
       "ticker": "BWXT",
       "name": "BWX Technologies, Inc.",
-      "price": 131.95,
+      "price": 131.97,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "LOW",
@@ -113,7 +113,7 @@
     {
       "ticker": "NVT",
       "name": "nVent Electric plc",
-      "price": 118.2,
+      "price": 118.15,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "MEDIUM",
@@ -131,7 +131,7 @@
     {
       "ticker": "STZ",
       "name": "STZ",
-      "price": 144.64,
+      "price": 144.61,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "MEDIUM",
@@ -149,7 +149,7 @@
     {
       "ticker": "CLS",
       "name": "Celestica Inc.",
-      "price": 230.26,
+      "price": 230.19,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "LOW",
@@ -158,7 +158,7 @@
     {
       "ticker": "EME",
       "name": "EMCOR Group, Inc.",
-      "price": 691.602,
+      "price": 691.78,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "MEDIUM",
@@ -178,8 +178,8 @@
     },
     {
       "ticker": "IBM",
-      "pct": 8.79,
-      "reason": "Dec 3 headline: \u201cIBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today\u201d (PR Newswire)."
+      "pct": 8.71,
+      "reason": "No clear company headline found for this move."
     },
     {
       "ticker": "ANT",
@@ -189,7 +189,7 @@
     {
       "ticker": "AMD",
       "pct": 7.14,
-      "reason": "No clear company headline found for this move."
+      "reason": "Dec 2 headline: \u201cAMD: Fiscal 3Q26 Financial Results\u201d (StorageNewsletter)."
     },
     {
       "ticker": "MU",
@@ -197,7 +197,7 @@
       "reason": "No clear company headline found for this move."
     }
   ],
-  "prices_as_of": "2026-12-03T21:00:00Z",
+  "prices_as_of": "2026-12-03T21:00:01Z",
   "upcoming_earnings": [
     {
       "ticker": "AVGO",
@@ -224,5 +224,9 @@
   "data_warnings": [
     "ASML",
     "TSM"
-  ]
+  ],
+  "withheld": [
+    "headline is about AMD, which isn't one of the listed movers"
+  ],
+  "rejected_text": "Thu Dec 3: the S&P 500 rose 0.1% and the Nasdaq 100 rose 0.9%. Biggest moves you follow: SNDK +12.3%, NBIS +12.2%, IBM +8.7%, ANT +8.3%. AMD, Dec 2 headline: \u201cAMD: Fiscal 3Q26 Financial Results\u201d (StorageNewsletter). Earnings next: AVGO Wed Dec 9, COST Thu Dec 10."
 }

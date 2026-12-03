@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:04:28Z",
+  "generated_at": "2026-12-03T21:30:42Z",
   "checked": 65,
   "flagged": 2,
   "quality": {
@@ -15,10 +15,6 @@
       "ok": true,
       "flags": []
     },
-    "AMZN": {
-      "ok": true,
-      "flags": []
-    },
     "APP": {
       "ok": true,
       "flags": []
@@ -27,22 +23,26 @@
       "ok": true,
       "flags": []
     },
-    "ASML": {
-      "ok": false,
-      "flags": [
-        {
-          "level": "low",
-          "msg": "Reports in EUR; figures converted to USD at 1.0818. Trailing P/E may mix currencies \u2014 verify against filings"
-        }
-      ]
-    },
-    "BWXT": {
+    "AMZN": {
       "ok": true,
       "flags": []
     },
     "AVGO": {
       "ok": true,
       "flags": []
+    },
+    "BWXT": {
+      "ok": true,
+      "flags": []
+    },
+    "ASML": {
+      "ok": false,
+      "flags": [
+        {
+          "level": "low",
+          "msg": "Reports in EUR; figures converted to USD at 1.0821. Trailing P/E may mix currencies \u2014 verify against filings"
+        }
+      ]
     },
     "CBRS": {
       "ok": true,
@@ -68,15 +68,11 @@
       "ok": true,
       "flags": []
     },
-    "CRDO": {
-      "ok": true,
-      "flags": []
-    },
     "DECK": {
       "ok": true,
       "flags": []
     },
-    "EIX": {
+    "CRDO": {
       "ok": true,
       "flags": []
     },
@@ -84,11 +80,11 @@
       "ok": true,
       "flags": []
     },
-    "EME": {
+    "EIX": {
       "ok": true,
       "flags": []
     },
-    "FIX": {
+    "EME": {
       "ok": true,
       "flags": []
     },
@@ -97,6 +93,10 @@
       "flags": []
     },
     "FLUT": {
+      "ok": true,
+      "flags": []
+    },
+    "FIX": {
       "ok": true,
       "flags": []
     },
@@ -156,15 +156,15 @@
       "ok": true,
       "flags": []
     },
-    "MSFT": {
-      "ok": true,
-      "flags": []
-    },
     "MRVL": {
       "ok": true,
       "flags": []
     },
     "MU": {
+      "ok": true,
+      "flags": []
+    },
+    "MSFT": {
       "ok": true,
       "flags": []
     },
@@ -232,10 +232,6 @@
       "ok": true,
       "flags": []
     },
-    "TW": {
-      "ok": true,
-      "flags": []
-    },
     "TSM": {
       "ok": false,
       "flags": [
@@ -244,6 +240,10 @@
           "msg": "Reports in TWD; figures converted to USD at 0.0304. Trailing P/E may mix currencies \u2014 verify against filings"
         }
       ]
+    },
+    "TW": {
+      "ok": true,
+      "flags": []
     },
     "UNH": {
       "ok": true,
@@ -265,11 +265,11 @@
       "ok": true,
       "flags": []
     },
-    "ZBH": {
+    "^TNX": {
       "ok": true,
       "flags": []
     },
-    "^TNX": {
+    "ZBH": {
       "ok": true,
       "flags": []
     }
