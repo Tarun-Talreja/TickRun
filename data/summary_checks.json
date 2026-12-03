@@ -34,6 +34,16 @@
    "claims": 9,
    "checked_at": "2026-12-03T12:49:51Z",
    "failures": []
+  },
+  "2026-12-03": {
+   "runs": 1,
+   "failed_runs": 1,
+   "claims": 15,
+   "checked_at": "2026-12-03T14:33:20Z",
+   "failures": [
+    "headline is about LITE, which isn't one of the listed movers",
+    "headline for LITE not found in the saved news for Dec 3: 'Lumentum Is Gaining Share in New Optical Applications, Helpi'"
+   ]
   }
  }
 }

@@ -1,8 +1,57 @@
 {
-  "generated_at": "2026-12-03T11:48:34Z",
+  "generated_at": "2026-12-03T14:33:20Z",
   "date": "2026-12-03",
   "first_run": false,
-  "items": [],
+  "items": [
+    {
+      "priority": 3,
+      "kind": "mover",
+      "ticker": "NOW",
+      "headline": "NOW \u25bc -6.0%",
+      "detail": "No clear company headline found for this move.",
+      "action": "Its AI opinion is from Sun Nov 15 and doesn't account for anything since."
+    },
+    {
+      "priority": 3,
+      "kind": "mover",
+      "ticker": "SNDK",
+      "headline": "SNDK \u25b2 +5.1%",
+      "detail": "No clear company headline found for this move.",
+      "action": "Its AI opinion is from Sun Nov 29 and doesn't account for anything since."
+    },
+    {
+      "priority": 3,
+      "kind": "mover",
+      "ticker": "ANT",
+      "headline": "ANT \u25b2 +6.6%",
+      "detail": "No clear company headline found for this move.",
+      "action": "Its AI opinion is from Mon Nov 30 and doesn't account for anything since."
+    },
+    {
+      "priority": 5,
+      "kind": "verdict_change",
+      "ticker": "UNH",
+      "headline": "UNH label changed: Serious news \u2192 Passes checks",
+      "detail": "Passes 4 of 5 checks. Misses: margins holding up (3.5% over the last year, 4.9% on average before)",
+      "action": null
+    },
+    {
+      "priority": 5,
+      "kind": "verdict_change",
+      "ticker": "V",
+      "headline": "V label changed: Not enough data \u2192 Serious news",
+      "detail": "Visa\u2019s AI-Powered Fraud Defenses Help Protect Holiday Shoppers as Fraud Attempts Surge During Black Friday and Cyber Monday (Yahoo Finance, 2026-12-02)",
+      "action": null
+    },
+    {
+      "priority": 5,
+      "kind": "verdict_change",
+      "ticker": "RDDT",
+      "headline": "RDDT label changed: Fails checks \u2192 Serious news",
+      "detail": "Hedge Funds Flee Reddit (NYSE: RDDT) As Short Sellers Circle, Yet 75% Earnings Growth Complicates The Bear Case (Foreign Policy Journal, 2026-12-02)",
+      "action": null
+    }
+  ],
   "hidden_count": 0,
-  "quiet_day": true
+  "quiet_day": false
 }
