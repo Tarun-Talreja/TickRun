@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:48:19Z",
+  "generated_at": "2026-12-04T15:03:21Z",
   "checked": 65,
   "flagged": 2,
   "quality": {
@@ -7,19 +7,19 @@
       "ok": true,
       "flags": []
     },
-    "AAPL": {
-      "ok": true,
-      "flags": []
-    },
     "ADP": {
       "ok": true,
       "flags": []
     },
-    "AMZN": {
+    "AAPL": {
       "ok": true,
       "flags": []
     },
     "ANT": {
+      "ok": true,
+      "flags": []
+    },
+    "AMZN": {
       "ok": true,
       "flags": []
     },
@@ -31,16 +31,20 @@
       "ok": true,
       "flags": []
     },
+    "BWXT": {
+      "ok": true,
+      "flags": []
+    },
     "ASML": {
       "ok": false,
       "flags": [
         {
           "level": "low",
-          "msg": "Reports in EUR; figures converted to USD at 1.0833. Trailing P/E may mix currencies \u2014 verify against filings"
+          "msg": "Reports in EUR; figures converted to USD at 1.0840. Trailing P/E may mix currencies \u2014 verify against filings"
         }
       ]
     },
-    "BWXT": {
+    "CBRS": {
       "ok": true,
       "flags": []
     },
@@ -48,19 +52,15 @@
       "ok": true,
       "flags": []
     },
-    "CBRS": {
-      "ok": true,
-      "flags": []
-    },
     "CLS": {
       "ok": true,
       "flags": []
     },
-    "COHR": {
+    "CMCSA": {
       "ok": true,
       "flags": []
     },
-    "CMCSA": {
+    "COHR": {
       "ok": true,
       "flags": []
     },
@@ -72,11 +72,11 @@
       "ok": true,
       "flags": []
     },
-    "DHR": {
+    "DECK": {
       "ok": true,
       "flags": []
     },
-    "DECK": {
+    "DHR": {
       "ok": true,
       "flags": []
     },
@@ -92,6 +92,10 @@
       "ok": true,
       "flags": []
     },
+    "FIX": {
+      "ok": true,
+      "flags": []
+    },
     "FLUT": {
       "ok": true,
       "flags": []
@@ -100,11 +104,7 @@
       "ok": true,
       "flags": []
     },
-    "FIX": {
-      "ok": true,
-      "flags": []
-    },
-    "GOOGL": {
+    "GEV": {
       "ok": true,
       "flags": []
     },
@@ -112,7 +112,11 @@
       "ok": true,
       "flags": []
     },
-    "GEV": {
+    "GOOGL": {
+      "ok": true,
+      "flags": []
+    },
+    "IBM": {
       "ok": true,
       "flags": []
     },
@@ -121,10 +125,6 @@
       "flags": []
     },
     "ISRG": {
-      "ok": true,
-      "flags": []
-    },
-    "IBM": {
       "ok": true,
       "flags": []
     },
@@ -144,11 +144,11 @@
       "ok": true,
       "flags": []
     },
-    "META": {
+    "MA": {
       "ok": true,
       "flags": []
     },
-    "MA": {
+    "META": {
       "ok": true,
       "flags": []
     },
@@ -164,6 +164,10 @@
       "ok": true,
       "flags": []
     },
+    "MU": {
+      "ok": true,
+      "flags": []
+    },
     "NBIS": {
       "ok": true,
       "flags": []
@@ -172,15 +176,7 @@
       "ok": true,
       "flags": []
     },
-    "MU": {
-      "ok": true,
-      "flags": []
-    },
     "NOW": {
-      "ok": true,
-      "flags": []
-    },
-    "NVT": {
       "ok": true,
       "flags": []
     },
@@ -188,11 +184,11 @@
       "ok": true,
       "flags": []
     },
-    "OKLO": {
+    "NVT": {
       "ok": true,
       "flags": []
     },
-    "PODD": {
+    "OKLO": {
       "ok": true,
       "flags": []
     },
@@ -200,11 +196,11 @@
       "ok": true,
       "flags": []
     },
-    "POWL": {
+    "PODD": {
       "ok": true,
       "flags": []
     },
-    "RDDT": {
+    "POWL": {
       "ok": true,
       "flags": []
     },
@@ -212,15 +208,19 @@
       "ok": true,
       "flags": []
     },
+    "RDDT": {
+      "ok": true,
+      "flags": []
+    },
     "SNDK": {
       "ok": true,
       "flags": []
     },
-    "STZ": {
+    "SPY": {
       "ok": true,
       "flags": []
     },
-    "SPY": {
+    "STZ": {
       "ok": true,
       "flags": []
     },
@@ -229,6 +229,10 @@
       "flags": []
     },
     "TPL": {
+      "ok": true,
+      "flags": []
+    },
+    "TW": {
       "ok": true,
       "flags": []
     },
@@ -241,19 +245,15 @@
         }
       ]
     },
-    "TW": {
-      "ok": true,
-      "flags": []
-    },
     "UNH": {
       "ok": true,
       "flags": []
     },
-    "V": {
+    "VRT": {
       "ok": true,
       "flags": []
     },
-    "VRT": {
+    "V": {
       "ok": true,
       "flags": []
     },
