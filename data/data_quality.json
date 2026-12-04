@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-04T11:01:23Z",
+  "generated_at": "2026-12-04T14:23:16Z",
   "checked": 65,
   "flagged": 2,
   "quality": {
+    "AMD": {
+      "ok": true,
+      "flags": []
+    },
     "AAPL": {
       "ok": true,
       "flags": []
     },
     "ADP": {
-      "ok": true,
-      "flags": []
-    },
-    "AMD": {
       "ok": true,
       "flags": []
     },
@@ -27,18 +27,18 @@
       "ok": true,
       "flags": []
     },
+    "AVGO": {
+      "ok": true,
+      "flags": []
+    },
     "ASML": {
       "ok": false,
       "flags": [
         {
           "level": "low",
-          "msg": "Reports in EUR; figures converted to USD at 1.0799. Trailing P/E may mix currencies \u2014 verify against filings"
+          "msg": "Reports in EUR; figures converted to USD at 1.0838. Trailing P/E may mix currencies \u2014 verify against filings"
         }
       ]
-    },
-    "AVGO": {
-      "ok": true,
-      "flags": []
     },
     "BWXT": {
       "ok": true,
@@ -52,11 +52,11 @@
       "ok": true,
       "flags": []
     },
-    "CLS": {
+    "CMCSA": {
       "ok": true,
       "flags": []
     },
-    "CMCSA": {
+    "CLS": {
       "ok": true,
       "flags": []
     },
@@ -76,7 +76,7 @@
       "ok": true,
       "flags": []
     },
-    "DHR": {
+    "EME": {
       "ok": true,
       "flags": []
     },
@@ -84,11 +84,15 @@
       "ok": true,
       "flags": []
     },
-    "EME": {
+    "DHR": {
       "ok": true,
       "flags": []
     },
     "ETN": {
+      "ok": true,
+      "flags": []
+    },
+    "FLUT": {
       "ok": true,
       "flags": []
     },
@@ -100,19 +104,11 @@
       "ok": true,
       "flags": []
     },
-    "GEV": {
-      "ok": true,
-      "flags": []
-    },
-    "FLUT": {
-      "ok": true,
-      "flags": []
-    },
     "GIS": {
       "ok": true,
       "flags": []
     },
-    "IBM": {
+    "GEV": {
       "ok": true,
       "flags": []
     },
@@ -120,7 +116,15 @@
       "ok": true,
       "flags": []
     },
+    "IBM": {
+      "ok": true,
+      "flags": []
+    },
     "INVH": {
+      "ok": true,
+      "flags": []
+    },
+    "ISRG": {
       "ok": true,
       "flags": []
     },
@@ -128,7 +132,7 @@
       "ok": true,
       "flags": []
     },
-    "ISRG": {
+    "LPLA": {
       "ok": true,
       "flags": []
     },
@@ -140,7 +144,7 @@
       "ok": true,
       "flags": []
     },
-    "LPLA": {
+    "META": {
       "ok": true,
       "flags": []
     },
@@ -148,19 +152,15 @@
       "ok": true,
       "flags": []
     },
-    "META": {
-      "ok": true,
-      "flags": []
-    },
     "MKTX": {
       "ok": true,
       "flags": []
     },
-    "MRVL": {
+    "MSFT": {
       "ok": true,
       "flags": []
     },
-    "MSFT": {
+    "MRVL": {
       "ok": true,
       "flags": []
     },
@@ -204,11 +204,11 @@
       "ok": true,
       "flags": []
     },
-    "RDDT": {
+    "QQQ": {
       "ok": true,
       "flags": []
     },
-    "QQQ": {
+    "RDDT": {
       "ok": true,
       "flags": []
     },
@@ -232,6 +232,10 @@
       "ok": true,
       "flags": []
     },
+    "TW": {
+      "ok": true,
+      "flags": []
+    },
     "TSM": {
       "ok": false,
       "flags": [
@@ -241,10 +245,6 @@
         }
       ]
     },
-    "TW": {
-      "ok": true,
-      "flags": []
-    },
     "UNH": {
       "ok": true,
       "flags": []
@@ -253,11 +253,11 @@
       "ok": true,
       "flags": []
     },
-    "VST": {
+    "V": {
       "ok": true,
       "flags": []
     },
-    "V": {
+    "VST": {
       "ok": true,
       "flags": []
     },
@@ -265,11 +265,11 @@
       "ok": true,
       "flags": []
     },
-    "^TNX": {
+    "ZBH": {
       "ok": true,
       "flags": []
     },
-    "ZBH": {
+    "^TNX": {
       "ok": true,
       "flags": []
     }
