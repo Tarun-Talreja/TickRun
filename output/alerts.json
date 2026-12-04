@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:29:58Z",
+  "generated_at": "2026-12-04T08:56:02Z",
   "pullback_alerts": [
     {
       "ticker": "CBRS",
@@ -22,7 +22,7 @@
       "high_52w": 294.29874,
       "drawdown_pct": -65.6,
       "severity": "STRONG",
-      "thesis": "Cyclical NAND memory play at 2.4x forward earnings pricing in a severe downturn; 80% reported margins likely peak-cycle or misstated, requiring verification before commitment.",
+      "thesis": "Cyclical NAND flash pure-play at 2.9\u00d7 forward earnings with $5B net cash; a bet on whether AI-driven enterprise SSD demand softens the current price downcycle.",
       "action": "Consider deploying if thesis intact. Verify with research_ticker.py first."
     },
     {
@@ -50,6 +50,18 @@
       "action": "Consider deploying if thesis intact. Verify with research_ticker.py first."
     },
     {
+      "ticker": "NBIS",
+      "name": "Nebius Group N.V.",
+      "theme": "mega_cap_ai",
+      "verdict": "WATCHLIST",
+      "price": 114.85,
+      "high_52w": 299.86,
+      "drawdown_pct": -61.7,
+      "severity": "STRONG",
+      "thesis": "Pure-play AI neocloud with 571% YoY revenue growth targeting [price omitted \u2014 see live data]\u201313B by 2027, but capacity delays and negative FCF create execution risk at 69x EV/EBITDA.",
+      "action": "Consider deploying if thesis intact. Verify with research_ticker.py first."
+    },
+    {
       "ticker": "PODD",
       "name": "Insulet Corporation",
       "theme": "healthcare_innovation",
@@ -70,7 +82,7 @@
       "high_52w": 474.03,
       "drawdown_pct": -51.4,
       "severity": "STRONG",
-      "thesis": "EMS leader capturing AI server buildout at 9x forward earnings with 80%+ revenue growth and net cash balance sheet, but low margins and customer concentration make it a cyclical bet on hyperscaler capex.",
+      "thesis": "EMS leader capturing AI infrastructure buildout at 10x forward earnings with 80%+ revenue growth, net cash balance, and positive FCF.",
       "action": "Consider deploying if thesis intact. Verify with research_ticker.py first."
     },
     {
@@ -130,7 +142,7 @@
       "high_52w": 379.935,
       "drawdown_pct": -45.9,
       "severity": "STRONG",
-      "thesis": "Pure-play AI data center power/cooling infrastructure at 18x forward earnings with 60%+ revenue growth and positive FCF, down 53% from highs on sector rotation not fundamentals.",
+      "thesis": "Pure-play AI data center power/cooling infrastructure at 21x forward earnings with 60%+ revenue growth and $3.1B FCF.",
       "action": "Consider deploying if thesis intact. Verify with research_ticker.py first."
     },
     {
@@ -298,7 +310,7 @@
       "high_52w": 380.78,
       "drawdown_pct": -30.8,
       "severity": "MODERATE",
-      "thesis": "Largest US nuclear fleet at 11x EV/EBITDA with 45% YoY revenue growth and raised guidance, offering AI power exposure at reasonable valuation.",
+      "thesis": "Largest US nuclear fleet at 12x EV/EBITDA with 45% quarterly revenue growth from AI data center power demand",
       "action": "Consider deploying if thesis intact. Verify with research_ticker.py first."
     },
     {
@@ -353,12 +365,12 @@
       "ticker": "EME",
       "name": "EMCOR Group, Inc.",
       "theme": "uncategorized",
-      "verdict": "RESEARCH-WORTHY",
+      "verdict": "WATCHLIST",
       "price": 691.78,
       "high_52w": 951.96,
       "drawdown_pct": -27.3,
       "severity": "MODERATE",
-      "thesis": "Construction/services compounder with 28% revenue growth, 15.5x forward earnings, net cash, and record backlog benefiting from data center and infrastructure spend.",
+      "thesis": "Construction services leader with 29% revenue growth trading at 17x forward earnings and generating $1.5B FCF, but cyclical fixed-price contract risk warrants a wider margin of safety.",
       "action": "Consider deploying if thesis intact. Verify with research_ticker.py first."
     },
     {
@@ -377,12 +389,12 @@
       "ticker": "AMD",
       "name": "Advanced Micro Devices, Inc.",
       "theme": "edge_ai_silicon",
-      "verdict": "WATCHLIST",
+      "verdict": "RESEARCH-WORTHY",
       "price": 490.43,
       "high_52w": 658.52,
       "drawdown_pct": -25.5,
       "severity": "MODERATE",
-      "thesis": "AI infrastructure leader with 44% revenue growth and $7B FCF trading at 23x forward earnings but facing China regulatory risk and 337M share overhang.",
+      "thesis": "AI infrastructure leader with ~45% revenue growth, positive FCF, and net cash trading at 28x forward earnings, but U.S.-China regulatory risk clouds the outlook.",
       "action": "Consider deploying if thesis intact. Verify with research_ticker.py first."
     },
     {
@@ -418,7 +430,7 @@
       "high_52w": 487.47,
       "drawdown_pct": -22.9,
       "severity": "MODERATE",
-      "thesis": "World's leading foundry at 15x forward earnings with 50%+ revenue growth, 66% gross margins, and $89B net cash, directly enabling AI infrastructure.",
+      "thesis": "Essential AI infrastructure foundry at 16x forward earnings with 50%+ revenue growth, 66% gross margins, and $89B net cash, discounted 23% from highs on geopolitical fears.",
       "action": "Consider deploying if thesis intact. Verify with research_ticker.py first."
     },
     {
@@ -438,21 +450,21 @@
     {
       "ticker": "QQQ",
       "last_researched": "2026-05-28",
-      "days_since": 189,
+      "days_since": 190,
       "verdict": "WATCHLIST",
       "action": "Re-run: python3 scripts/research_ticker.py QQQ"
     },
     {
       "ticker": "SPY",
       "last_researched": "2026-05-28",
-      "days_since": 189,
+      "days_since": 190,
       "verdict": "WATCHLIST",
       "action": "Re-run: python3 scripts/research_ticker.py SPY"
     },
     {
       "ticker": "^TNX",
       "last_researched": "2026-05-28",
-      "days_since": 189,
+      "days_since": 190,
       "verdict": "WATCHLIST",
       "action": "Re-run: python3 scripts/research_ticker.py ^TNX"
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:30:44Z",
+  "generated_at": "2026-12-04T08:56:44Z",
   "narrative": null,
   "buy_ready": [
     {
@@ -24,6 +24,15 @@
       "ticker": "TSM",
       "name": "Taiwan Semiconductor Manufacturing Company",
       "price": 376.05,
+      "buy_target": null,
+      "at_or_below_target": false,
+      "confidence": "MEDIUM",
+      "theme": "edge_ai_silicon"
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "price": 490.43,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "MEDIUM",
@@ -152,17 +161,8 @@
       "price": 230.19,
       "buy_target": null,
       "at_or_below_target": false,
-      "confidence": "LOW",
-      "theme": "datacenter_infra"
-    },
-    {
-      "ticker": "EME",
-      "name": "EMCOR Group, Inc.",
-      "price": 691.78,
-      "buy_target": null,
-      "at_or_below_target": false,
       "confidence": "MEDIUM",
-      "theme": "uncategorized"
+      "theme": "datacenter_infra"
     }
   ],
   "movers": [
@@ -174,7 +174,7 @@
     {
       "ticker": "NBIS",
       "pct": 12.25,
-      "reason": "No clear company headline found for this move."
+      "reason": "Dec 3 headline: \u201cCoreWeave vs. Nebius: Analyst Sees 207% Upside in One Neocloud as Funding Outlook Strengthens\u201d (Yahoo Finance)."
     },
     {
       "ticker": "IBM",
@@ -189,7 +189,7 @@
     {
       "ticker": "AMD",
       "pct": 7.14,
-      "reason": "Dec 2 headline: \u201cAMD: Fiscal 3Q26 Financial Results\u201d (StorageNewsletter)."
+      "reason": "No clear company headline found for this move."
     },
     {
       "ticker": "MU",
@@ -202,31 +202,37 @@
     {
       "ticker": "AVGO",
       "date": "2026-12-09",
-      "days_until": 6
+      "days_until": 5
     },
     {
       "ticker": "COST",
       "date": "2026-12-10",
-      "days_until": 7
+      "days_until": 6
     },
     {
       "ticker": "GIS",
       "date": "2026-12-17",
-      "days_until": 14
+      "days_until": 13
     },
     {
       "ticker": "MU",
       "date": "2026-12-17",
-      "days_until": 14
+      "days_until": 13
     }
   ],
-  "sec_stakes": [],
+  "sec_stakes": [
+    {
+      "ticker": "NBIS",
+      "form": "SCHEDULE 13G",
+      "filed": "2026-12-02"
+    }
+  ],
   "data_warnings": [
     "ASML",
     "TSM"
   ],
   "withheld": [
-    "headline is about AMD, which isn't one of the listed movers"
+    "headline for NBIS not found in the saved news for Dec 3: 'CoreWeave vs. Nebius: Analyst Sees 207% Upside in One Neoclo'"
   ],
-  "rejected_text": "Thu Dec 3: the S&P 500 rose 0.1% and the Nasdaq 100 rose 0.9%. Biggest moves you follow: SNDK +12.3%, NBIS +12.2%, IBM +8.7%, ANT +8.3%. AMD, Dec 2 headline: \u201cAMD: Fiscal 3Q26 Financial Results\u201d (StorageNewsletter). Earnings next: AVGO Wed Dec 9, COST Thu Dec 10."
+  "rejected_text": "Thu Dec 3: the S&P 500 rose 0.0% and the Nasdaq 100 rose 0.9%. Biggest moves you follow: SNDK +12.3%, NBIS +12.2%, IBM +8.7%, ANT +8.3%. NBIS, Dec 3 headline: \u201cCoreWeave vs. Nebius: Analyst Sees 207% Upside in One Neocloud as Funding Outlook Strengthens\u201d (Yahoo Finance). Earnings next: AVGO Wed Dec 9, COST Thu Dec 10."
 }

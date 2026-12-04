@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T21:30:44Z",
-  "date": "2026-12-03",
+  "generated_at": "2026-12-04T08:56:44Z",
+  "date": "2026-12-04",
   "first_run": false,
   "items": [
     {
@@ -9,7 +9,15 @@
       "ticker": "SNDK",
       "headline": "SNDK \u25b2 +12.3%",
       "detail": "No clear company headline found for this move.",
-      "action": "Its AI opinion is from Sun Nov 29 and doesn't account for anything since."
+      "action": "Its AI opinion is from Fri Dec 4 and doesn't account for anything since."
+    },
+    {
+      "priority": 3,
+      "kind": "mover",
+      "ticker": "NBIS",
+      "headline": "NBIS \u25b2 +12.2%",
+      "detail": "Dec 3 headline: \u201cCoreWeave vs. Nebius: Analyst Sees 207% Upside in One Neocloud as Funding Outlook Strengthens\u201d (Yahoo Finance).",
+      "action": "Its AI opinion is from Fri Dec 4 and doesn't account for anything since."
     },
     {
       "priority": 3,
@@ -21,14 +29,6 @@
     },
     {
       "priority": 3,
-      "kind": "mover",
-      "ticker": "AMD",
-      "headline": "AMD \u25b2 +7.1%",
-      "detail": "Dec 2 headline: \u201cAMD: Fiscal 3Q26 Financial Results\u201d (StorageNewsletter).",
-      "action": "Its AI opinion is from Wed Nov 25 and doesn't account for anything since."
-    },
-    {
-      "priority": 3,
       "kind": "mover_summary",
       "ticker": "",
       "headline": "5 more names moved 5%+",
@@ -36,11 +36,27 @@
       "action": "Full list in Signals."
     },
     {
+      "priority": 4,
+      "kind": "sec_stake",
+      "ticker": "NBIS",
+      "headline": "NBIS \u2014 PASSIVE 5% STAKE filed 2026-12-02",
+      "detail": "5%+ passive stake \u2014 institutional conviction",
+      "action": "Read the filing before treating this as a signal \u2014 a stake alone isn't a buy/sell call."
+    },
+    {
       "priority": 5,
       "kind": "verdict_change",
-      "ticker": "V",
-      "headline": "V label changed: Not enough data \u2192 Serious news",
-      "detail": "Visa\u2019s AI-Powered Fraud Defenses Help Protect Holiday Shoppers as Fraud Attempts Surge During Black Friday and Cyber Monday (Yahoo Finance, 2026-12-02)",
+      "ticker": "AMD",
+      "headline": "AMD label changed: Passes checks \u2192 Serious news",
+      "detail": "AMD shares fall after short seller report on China links (Financial Times, 2026-11-19)",
+      "action": null
+    },
+    {
+      "priority": 5,
+      "kind": "verdict_change",
+      "ticker": "NBIS",
+      "headline": "NBIS label changed: Not enough data \u2192 Serious news",
+      "detail": "Nebius Lowers Outlook, Addresses Worries Over Financing AI Buildout (WSJ, 2026-11-12)",
       "action": null
     }
   ],
