@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:48:25Z",
+  "generated_at": "2026-12-04T16:03:30Z",
   "date": "2026-12-04",
   "first_run": false,
   "items": [
@@ -7,7 +7,7 @@
       "priority": 3,
       "kind": "mover",
       "ticker": "CBRS",
-      "headline": "CBRS \u25bc -15.7%",
+      "headline": "CBRS \u25bc -15.4%",
       "detail": "The whole market moved the same way (Nasdaq 100 -2.5%, S&P 500 -1.2%). No clear company headline found for this move.",
       "action": "Its AI opinion is from Tue Dec 1 and doesn't account for anything since."
     },
@@ -15,7 +15,7 @@
       "priority": 3,
       "kind": "mover",
       "ticker": "NBIS",
-      "headline": "NBIS \u25bc -12.5%",
+      "headline": "NBIS \u25bc -12.2%",
       "detail": "The whole market moved the same way (Nasdaq 100 -2.5%, S&P 500 -1.2%). No clear company headline found for this move.",
       "action": "Its AI opinion is from Fri Dec 4 and doesn't account for anything since."
     },
@@ -23,7 +23,7 @@
       "priority": 3,
       "kind": "mover",
       "ticker": "CLS",
-      "headline": "CLS \u25bc -11.4%",
+      "headline": "CLS \u25bc -11.5%",
       "detail": "Dec 4 headline: \u201cCelestica loses 12% as tech stocks slide in tandem (CLS:NYSE)\u201d (Seeking Alpha). The whole market moved the same way (Nasdaq 100 -2.5%, S&P 500 -1.2%).",
       "action": "Its AI opinion is from Fri Dec 4 and doesn't account for anything since."
     },
@@ -46,20 +46,20 @@
     {
       "priority": 5,
       "kind": "verdict_change",
-      "ticker": "AMD",
-      "headline": "AMD label changed: Passes checks \u2192 Serious news",
-      "detail": "AMD shares fall after short seller report on China links (Financial Times, 2026-11-19)",
+      "ticker": "UNH",
+      "headline": "UNH label changed: Serious news \u2192 Passes checks",
+      "detail": "Passes 4 of 5 checks. Misses: margins holding up (3.5% over the last year, 4.9% on average before)",
       "action": null
     },
     {
       "priority": 5,
       "kind": "verdict_change",
-      "ticker": "NBIS",
-      "headline": "NBIS label changed: Not enough data \u2192 Serious news",
-      "detail": "Nebius Lowers Outlook, Addresses Worries Over Financing AI Buildout (WSJ, 2026-11-12)",
+      "ticker": "AMD",
+      "headline": "AMD label changed: Passes checks \u2192 Serious news",
+      "detail": "AMD shares fall after short seller report on China links (Financial Times, 2026-11-19)",
       "action": null
     }
   ],
-  "hidden_count": 0,
+  "hidden_count": 1,
   "quiet_day": false
 }
