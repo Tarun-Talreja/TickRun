@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-05T03:36:44Z",
+  "generated_at": "2026-12-05T18:54:43Z",
   "narrative": "Fri Dec 4: the S&P 500 fell 1.5% and the Nasdaq 100 fell 2.6%. Biggest moves you follow: CBRS -17.7%, OKLO -13.0%, NBIS -11.5%, CLS -10.9%. CBRS, Dec 4 headline: \u201cCerebras Systems slumps 16% amid broad technology-sector pullback (CBRS:NASDAQ)\u201d (Seeking Alpha). Earnings next: AVGO Wed Dec 9, COST Thu Dec 10.",
   "buy_ready": [
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation",
+      "price": 450.0,
+      "buy_target": null,
+      "at_or_below_target": false,
+      "confidence": "MEDIUM",
+      "theme": "mega_cap_ai"
+    },
     {
       "ticker": "META",
       "name": "Meta Platforms, Inc.",
@@ -28,6 +37,15 @@
       "at_or_below_target": false,
       "confidence": "MEDIUM",
       "theme": "edge_ai_silicon"
+    },
+    {
+      "ticker": "NOW",
+      "name": "ServiceNow, Inc.",
+      "price": 84.46,
+      "buy_target": null,
+      "at_or_below_target": false,
+      "confidence": "MEDIUM",
+      "theme": "cybersecurity"
     },
     {
       "ticker": "AMD",
@@ -91,15 +109,6 @@
       "at_or_below_target": false,
       "confidence": "LOW",
       "theme": "power_grid"
-    },
-    {
-      "ticker": "TLN",
-      "name": "Talen Energy Corporation",
-      "price": 380.78,
-      "buy_target": null,
-      "at_or_below_target": false,
-      "confidence": "MEDIUM",
-      "theme": "nuclear_smr"
     },
     {
       "ticker": "BWXT",
