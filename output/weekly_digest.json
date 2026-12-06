@@ -1,11 +1,20 @@
 {
-  "generated_at": "2026-12-05T18:54:43Z",
+  "generated_at": "2026-12-06T18:52:51Z",
   "narrative": "Fri Dec 4: the S&P 500 fell 1.5% and the Nasdaq 100 fell 2.6%. Biggest moves you follow: CBRS -17.7%, OKLO -13.0%, NBIS -11.5%, CLS -10.9%. CBRS, Dec 4 headline: \u201cCerebras Systems slumps 16% amid broad technology-sector pullback (CBRS:NASDAQ)\u201d (Seeking Alpha). Earnings next: AVGO Wed Dec 9, COST Thu Dec 10.",
   "buy_ready": [
     {
       "ticker": "MSFT",
       "name": "Microsoft Corporation",
       "price": 450.0,
+      "buy_target": null,
+      "at_or_below_target": false,
+      "confidence": "MEDIUM",
+      "theme": "mega_cap_ai"
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc.",
+      "price": 285.39,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "MEDIUM",
@@ -62,7 +71,7 @@
       "price": 151.91,
       "buy_target": null,
       "at_or_below_target": false,
-      "confidence": "LOW",
+      "confidence": "MEDIUM",
       "theme": "edge_ai_silicon"
     },
     {
@@ -89,7 +98,7 @@
       "price": 129.05,
       "buy_target": null,
       "at_or_below_target": false,
-      "confidence": "LOW",
+      "confidence": "MEDIUM",
       "theme": "nuclear_smr"
     },
     {
@@ -156,6 +165,15 @@
       "theme": "healthcare_innovation"
     },
     {
+      "ticker": "NFLX",
+      "name": "NFLX",
+      "price": 57.98,
+      "buy_target": null,
+      "at_or_below_target": false,
+      "confidence": "MEDIUM",
+      "theme": "consumer_media"
+    },
+    {
       "ticker": "CLS",
       "name": "Celestica Inc.",
       "price": 205.1,
@@ -163,6 +181,15 @@
       "at_or_below_target": false,
       "confidence": "MEDIUM",
       "theme": "datacenter_infra"
+    },
+    {
+      "ticker": "APP",
+      "name": "AppLovin Corporation",
+      "price": 387.49,
+      "buy_target": null,
+      "at_or_below_target": false,
+      "confidence": "LOW",
+      "theme": "uncategorized"
     }
   ],
   "movers": [
