@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T20:19:43Z",
+  "generated_at": "2026-12-07T20:34:56Z",
   "checked": 65,
   "flagged": 2,
   "quality": {
-    "AAPL": {
+    "ADP": {
       "ok": true,
       "flags": []
     },
-    "ADP": {
+    "AAPL": {
       "ok": true,
       "flags": []
     },
@@ -15,11 +15,11 @@
       "ok": true,
       "flags": []
     },
-    "AMZN": {
+    "ANT": {
       "ok": true,
       "flags": []
     },
-    "ANT": {
+    "AMZN": {
       "ok": true,
       "flags": []
     },
@@ -31,10 +31,6 @@
       "ok": true,
       "flags": []
     },
-    "BWXT": {
-      "ok": true,
-      "flags": []
-    },
     "ASML": {
       "ok": false,
       "flags": [
@@ -43,6 +39,10 @@
           "msg": "Reports in EUR; figures converted to USD at 1.0875. Trailing P/E may mix currencies \u2014 verify against filings"
         }
       ]
+    },
+    "BWXT": {
+      "ok": true,
+      "flags": []
     },
     "CBRS": {
       "ok": true,
@@ -56,15 +56,11 @@
       "ok": true,
       "flags": []
     },
-    "CMCSA": {
-      "ok": true,
-      "flags": []
-    },
     "COHR": {
       "ok": true,
       "flags": []
     },
-    "COST": {
+    "CMCSA": {
       "ok": true,
       "flags": []
     },
@@ -76,7 +72,7 @@
       "ok": true,
       "flags": []
     },
-    "DHR": {
+    "COST": {
       "ok": true,
       "flags": []
     },
@@ -84,15 +80,19 @@
       "ok": true,
       "flags": []
     },
+    "DHR": {
+      "ok": true,
+      "flags": []
+    },
     "EME": {
       "ok": true,
       "flags": []
     },
-    "ETN": {
+    "FLUT": {
       "ok": true,
       "flags": []
     },
-    "FLUT": {
+    "ETN": {
       "ok": true,
       "flags": []
     },
@@ -124,11 +124,11 @@
       "ok": true,
       "flags": []
     },
-    "ISRG": {
+    "LITE": {
       "ok": true,
       "flags": []
     },
-    "LITE": {
+    "ISRG": {
       "ok": true,
       "flags": []
     },
@@ -164,11 +164,11 @@
       "ok": true,
       "flags": []
     },
-    "NBIS": {
+    "MU": {
       "ok": true,
       "flags": []
     },
-    "MU": {
+    "NBIS": {
       "ok": true,
       "flags": []
     },
@@ -216,11 +216,11 @@
       "ok": true,
       "flags": []
     },
-    "STZ": {
+    "SPY": {
       "ok": true,
       "flags": []
     },
-    "SPY": {
+    "STZ": {
       "ok": true,
       "flags": []
     },
