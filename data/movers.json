@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-08T18:33:51Z",
+  "generated_at": "2026-12-08T18:48:50Z",
   "movers": [
     {
       "ticker": "CMCSA",
       "name": "Comcast Corporation",
       "verdict": "WATCHLIST",
-      "price": 27.2,
-      "pct_day": 8.11,
-      "pct_since": -0.09,
-      "primary_pct": 8.11,
+      "price": 27.17,
+      "pct_day": 7.99,
+      "pct_since": -0.11,
+      "primary_pct": 7.99,
       "direction": "up",
       "triggers": [
-        "+8.1% on the day"
+        "+8.0% on the day"
       ],
       "reason": "Dec 8 headline: \u201cCMCSA Stock Quote Price and Forecast\u201d (CNN).",
       "news": [
@@ -36,19 +36,59 @@
       ]
     },
     {
-      "ticker": "IBM",
-      "name": "International Business Machines Corporation",
-      "verdict": "WATCHLIST",
-      "price": 284.59,
-      "pct_day": 6.16,
-      "pct_since": 0.48,
-      "primary_pct": 6.16,
+      "ticker": "APP",
+      "name": "AppLovin Corporation",
+      "verdict": "RESEARCH-WORTHY",
+      "price": 410.505,
+      "pct_day": 5.52,
+      "pct_since": 2.94,
+      "primary_pct": 5.52,
       "direction": "up",
       "triggers": [
-        "+6.2% on the day"
+        "+5.5% on the day"
       ],
       "reason": "No clear company headline found for this move.",
       "news": [
+        {
+          "title": "AppLovin (APP) Up 12.6% Since Last Earnings Report: Can It Continue?",
+          "publisher": "Nasdaq",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZzdlcVlvVUZWd1FKT09xYVdEQkRUd2Y5ZUlWUHFmRUxJNEx4SGhhZHNabWI0ZTJQYS1fOGFGXzdZYU5SVXpJMHQ0ZFNXQVVuaUtWZ3hWbVVfTEs1N3ExNGNiT1M0Ymd6SjhaS3J0aHJyX25hTXl5eHU0Sm80dEw4YWV5Sm1MVjhNR3RVTjh3?oc=5"
+        },
+        {
+          "title": "AppLovin stock drops amid software selloff",
+          "publisher": "StreetInsider",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY0QxQjlIZmo4Nkh4ZFpKV2haeTg4QnRJNF9HWnZlVjRvaDJmQVNLbm1ldDVFZlUweFpnbko4Y0RaLWhkY1lnc0JnZ1pPZVNGOTFnSVJ3c3Y1eGh3Wm1qdzJnLXk4ajlMdzFqUlA5MGs5MW05UUdIYjd5VWVyQ3J1cVJhRHJvbTluZkJHclZIVTlBUmpCUnd1S3ptU0Y?oc=5"
+        },
+        {
+          "title": "Competition Concerns Weighed on AppLovin\u2019s (APP) Performance in Q3",
+          "publisher": "Yahoo Finance",
+          "date": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOclcxNmd0STVNcmdDUlFPdU9wdFduakNObGRCellSaTM0cGR2MXVwYWFTclAzT3FsQ08wSzlNdFZmTWJBa2xBOEpVMG81eHpZRmtLM1VtTWR5VHh5S0lNMEhycnpka043SVJWMnktbUxkcTdMWHJ6SHd4WmcxdExNdlZxYnRyYWFIdl84R2VQbWtfZ0tpWk5TUFQ0VFJXdmZpMmVYTlFRV29VZw?oc=5"
+        }
+      ]
+    },
+    {
+      "ticker": "IBM",
+      "name": "International Business Machines Corporation",
+      "verdict": "WATCHLIST",
+      "price": 282.505,
+      "pct_day": 5.38,
+      "pct_since": -0.73,
+      "primary_pct": 5.38,
+      "direction": "up",
+      "triggers": [
+        "+5.4% on the day"
+      ],
+      "reason": "No clear company headline found for this move.",
+      "news": [
+        {
+          "title": "IBM\u2019s stock is sitting in the sweet spot of Washington\u2019s cybersecurity overhaul, analysts say",
+          "publisher": "MarketWatch",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNS0hlRnhzNWIzZXl3bUY0Qm1yc2pacTh1VUYxUW9MRVFEc1dvTU50aVJlNGdUUFNYaVdwd3MxV1oyUUhBeEdQLXBqZUxWMk90NkdkSnJFaDUzdjN0NXBEU0haOTN4OU9VTVBzaUNjRWJSbDJia05Tdl9NOFg5dW9XNHpRMFdjTEFXZ3JxZWpEN0pXM1NUTjctLU9mV1M0Y3E0OEpPUG5uLUFYZVptMmdwZFJsdlhzZHBYV0htY3hBNjc2RWtUWUlTVkNoOFVvQQ?oc=5"
+        },
         {
           "title": "How IBM automated IAM access key governance at enterprise scale",
           "publisher": "Amazon Web Services (AWS)",
@@ -60,12 +100,6 @@
           "publisher": "IBM",
           "date": "2026-12-07",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNjRWY2UyRWJ3dFZOVGZyWUNzM21jZF81NGF6dnlLR3dRczFRSnB3UV9RTXFHNkU1bkpqODN4c2U5aXVMQ2RDVUJMeVNuZFhqQ2xzZW1MTUJvckhhWWxoUzBWYXRxcm5maDhDSzYwcU16NF92V015Y0ZiX1BmTVUyeS1nS2RjOEFvQk1WczlfaEJlaE5kaWlBVmg1OXhtMnMxREplc0F1Yl9ianlnR2dxLWF5UTh4VXBVWHF3czJCRkdheE9zZktDcXNDZGd1S0hoQTVwajd4UGg0bXdfcHc?oc=5"
-        },
-        {
-          "title": "New in IBM watsonx Orchestrate: Faster issue resolution, expanded agent reuse and human escalation",
-          "publisher": "IBM",
-          "date": "2026-12-07",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcmZ4OVVOdmFxSnZLSEFzVG5mNVNxQ2VTeTNQei0td0VmTTZSQk56QWoxaGVHYTJRc2V0OEl3REd5ZXROdHpqY2RXYWpWaDRqUmZsRXZGVTVmSlZ0UHNuUk1vemE4X192V3VJVG0wMHYzcXZuRVhnTzVQNS1LblV4a1dMV3VHU1dYTEV4ZUxOTHY2bHNYaWpHVlRHdFR0LWszM2lvNW85VllveFN6NlpTZk5UUFU4MEFBMU1iaDhZdThtenN1OFM3bFBjb0hNTjQ?oc=5"
         }
       ]
     }
