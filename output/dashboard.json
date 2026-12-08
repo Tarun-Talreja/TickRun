@@ -1,6 +1,6 @@
 {
-  "last_built": "2026-12-07T23:59:47Z",
-  "quotes_updated": "2026-12-07T23:59:41Z",
+  "last_built": "2026-12-08T02:22:14Z",
+  "quotes_updated": "2026-12-08T02:22:10Z",
   "prices_as_of": "2026-12-07T21:00:01Z",
   "prices_due": "2026-12-08T15:15:00Z",
   "health": {
@@ -10,15 +10,15 @@
         "updated_at": "2026-12-07T21:00:01Z",
         "detail": null,
         "status": "ok",
-        "age_hours": 3.0,
+        "age_hours": 5.4,
         "affects": "The market has traded since these prices"
       },
       {
         "name": "Research",
         "updated_at": "2026-12-06T12:54:55Z",
         "detail": "8/8 tickers",
-        "status": "ok",
-        "age_hours": 35.1,
+        "status": "stale",
+        "age_hours": 37.5,
         "affects": "Ratings aren't being updated"
       },
       {
@@ -26,7 +26,7 @@
         "updated_at": "2026-12-07T23:04:35Z",
         "detail": null,
         "status": "ok",
-        "age_hours": 0.9,
+        "age_hours": 3.3,
         "affects": "Upcoming earnings dates may be missing"
       },
       {
@@ -34,12 +34,12 @@
         "updated_at": "2026-12-07T21:04:09Z",
         "detail": null,
         "status": "ok",
-        "age_hours": 2.9,
+        "age_hours": 5.3,
         "affects": "New SEC filings won't show"
       },
       {
         "name": "Prices",
-        "updated_at": "2026-12-07T23:59:41Z",
+        "updated_at": "2026-12-08T02:22:10Z",
         "detail": "61/61 have data",
         "status": "ok",
         "age_hours": 0.0,
@@ -47,7 +47,7 @@
       },
       {
         "name": "Company figures",
-        "updated_at": "2026-12-07T23:59:41Z",
+        "updated_at": "2026-12-08T02:22:10Z",
         "detail": "61/61 have data",
         "status": "ok",
         "age_hours": 0.0,
@@ -58,7 +58,7 @@
         "updated_at": "2026-12-07T21:04:16Z",
         "detail": "59/59 have data",
         "status": "ok",
-        "age_hours": 2.9,
+        "age_hours": 5.3,
         "affects": "Ratings and mover reasons can miss recent news"
       },
       {
@@ -66,7 +66,7 @@
         "updated_at": "2026-12-07T03:22:06Z",
         "detail": "48/60 have data",
         "status": "ok",
-        "age_hours": 20.6,
+        "age_hours": 23.0,
         "affects": "Insider buying won't show on stocks or the radar"
       },
       {
@@ -74,7 +74,7 @@
         "updated_at": "2026-11-15T19:48:08Z",
         "detail": "57/60 have data",
         "status": "ok",
-        "age_hours": 532.2,
+        "age_hours": 534.6,
         "affects": "Hedge fund holdings may be out of date"
       },
       {
@@ -82,7 +82,7 @@
         "updated_at": "2026-12-07T23:59:20Z",
         "detail": "16/16 have data",
         "status": "ok",
-        "age_hours": 0.0,
+        "age_hours": 2.4,
         "affects": "The field briefing may be out of date"
       },
       {
@@ -90,7 +90,7 @@
         "updated_at": "2026-12-07T21:04:30Z",
         "detail": "13/13 have data",
         "status": "ok",
-        "age_hours": 2.9,
+        "age_hours": 5.3,
         "affects": "Big moves may have no explanation"
       },
       {
@@ -98,7 +98,7 @@
         "updated_at": "2026-12-07T23:59:46Z",
         "detail": "12 found",
         "status": "ok",
-        "age_hours": 0.0,
+        "age_hours": 2.4,
         "affects": "The radar may be out of date"
       },
       {
@@ -106,7 +106,7 @@
         "updated_at": "2026-12-05T20:29:39Z",
         "detail": "427 found",
         "status": "ok",
-        "age_hours": 51.5,
+        "age_hours": 53.9,
         "affects": "New stock ideas may be out of date"
       },
       {
@@ -114,7 +114,7 @@
         "updated_at": "2026-12-07T23:59:47Z",
         "detail": "1 found",
         "status": "ok",
-        "age_hours": 0.0,
+        "age_hours": 2.4,
         "affects": "The summary may be out of date"
       },
       {
@@ -122,7 +122,7 @@
         "updated_at": "2026-12-07T23:59:47Z",
         "detail": "18 found",
         "status": "ok",
-        "age_hours": 0.0,
+        "age_hours": 2.4,
         "affects": "The Home summary failed its check against the data and is hidden"
       },
       {
@@ -130,7 +130,7 @@
         "updated_at": "2026-12-07T21:04:30Z",
         "detail": "61 found",
         "status": "ok",
-        "age_hours": 2.9,
+        "age_hours": 5.3,
         "affects": "Serious news and filings may be missed"
       },
       {
@@ -138,15 +138,15 @@
         "updated_at": "2026-12-05T04:46:15Z",
         "detail": "61 found",
         "status": "ok",
-        "age_hours": 67.2,
+        "age_hours": 69.6,
         "affects": "Formula prices may be missing or out of date"
       },
       {
         "name": "Self-test",
-        "updated_at": "2026-12-06T20:45:06Z",
-        "detail": "6 sources passed",
-        "status": "ok",
-        "age_hours": 27.2,
+        "updated_at": "2026-12-08T02:22:13Z",
+        "detail": "failed: Yahoo statements",
+        "status": "failing",
+        "age_hours": 0.0,
         "affects": "One of the data sources failed its daily test"
       },
       {
@@ -325,15 +325,7 @@
           }
         ],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": 1.0,
-          "market": -0.9,
-          "group": -1.7,
-          "group_name": "technology",
-          "fund": "RSPT",
-          "own": 3.7
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -466,15 +458,7 @@
         "insider_sells": 7,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": 1.9,
-          "market": -0.9,
-          "group": -1.7,
-          "group_name": "technology",
-          "fund": "RSPT",
-          "own": 4.6
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -603,15 +587,7 @@
         "high_proximity_warning": false,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": 0.9,
-          "market": -0.9,
-          "group": 2.3,
-          "group_name": "media and communication",
-          "fund": "RSPC",
-          "own": -0.4
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -742,15 +718,7 @@
         "insider_sells": 22,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": 0.3,
-          "market": -0.9,
-          "group": -0.1,
-          "group_name": "consumer spending",
-          "fund": "RSPD",
-          "own": 1.4
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -883,15 +851,7 @@
         "insider_sells": 7,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -5.7,
-          "market": -0.9,
-          "group": -3.2,
-          "group_name": "chip",
-          "fund": "XSD",
-          "own": -1.6
-        },
+        "move_split": null,
         "moved_since_rating": {
           "pct": -15.8,
           "span": "since it was rated"
@@ -998,15 +958,7 @@
         "insider_sells": 38,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": 4.0,
-          "market": -0.9,
-          "group": 2.3,
-          "group_name": "media and communication",
-          "fund": "RSPC",
-          "own": 2.6
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -1134,15 +1086,7 @@
         "insider_sells": 7,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -2.2,
-          "market": -0.9,
-          "group": -3.2,
-          "group_name": "chip",
-          "fund": "XSD",
-          "own": 1.9
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -1273,15 +1217,7 @@
         "insider_sells": 4,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": 0.3,
-          "market": -0.9,
-          "group": 1.0,
-          "group_name": "healthcare",
-          "fund": "RSPH",
-          "own": 0.3
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -1416,15 +1352,7 @@
         "insider_sells": 2,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -0.3,
-          "market": -0.9,
-          "group": 1.0,
-          "group_name": "healthcare",
-          "fund": "RSPH",
-          "own": -0.4
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "market_expects_decline",
@@ -1558,15 +1486,7 @@
         "insider_sells": 20,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": 0.6,
-          "market": -0.9,
-          "group": 0.5,
-          "group_name": "financial",
-          "fund": "RSPF",
-          "own": 1.0
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -1687,15 +1607,7 @@
         "insider_sells": 5,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -0.8,
-          "market": -0.9,
-          "group": 0.7,
-          "group_name": "everyday goods",
-          "fund": "RSPS",
-          "own": -0.5
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "ok",
@@ -1822,15 +1734,7 @@
         "high_proximity_warning": false,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": 0.8,
-          "market": -0.9,
-          "group": -3.2,
-          "group_name": "chip",
-          "fund": "XSD",
-          "own": 4.9
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -1940,15 +1844,7 @@
         "insider_sells": 0,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -4.9,
-          "market": -0.9,
-          "group": -3.2,
-          "group_name": "chip",
-          "fund": "XSD",
-          "own": -0.8
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -2026,15 +1922,7 @@
         "insider_sells": 7,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -1.1,
-          "market": -0.9,
-          "group": -1.7,
-          "group_name": "technology",
-          "fund": "RSPT",
-          "own": 1.5
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "ok",
@@ -2167,15 +2055,7 @@
         "insider_sells": 16,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -5.0,
-          "market": -0.9,
-          "group": -3.2,
-          "group_name": "chip",
-          "fund": "XSD",
-          "own": -0.9
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -2309,15 +2189,7 @@
         "insider_note": "4 buy(s), 21 sell(s) in past 6 months | $255,050 bought / $191,607,766 sold",
         "insider_buys": 4,
         "insider_sells": 21,
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -7.8,
-          "market": -0.9,
-          "group": 2.3,
-          "group_name": "media and communication",
-          "fund": "RSPC",
-          "own": -9.2
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -2423,15 +2295,7 @@
         "high_proximity_warning": false,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -4.4,
-          "market": -0.9,
-          "group": -1.7,
-          "group_name": "technology",
-          "fund": "RSPT",
-          "own": -1.7
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -2558,15 +2422,7 @@
         "high_proximity_warning": false,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -0.8,
-          "market": -0.9,
-          "group": 2.3,
-          "group_name": "media and communication",
-          "fund": "RSPC",
-          "own": -2.2
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -2681,7 +2537,7 @@
         "revenue_growth": 379.3,
         "op_margin": 74.6,
         "pe": 9.123099,
-        "forward_pe": 3.3092883,
+        "forward_pe": 3.3123763,
         "short_percent_float": 2.12,
         "short_ratio": 0.8,
         "high_proximity_warning": false,
@@ -2691,15 +2547,7 @@
         "insider_sells": 11,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -6.7,
-          "market": -0.9,
-          "group": -3.2,
-          "group_name": "chip",
-          "fund": "XSD",
-          "own": -2.6
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -2832,15 +2680,7 @@
         "insider_sells": 13,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -3.4,
-          "market": -0.9,
-          "group": -3.2,
-          "group_name": "chip",
-          "fund": "XSD",
-          "own": 0.7
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -2972,15 +2812,7 @@
         "insider_sells": 1,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -0.9,
-          "market": -0.9,
-          "group": -1.7,
-          "group_name": "technology",
-          "fund": "RSPT",
-          "own": 1.8
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "ok",
@@ -3114,15 +2946,7 @@
         "insider_sells": 10,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -2.2,
-          "market": -0.9,
-          "group": -1.7,
-          "group_name": "technology",
-          "fund": "RSPT",
-          "own": 0.5
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -3252,15 +3076,7 @@
         "insider_sells": 0,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -1.9,
-          "market": -0.9,
-          "group": 0.4,
-          "group_name": "utility",
-          "fund": "RSPU",
-          "own": -1.4
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "ok",
@@ -3385,15 +3201,7 @@
         "insider_sells": 8,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": 0.1,
-          "market": -0.9,
-          "group": 0.4,
-          "group_name": "utility",
-          "fund": "RSPU",
-          "own": 0.6
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "market_expects_decline",
@@ -3516,15 +3324,7 @@
         "insider_sells": 1,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -8.8,
-          "market": -0.9,
-          "group": -0.9,
-          "group_name": "industrial",
-          "fund": "RSPN",
-          "own": -6.9
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "ok",
@@ -3652,15 +3452,7 @@
         "high_proximity_warning": false,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -6.8,
-          "market": -0.9,
-          "group": -0.9,
-          "group_name": "industrial",
-          "fund": "RSPN",
-          "own": -5.0
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -3789,15 +3581,7 @@
         "insider_sells": 2,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -4.2,
-          "market": -0.9,
-          "group": -0.9,
-          "group_name": "industrial",
-          "fund": "RSPN",
-          "own": -2.4
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "ok",
@@ -3926,15 +3710,7 @@
         "insider_sells": 51,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -6.3,
-          "market": -0.9,
-          "group": 0.4,
-          "group_name": "utility",
-          "fund": "RSPU",
-          "own": -5.8
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -4040,15 +3816,7 @@
         "insider_sells": 7,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -3.1,
-          "market": -0.9,
-          "group": 0.4,
-          "group_name": "utility",
-          "fund": "RSPU",
-          "own": -2.6
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "ok",
@@ -4173,15 +3941,7 @@
         "insider_sells": 1,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -1.1,
-          "market": -0.9,
-          "group": -0.9,
-          "group_name": "industrial",
-          "fund": "RSPN",
-          "own": 0.7
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "ok",
@@ -4316,15 +4076,7 @@
         "insider_sells": 3,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -2.5,
-          "market": -0.9,
-          "group": -0.9,
-          "group_name": "industrial",
-          "fund": "RSPN",
-          "own": -0.6
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "ok",
@@ -4453,15 +4205,7 @@
         "insider_sells": 9,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -3.7,
-          "market": -0.9,
-          "group": -0.9,
-          "group_name": "industrial",
-          "fund": "RSPN",
-          "own": -1.9
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "ok",
@@ -4594,15 +4338,7 @@
         "insider_sells": 16,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": 1.0,
-          "market": -0.9,
-          "group": 0.5,
-          "group_name": "financial",
-          "fund": "RSPF",
-          "own": 1.4
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -4738,15 +4474,7 @@
         "insider_sells": 13,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": 0.2,
-          "market": -0.9,
-          "group": -1.7,
-          "group_name": "technology",
-          "fund": "RSPT",
-          "own": 2.8
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "ok",
@@ -4870,7 +4598,7 @@
         "revenue_growth": 5.9,
         "op_margin": 39.9,
         "pe": 23.0,
-        "forward_pe": 18.144821,
+        "forward_pe": 18.14624,
         "short_percent_float": 6.31,
         "short_ratio": 6.9,
         "high_proximity_warning": true,
@@ -4881,15 +4609,7 @@
         "insider_sells": 4,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -0.3,
-          "market": -0.9,
-          "group": -1.7,
-          "group_name": "technology",
-          "fund": "RSPT",
-          "own": 2.4
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "ok",
@@ -5021,15 +4741,7 @@
         "insider_sells": 6,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": 0.3,
-          "market": -0.9,
-          "group": 1.0,
-          "group_name": "healthcare",
-          "fund": "RSPH",
-          "own": 0.3
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "ok",
@@ -5168,15 +4880,7 @@
         "insider_sells": 2,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -0.9,
-          "market": -0.9,
-          "group": 0.7,
-          "group_name": "everyday goods",
-          "fund": "RSPS",
-          "own": -0.7
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "market_expects_decline",
@@ -5310,15 +5014,7 @@
         "insider_sells": 11,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -0.6,
-          "market": -0.9,
-          "group": 0.7,
-          "group_name": "everyday goods",
-          "fund": "RSPS",
-          "own": -0.4
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -5425,15 +5121,7 @@
         "high_proximity_note": "Only 6.1% from 52-week high \u2014 entry timing risk",
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": 0.2,
-          "market": -0.9,
-          "group": 1.0,
-          "group_name": "healthcare",
-          "fund": "RSPH",
-          "own": 0.2
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -5566,15 +5254,7 @@
         "insider_sells": 3,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -0.0,
-          "market": -0.9,
-          "group": 1.0,
-          "group_name": "healthcare",
-          "fund": "RSPH",
-          "own": -0.0
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -5714,15 +5394,7 @@
         "insider_sells": 23,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -0.6,
-          "market": -0.9,
-          "group": 1.0,
-          "group_name": "healthcare",
-          "fund": "RSPH",
-          "own": -0.6
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -5850,15 +5522,7 @@
         "high_proximity_warning": false,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": 0.9,
-          "market": -0.9,
-          "group": 1.0,
-          "group_name": "healthcare",
-          "fund": "RSPH",
-          "own": 0.9
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -5997,15 +5661,7 @@
         "insider_sells": 6,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": 0.0,
-          "market": -0.9,
-          "group": 0.5,
-          "group_name": "financial",
-          "fund": "RSPF",
-          "own": 0.4
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "ok",
@@ -6141,15 +5797,7 @@
         "insider_sells": 5,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -1.7,
-          "market": -0.9,
-          "group": 0.5,
-          "group_name": "financial",
-          "fund": "RSPF",
-          "own": -1.3
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -6282,15 +5930,7 @@
         "insider_sells": 1,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -2.0,
-          "market": -0.9,
-          "group": 0.5,
-          "group_name": "financial",
-          "fund": "RSPF",
-          "own": -1.6
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "ok",
@@ -6420,15 +6060,7 @@
         "high_proximity_note": "Only 10.8% from 52-week high \u2014 entry timing risk",
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -0.7,
-          "market": -0.9,
-          "group": 0.2,
-          "group_name": "real estate",
-          "fund": "RSPR",
-          "own": 0.1
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -6561,15 +6193,7 @@
         "insider_sells": 13,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": 1.7,
-          "market": -0.9,
-          "group": 2.3,
-          "group_name": "media and communication",
-          "fund": "RSPC",
-          "own": 0.4
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -6697,15 +6321,7 @@
         "high_proximity_warning": false,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": 0.4,
-          "market": -0.9,
-          "group": -0.1,
-          "group_name": "consumer spending",
-          "fund": "RSPD",
-          "own": 1.5
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -6834,15 +6450,7 @@
         "high_proximity_warning": false,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": 2.9,
-          "market": -0.9,
-          "group": 2.3,
-          "group_name": "media and communication",
-          "fund": "RSPC",
-          "own": 1.6
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "market_expects_decline",
@@ -6975,15 +6583,7 @@
         "insider_sells": 2,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -5.1,
-          "market": -0.9,
-          "group": -0.9,
-          "group_name": "industrial",
-          "fund": "RSPN",
-          "own": -3.2
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "ok",
@@ -7110,15 +6710,7 @@
         "short_percent_float": 5.37,
         "short_ratio": 4.2,
         "high_proximity_warning": false,
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -0.8,
-          "market": -0.9,
-          "group": 0.4,
-          "group_name": "utility",
-          "fund": "RSPU",
-          "own": -0.2
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -7282,15 +6874,7 @@
           }
         ],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -6.7,
-          "market": -0.9,
-          "group": -3.2,
-          "group_name": "chip",
-          "fund": "XSD",
-          "own": -2.6
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -7398,15 +6982,7 @@
         "insider_sells": 12,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -8.0,
-          "market": -0.9,
-          "group": -1.7,
-          "group_name": "technology",
-          "fund": "RSPT",
-          "own": -5.3
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -7539,15 +7115,7 @@
         "insider_sells": 31,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -7.1,
-          "market": -0.9,
-          "group": -3.2,
-          "group_name": "chip",
-          "fund": "XSD",
-          "own": -3.0
-        },
+        "move_split": null,
         "moved_since_rating": {
           "pct": -16.0,
           "span": "since it was rated"
@@ -7675,15 +7243,7 @@
         "high_proximity_warning": false,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -5.4,
-          "market": -0.9,
-          "group": -0.1,
-          "group_name": "consumer spending",
-          "fund": "RSPD",
-          "own": -4.3
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "market_expects_decline",
@@ -7818,15 +7378,7 @@
         "insider_sells": 5,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -3.8,
-          "market": -0.9,
-          "group": -0.9,
-          "group_name": "industrial",
-          "fund": "RSPN",
-          "own": -1.9
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "ok",
@@ -7959,15 +7511,7 @@
         "insider_sells": 1,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -2.7,
-          "market": -0.9,
-          "group": -0.9,
-          "group_name": "industrial",
-          "fund": "RSPN",
-          "own": -0.9
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "ok",
@@ -8100,15 +7644,7 @@
         "insider_sells": 0,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -2.3,
-          "market": -0.9,
-          "group": -0.1,
-          "group_name": "energy",
-          "fund": "RSPG",
-          "own": -1.3
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -8239,15 +7775,7 @@
         "insider_sells": 5,
         "conviction_holders": [],
         "hf_new_positions": [],
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": 0.4,
-          "market": -0.9,
-          "group": 2.3,
-          "group_name": "media and communication",
-          "fund": "RSPC",
-          "own": -0.9
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -8377,15 +7905,7 @@
         "short_ratio": null,
         "high_proximity_warning": true,
         "high_proximity_note": "Only 9.8% from 52-week high \u2014 entry timing risk",
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -8.2,
-          "market": -0.9,
-          "group": -1.7,
-          "group_name": "technology",
-          "fund": "RSPT",
-          "own": -5.5
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": {
           "status": "no_reliable_price",
@@ -8458,15 +7978,7 @@
         "insider_note": "0 buy(s), 13 sell(s) in past 6 months | $0 bought / $124,845,423 sold",
         "insider_buys": 0,
         "insider_sells": 13,
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -11.3,
-          "market": -0.9,
-          "group": -1.7,
-          "group_name": "technology",
-          "fund": "RSPT",
-          "own": -8.7
-        },
+        "move_split": null,
         "moved_since_rating": {
           "pct": -11.3,
           "span": "in one day"
@@ -8556,15 +8068,7 @@
         "high_proximity_warning": true,
         "high_proximity_note": "Only 7.7% from 52-week high \u2014 entry timing risk",
         "bear_check": null,
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -0.9,
-          "market": -0.9,
-          "group": null,
-          "group_name": null,
-          "fund": null,
-          "own": 0.0
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": null,
         "quality": null,
@@ -8600,15 +8104,7 @@
         "high_proximity_warning": true,
         "high_proximity_note": "Only 15.6% from 52-week high \u2014 entry timing risk",
         "bear_check": null,
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -1.6,
-          "market": -0.9,
-          "group": null,
-          "group_name": null,
-          "fund": null,
-          "own": -0.6
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": null,
         "quality": null,
@@ -8644,15 +8140,7 @@
         "high_proximity_warning": true,
         "high_proximity_note": "Only 6.7% from 52-week high \u2014 entry timing risk",
         "bear_check": null,
-        "move_split": {
-          "session": "2026-12-07",
-          "pct": -0.4,
-          "market": -0.9,
-          "group": null,
-          "group_name": null,
-          "fund": null,
-          "own": 0.6
-        },
+        "move_split": null,
         "moved_since_rating": null,
         "valuation": null,
         "quality": null,
@@ -8719,15 +8207,7 @@
             }
           ],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 1.0,
-            "market": -0.9,
-            "group": -1.7,
-            "group_name": "technology",
-            "fund": "RSPT",
-            "own": 3.7
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -8861,15 +8341,7 @@
           "insider_sells": 22,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.3,
-            "market": -0.9,
-            "group": -0.1,
-            "group_name": "consumer spending",
-            "fund": "RSPD",
-            "own": 1.4
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -9002,15 +8474,7 @@
           "insider_sells": 7,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -5.7,
-            "market": -0.9,
-            "group": -3.2,
-            "group_name": "chip",
-            "fund": "XSD",
-            "own": -1.6
-          },
+          "move_split": null,
           "moved_since_rating": {
             "pct": -15.8,
             "span": "since it was rated"
@@ -9116,15 +8580,7 @@
           "insider_sells": 7,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -2.2,
-            "market": -0.9,
-            "group": -3.2,
-            "group_name": "chip",
-            "fund": "XSD",
-            "own": 1.9
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -9255,15 +8711,7 @@
           "insider_sells": 4,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.3,
-            "market": -0.9,
-            "group": 1.0,
-            "group_name": "healthcare",
-            "fund": "RSPH",
-            "own": 0.3
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -9398,15 +8846,7 @@
           "insider_sells": 2,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.3,
-            "market": -0.9,
-            "group": 1.0,
-            "group_name": "healthcare",
-            "fund": "RSPH",
-            "own": -0.4
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "market_expects_decline",
@@ -9540,15 +8980,7 @@
           "insider_sells": 20,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.6,
-            "market": -0.9,
-            "group": 0.5,
-            "group_name": "financial",
-            "fund": "RSPF",
-            "own": 1.0
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -9669,15 +9101,7 @@
           "insider_sells": 5,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.8,
-            "market": -0.9,
-            "group": 0.7,
-            "group_name": "everyday goods",
-            "fund": "RSPS",
-            "own": -0.5
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -9810,15 +9234,7 @@
           "insider_note": "4 buy(s), 21 sell(s) in past 6 months | $255,050 bought / $191,607,766 sold",
           "insider_buys": 4,
           "insider_sells": 21,
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -7.8,
-            "market": -0.9,
-            "group": 2.3,
-            "group_name": "media and communication",
-            "fund": "RSPC",
-            "own": -9.2
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -9915,7 +9331,7 @@
           "revenue_growth": 379.3,
           "op_margin": 74.6,
           "pe": 9.123099,
-          "forward_pe": 3.3092883,
+          "forward_pe": 3.3123763,
           "short_percent_float": 2.12,
           "short_ratio": 0.8,
           "high_proximity_warning": false,
@@ -9925,15 +9341,7 @@
           "insider_sells": 11,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -6.7,
-            "market": -0.9,
-            "group": -3.2,
-            "group_name": "chip",
-            "fund": "XSD",
-            "own": -2.6
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -10065,15 +9473,7 @@
           "insider_sells": 1,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.9,
-            "market": -0.9,
-            "group": -1.7,
-            "group_name": "technology",
-            "fund": "RSPT",
-            "own": 1.8
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -10199,15 +9599,7 @@
           "high_proximity_warning": false,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -6.8,
-            "market": -0.9,
-            "group": -0.9,
-            "group_name": "industrial",
-            "fund": "RSPN",
-            "own": -5.0
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -10337,15 +9729,7 @@
           "insider_sells": 51,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -6.3,
-            "market": -0.9,
-            "group": 0.4,
-            "group_name": "utility",
-            "fund": "RSPU",
-            "own": -5.8
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -10451,15 +9835,7 @@
           "insider_sells": 7,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -3.1,
-            "market": -0.9,
-            "group": 0.4,
-            "group_name": "utility",
-            "fund": "RSPU",
-            "own": -2.6
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -10583,15 +9959,7 @@
           "insider_sells": 16,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 1.0,
-            "market": -0.9,
-            "group": 0.5,
-            "group_name": "financial",
-            "fund": "RSPF",
-            "own": 1.4
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -10727,15 +10095,7 @@
           "insider_sells": 13,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.2,
-            "market": -0.9,
-            "group": -1.7,
-            "group_name": "technology",
-            "fund": "RSPT",
-            "own": 2.8
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -10859,7 +10219,7 @@
           "revenue_growth": 5.9,
           "op_margin": 39.9,
           "pe": 23.0,
-          "forward_pe": 18.144821,
+          "forward_pe": 18.14624,
           "short_percent_float": 6.31,
           "short_ratio": 6.9,
           "high_proximity_warning": true,
@@ -10870,15 +10230,7 @@
           "insider_sells": 4,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.3,
-            "market": -0.9,
-            "group": -1.7,
-            "group_name": "technology",
-            "fund": "RSPT",
-            "own": 2.4
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -11010,15 +10362,7 @@
           "insider_sells": 6,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.3,
-            "market": -0.9,
-            "group": 1.0,
-            "group_name": "healthcare",
-            "fund": "RSPH",
-            "own": 0.3
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -11157,15 +10501,7 @@
           "insider_sells": 2,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.9,
-            "market": -0.9,
-            "group": 0.7,
-            "group_name": "everyday goods",
-            "fund": "RSPS",
-            "own": -0.7
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "market_expects_decline",
@@ -11299,15 +10635,7 @@
           "high_proximity_note": "Only 6.1% from 52-week high \u2014 entry timing risk",
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.2,
-            "market": -0.9,
-            "group": 1.0,
-            "group_name": "healthcare",
-            "fund": "RSPH",
-            "own": 0.2
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -11440,15 +10768,7 @@
           "insider_sells": 3,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.0,
-            "market": -0.9,
-            "group": 1.0,
-            "group_name": "healthcare",
-            "fund": "RSPH",
-            "own": -0.0
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -11579,15 +10899,7 @@
           "high_proximity_warning": false,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.9,
-            "market": -0.9,
-            "group": 1.0,
-            "group_name": "healthcare",
-            "fund": "RSPH",
-            "own": 0.9
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -11726,15 +11038,7 @@
           "insider_sells": 6,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.0,
-            "market": -0.9,
-            "group": 0.5,
-            "group_name": "financial",
-            "fund": "RSPF",
-            "own": 0.4
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -11870,15 +11174,7 @@
           "insider_sells": 5,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -1.7,
-            "market": -0.9,
-            "group": 0.5,
-            "group_name": "financial",
-            "fund": "RSPF",
-            "own": -1.3
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -12011,15 +11307,7 @@
           "insider_sells": 1,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -2.0,
-            "market": -0.9,
-            "group": 0.5,
-            "group_name": "financial",
-            "fund": "RSPF",
-            "own": -1.6
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -12149,15 +11437,7 @@
           "high_proximity_note": "Only 10.8% from 52-week high \u2014 entry timing risk",
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.7,
-            "market": -0.9,
-            "group": 0.2,
-            "group_name": "real estate",
-            "fund": "RSPR",
-            "own": 0.1
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -12284,15 +11564,7 @@
           "high_proximity_warning": false,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 2.9,
-            "market": -0.9,
-            "group": 2.3,
-            "group_name": "media and communication",
-            "fund": "RSPC",
-            "own": 1.6
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "market_expects_decline",
@@ -12425,15 +11697,7 @@
           "insider_sells": 2,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -5.1,
-            "market": -0.9,
-            "group": -0.9,
-            "group_name": "industrial",
-            "fund": "RSPN",
-            "own": -3.2
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -12596,15 +11860,7 @@
             }
           ],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -6.7,
-            "market": -0.9,
-            "group": -3.2,
-            "group_name": "chip",
-            "fund": "XSD",
-            "own": -2.6
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -12709,15 +11965,7 @@
           "insider_sells": 31,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -7.1,
-            "market": -0.9,
-            "group": -3.2,
-            "group_name": "chip",
-            "fund": "XSD",
-            "own": -3.0
-          },
+          "move_split": null,
           "moved_since_rating": {
             "pct": -16.0,
             "span": "since it was rated"
@@ -12845,15 +12093,7 @@
           "high_proximity_warning": false,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -5.4,
-            "market": -0.9,
-            "group": -0.1,
-            "group_name": "consumer spending",
-            "fund": "RSPD",
-            "own": -4.3
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "market_expects_decline",
@@ -12988,15 +12228,7 @@
           "insider_sells": 5,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -3.8,
-            "market": -0.9,
-            "group": -0.9,
-            "group_name": "industrial",
-            "fund": "RSPN",
-            "own": -1.9
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -13129,15 +12361,7 @@
           "insider_sells": 1,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -2.7,
-            "market": -0.9,
-            "group": -0.9,
-            "group_name": "industrial",
-            "fund": "RSPN",
-            "own": -0.9
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -13270,15 +12494,7 @@
           "insider_sells": 0,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -2.3,
-            "market": -0.9,
-            "group": -0.1,
-            "group_name": "energy",
-            "fund": "RSPG",
-            "own": -1.3
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -13407,15 +12623,7 @@
           "short_ratio": null,
           "high_proximity_warning": true,
           "high_proximity_note": "Only 9.8% from 52-week high \u2014 entry timing risk",
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -8.2,
-            "market": -0.9,
-            "group": -1.7,
-            "group_name": "technology",
-            "fund": "RSPT",
-            "own": -5.5
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -13488,15 +12696,7 @@
           "insider_note": "0 buy(s), 13 sell(s) in past 6 months | $0 bought / $124,845,423 sold",
           "insider_buys": 0,
           "insider_sells": 13,
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -11.3,
-            "market": -0.9,
-            "group": -1.7,
-            "group_name": "technology",
-            "fund": "RSPT",
-            "own": -8.7
-          },
+          "move_split": null,
           "moved_since_rating": {
             "pct": -11.3,
             "span": "in one day"
@@ -13586,15 +12786,7 @@
           "high_proximity_warning": true,
           "high_proximity_note": "Only 7.7% from 52-week high \u2014 entry timing risk",
           "bear_check": null,
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.9,
-            "market": -0.9,
-            "group": null,
-            "group_name": null,
-            "fund": null,
-            "own": 0.0
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": null,
           "quality": null,
@@ -13630,15 +12822,7 @@
           "high_proximity_warning": true,
           "high_proximity_note": "Only 15.6% from 52-week high \u2014 entry timing risk",
           "bear_check": null,
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -1.6,
-            "market": -0.9,
-            "group": null,
-            "group_name": null,
-            "fund": null,
-            "own": -0.6
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": null,
           "quality": null,
@@ -13674,15 +12858,7 @@
           "high_proximity_warning": true,
           "high_proximity_note": "Only 6.7% from 52-week high \u2014 entry timing risk",
           "bear_check": null,
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.4,
-            "market": -0.9,
-            "group": null,
-            "group_name": null,
-            "fund": null,
-            "own": 0.6
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": null,
           "quality": null,
@@ -13738,15 +12914,7 @@
           "insider_sells": 7,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 1.9,
-            "market": -0.9,
-            "group": -1.7,
-            "group_name": "technology",
-            "fund": "RSPT",
-            "own": 4.6
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -13875,15 +13043,7 @@
           "high_proximity_warning": false,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.9,
-            "market": -0.9,
-            "group": 2.3,
-            "group_name": "media and communication",
-            "fund": "RSPC",
-            "own": -0.4
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -14012,15 +13172,7 @@
           "insider_sells": 38,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 4.0,
-            "market": -0.9,
-            "group": 2.3,
-            "group_name": "media and communication",
-            "fund": "RSPC",
-            "own": 2.6
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -14145,15 +13297,7 @@
           "high_proximity_warning": false,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.8,
-            "market": -0.9,
-            "group": -3.2,
-            "group_name": "chip",
-            "fund": "XSD",
-            "own": 4.9
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -14263,15 +13407,7 @@
           "insider_sells": 0,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -4.9,
-            "market": -0.9,
-            "group": -3.2,
-            "group_name": "chip",
-            "fund": "XSD",
-            "own": -0.8
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -14349,15 +13485,7 @@
           "insider_sells": 7,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -1.1,
-            "market": -0.9,
-            "group": -1.7,
-            "group_name": "technology",
-            "fund": "RSPT",
-            "own": 1.5
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -14490,15 +13618,7 @@
           "insider_sells": 16,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -5.0,
-            "market": -0.9,
-            "group": -3.2,
-            "group_name": "chip",
-            "fund": "XSD",
-            "own": -0.9
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -14632,15 +13752,7 @@
           "insider_sells": 13,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -3.4,
-            "market": -0.9,
-            "group": -3.2,
-            "group_name": "chip",
-            "fund": "XSD",
-            "own": 0.7
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -14774,15 +13886,7 @@
           "insider_sells": 10,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -2.2,
-            "market": -0.9,
-            "group": -1.7,
-            "group_name": "technology",
-            "fund": "RSPT",
-            "own": 0.5
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -14912,15 +14016,7 @@
           "insider_sells": 0,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -1.9,
-            "market": -0.9,
-            "group": 0.4,
-            "group_name": "utility",
-            "fund": "RSPU",
-            "own": -1.4
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -15045,15 +14141,7 @@
           "insider_sells": 8,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.1,
-            "market": -0.9,
-            "group": 0.4,
-            "group_name": "utility",
-            "fund": "RSPU",
-            "own": 0.6
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "market_expects_decline",
@@ -15176,15 +14264,7 @@
           "insider_sells": 1,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -8.8,
-            "market": -0.9,
-            "group": -0.9,
-            "group_name": "industrial",
-            "fund": "RSPN",
-            "own": -6.9
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -15316,15 +14396,7 @@
           "insider_sells": 2,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -4.2,
-            "market": -0.9,
-            "group": -0.9,
-            "group_name": "industrial",
-            "fund": "RSPN",
-            "own": -2.4
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -15455,15 +14527,7 @@
           "insider_sells": 1,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -1.1,
-            "market": -0.9,
-            "group": -0.9,
-            "group_name": "industrial",
-            "fund": "RSPN",
-            "own": 0.7
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -15598,15 +14662,7 @@
           "insider_sells": 3,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -2.5,
-            "market": -0.9,
-            "group": -0.9,
-            "group_name": "industrial",
-            "fund": "RSPN",
-            "own": -0.6
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -15735,15 +14791,7 @@
           "insider_sells": 9,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -3.7,
-            "market": -0.9,
-            "group": -0.9,
-            "group_name": "industrial",
-            "fund": "RSPN",
-            "own": -1.9
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -15878,15 +14926,7 @@
           "insider_sells": 11,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.6,
-            "market": -0.9,
-            "group": 0.7,
-            "group_name": "everyday goods",
-            "fund": "RSPS",
-            "own": -0.4
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -15996,15 +15036,7 @@
           "insider_sells": 23,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.6,
-            "market": -0.9,
-            "group": 1.0,
-            "group_name": "healthcare",
-            "fund": "RSPH",
-            "own": -0.6
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -16138,15 +15170,7 @@
           "insider_sells": 13,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 1.7,
-            "market": -0.9,
-            "group": 2.3,
-            "group_name": "media and communication",
-            "fund": "RSPC",
-            "own": 0.4
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -16284,15 +15308,7 @@
           "insider_sells": 12,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -8.0,
-            "market": -0.9,
-            "group": -1.7,
-            "group_name": "technology",
-            "fund": "RSPT",
-            "own": -5.3
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -16423,15 +15439,7 @@
           "insider_sells": 5,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.4,
-            "market": -0.9,
-            "group": 2.3,
-            "group_name": "media and communication",
-            "fund": "RSPC",
-            "own": -0.9
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -16561,15 +15569,7 @@
           "high_proximity_warning": false,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -4.4,
-            "market": -0.9,
-            "group": -1.7,
-            "group_name": "technology",
-            "fund": "RSPT",
-            "own": -1.7
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -16696,15 +15696,7 @@
           "high_proximity_warning": false,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.8,
-            "market": -0.9,
-            "group": 2.3,
-            "group_name": "media and communication",
-            "fund": "RSPC",
-            "own": -2.2
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -16827,15 +15819,7 @@
           "high_proximity_warning": false,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.4,
-            "market": -0.9,
-            "group": -0.1,
-            "group_name": "consumer spending",
-            "fund": "RSPD",
-            "own": 1.5
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -16963,15 +15947,7 @@
           "short_percent_float": 5.37,
           "short_ratio": 4.2,
           "high_proximity_warning": false,
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.8,
-            "market": -0.9,
-            "group": 0.4,
-            "group_name": "utility",
-            "fund": "RSPU",
-            "own": -0.2
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -17118,15 +16094,7 @@
             }
           ],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 1.0,
-            "market": -0.9,
-            "group": -1.7,
-            "group_name": "technology",
-            "fund": "RSPT",
-            "own": 3.7
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -17259,15 +16227,7 @@
           "insider_sells": 7,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 1.9,
-            "market": -0.9,
-            "group": -1.7,
-            "group_name": "technology",
-            "fund": "RSPT",
-            "own": 4.6
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -17396,15 +16356,7 @@
           "high_proximity_warning": false,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.9,
-            "market": -0.9,
-            "group": 2.3,
-            "group_name": "media and communication",
-            "fund": "RSPC",
-            "own": -0.4
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -17535,15 +16487,7 @@
           "insider_sells": 22,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.3,
-            "market": -0.9,
-            "group": -0.1,
-            "group_name": "consumer spending",
-            "fund": "RSPD",
-            "own": 1.4
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -17676,15 +16620,7 @@
           "insider_sells": 7,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -5.7,
-            "market": -0.9,
-            "group": -3.2,
-            "group_name": "chip",
-            "fund": "XSD",
-            "own": -1.6
-          },
+          "move_split": null,
           "moved_since_rating": {
             "pct": -15.8,
             "span": "since it was rated"
@@ -17791,15 +16727,7 @@
           "insider_sells": 38,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 4.0,
-            "market": -0.9,
-            "group": 2.3,
-            "group_name": "media and communication",
-            "fund": "RSPC",
-            "own": 2.6
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -17930,15 +16858,7 @@
           "insider_note": "4 buy(s), 21 sell(s) in past 6 months | $255,050 bought / $191,607,766 sold",
           "insider_buys": 4,
           "insider_sells": 21,
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -7.8,
-            "market": -0.9,
-            "group": 2.3,
-            "group_name": "media and communication",
-            "fund": "RSPC",
-            "own": -9.2
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -18049,15 +16969,7 @@
           "insider_sells": 1,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.9,
-            "market": -0.9,
-            "group": -1.7,
-            "group_name": "technology",
-            "fund": "RSPT",
-            "own": 1.8
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -18186,15 +17098,7 @@
           "short_ratio": null,
           "high_proximity_warning": true,
           "high_proximity_note": "Only 9.8% from 52-week high \u2014 entry timing risk",
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -8.2,
-            "market": -0.9,
-            "group": -1.7,
-            "group_name": "technology",
-            "fund": "RSPT",
-            "own": -5.5
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -18267,15 +17171,7 @@
           "insider_sells": 7,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -2.2,
-            "market": -0.9,
-            "group": -3.2,
-            "group_name": "chip",
-            "fund": "XSD",
-            "own": 1.9
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -18400,15 +17296,7 @@
           "high_proximity_warning": false,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.8,
-            "market": -0.9,
-            "group": -3.2,
-            "group_name": "chip",
-            "fund": "XSD",
-            "own": 4.9
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -18518,15 +17406,7 @@
           "insider_sells": 0,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -4.9,
-            "market": -0.9,
-            "group": -3.2,
-            "group_name": "chip",
-            "fund": "XSD",
-            "own": -0.8
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -18603,15 +17483,7 @@
           "insider_sells": 16,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -5.0,
-            "market": -0.9,
-            "group": -3.2,
-            "group_name": "chip",
-            "fund": "XSD",
-            "own": -0.9
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -18730,7 +17602,7 @@
           "revenue_growth": 379.3,
           "op_margin": 74.6,
           "pe": 9.123099,
-          "forward_pe": 3.3092883,
+          "forward_pe": 3.3123763,
           "short_percent_float": 2.12,
           "short_ratio": 0.8,
           "high_proximity_warning": false,
@@ -18740,15 +17612,7 @@
           "insider_sells": 11,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -6.7,
-            "market": -0.9,
-            "group": -3.2,
-            "group_name": "chip",
-            "fund": "XSD",
-            "own": -2.6
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -18881,15 +17745,7 @@
           "insider_sells": 13,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -3.4,
-            "market": -0.9,
-            "group": -3.2,
-            "group_name": "chip",
-            "fund": "XSD",
-            "own": 0.7
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -19052,15 +17908,7 @@
             }
           ],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -6.7,
-            "market": -0.9,
-            "group": -3.2,
-            "group_name": "chip",
-            "fund": "XSD",
-            "own": -2.6
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -19165,15 +18013,7 @@
           "insider_sells": 31,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -7.1,
-            "market": -0.9,
-            "group": -3.2,
-            "group_name": "chip",
-            "fund": "XSD",
-            "own": -3.0
-          },
+          "move_split": null,
           "moved_since_rating": {
             "pct": -16.0,
             "span": "since it was rated"
@@ -19305,15 +18145,7 @@
           "insider_note": "0 buy(s), 13 sell(s) in past 6 months | $0 bought / $124,845,423 sold",
           "insider_buys": 0,
           "insider_sells": 13,
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -11.3,
-            "market": -0.9,
-            "group": -1.7,
-            "group_name": "technology",
-            "fund": "RSPT",
-            "own": -8.7
-          },
+          "move_split": null,
           "moved_since_rating": {
             "pct": -11.3,
             "span": "in one day"
@@ -19424,15 +18256,7 @@
           "insider_sells": 4,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.3,
-            "market": -0.9,
-            "group": 1.0,
-            "group_name": "healthcare",
-            "fund": "RSPH",
-            "own": 0.3
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -19567,15 +18391,7 @@
           "insider_sells": 2,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.3,
-            "market": -0.9,
-            "group": 1.0,
-            "group_name": "healthcare",
-            "fund": "RSPH",
-            "own": -0.4
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "market_expects_decline",
@@ -19712,15 +18528,7 @@
           "insider_sells": 5,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.8,
-            "market": -0.9,
-            "group": 0.7,
-            "group_name": "everyday goods",
-            "fund": "RSPS",
-            "own": -0.5
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -19848,15 +18656,7 @@
           "high_proximity_warning": false,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -5.4,
-            "market": -0.9,
-            "group": -0.1,
-            "group_name": "consumer spending",
-            "fund": "RSPD",
-            "own": -4.3
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "market_expects_decline",
@@ -19991,15 +18791,7 @@
           "insider_sells": 5,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -3.8,
-            "market": -0.9,
-            "group": -0.9,
-            "group_name": "industrial",
-            "fund": "RSPN",
-            "own": -1.9
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -20132,15 +18924,7 @@
           "insider_sells": 1,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -2.7,
-            "market": -0.9,
-            "group": -0.9,
-            "group_name": "industrial",
-            "fund": "RSPN",
-            "own": -0.9
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -20273,15 +19057,7 @@
           "insider_sells": 0,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -2.3,
-            "market": -0.9,
-            "group": -0.1,
-            "group_name": "energy",
-            "fund": "RSPG",
-            "own": -1.3
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -20412,15 +19188,7 @@
           "insider_sells": 5,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.4,
-            "market": -0.9,
-            "group": 2.3,
-            "group_name": "media and communication",
-            "fund": "RSPC",
-            "own": -0.9
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -20535,15 +19303,7 @@
           "high_proximity_warning": true,
           "high_proximity_note": "Only 7.7% from 52-week high \u2014 entry timing risk",
           "bear_check": null,
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.9,
-            "market": -0.9,
-            "group": null,
-            "group_name": null,
-            "fund": null,
-            "own": 0.0
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": null,
           "quality": null,
@@ -20579,15 +19339,7 @@
           "high_proximity_warning": true,
           "high_proximity_note": "Only 15.6% from 52-week high \u2014 entry timing risk",
           "bear_check": null,
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -1.6,
-            "market": -0.9,
-            "group": null,
-            "group_name": null,
-            "fund": null,
-            "own": -0.6
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": null,
           "quality": null,
@@ -20623,15 +19375,7 @@
           "high_proximity_warning": true,
           "high_proximity_note": "Only 6.7% from 52-week high \u2014 entry timing risk",
           "bear_check": null,
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.4,
-            "market": -0.9,
-            "group": null,
-            "group_name": null,
-            "fund": null,
-            "own": 0.6
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": null,
           "quality": null,
@@ -20687,15 +19431,7 @@
           "insider_sells": 20,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.6,
-            "market": -0.9,
-            "group": 0.5,
-            "group_name": "financial",
-            "fund": "RSPF",
-            "own": 1.0
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -20808,15 +19544,7 @@
           "high_proximity_warning": false,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.8,
-            "market": -0.9,
-            "group": 2.3,
-            "group_name": "media and communication",
-            "fund": "RSPC",
-            "own": -2.2
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -20947,15 +19675,7 @@
           "insider_sells": 7,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -1.1,
-            "market": -0.9,
-            "group": -1.7,
-            "group_name": "technology",
-            "fund": "RSPT",
-            "own": 1.5
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -21086,15 +19806,7 @@
           "high_proximity_warning": false,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -4.4,
-            "market": -0.9,
-            "group": -1.7,
-            "group_name": "technology",
-            "fund": "RSPT",
-            "own": -1.7
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -21228,15 +19940,7 @@
           "insider_sells": 10,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -2.2,
-            "market": -0.9,
-            "group": -1.7,
-            "group_name": "technology",
-            "fund": "RSPT",
-            "own": 0.5
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -21368,15 +20072,7 @@
           "insider_sells": 0,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -1.9,
-            "market": -0.9,
-            "group": 0.4,
-            "group_name": "utility",
-            "fund": "RSPU",
-            "own": -1.4
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -21501,15 +20197,7 @@
           "insider_sells": 8,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.1,
-            "market": -0.9,
-            "group": 0.4,
-            "group_name": "utility",
-            "fund": "RSPU",
-            "own": 0.6
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "market_expects_decline",
@@ -21633,15 +20321,7 @@
           "insider_sells": 51,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -6.3,
-            "market": -0.9,
-            "group": 0.4,
-            "group_name": "utility",
-            "fund": "RSPU",
-            "own": -5.8
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -21747,15 +20427,7 @@
           "insider_sells": 7,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -3.1,
-            "market": -0.9,
-            "group": 0.4,
-            "group_name": "utility",
-            "fund": "RSPU",
-            "own": -2.6
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -21880,15 +20552,7 @@
           "insider_sells": 1,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -1.1,
-            "market": -0.9,
-            "group": -0.9,
-            "group_name": "industrial",
-            "fund": "RSPN",
-            "own": 0.7
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -22021,15 +20685,7 @@
           "insider_sells": 1,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -8.8,
-            "market": -0.9,
-            "group": -0.9,
-            "group_name": "industrial",
-            "fund": "RSPN",
-            "own": -6.9
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -22157,15 +20813,7 @@
           "high_proximity_warning": false,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -6.8,
-            "market": -0.9,
-            "group": -0.9,
-            "group_name": "industrial",
-            "fund": "RSPN",
-            "own": -5.0
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -22294,15 +20942,7 @@
           "insider_sells": 2,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -4.2,
-            "market": -0.9,
-            "group": -0.9,
-            "group_name": "industrial",
-            "fund": "RSPN",
-            "own": -2.4
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -22434,15 +21074,7 @@
           "insider_sells": 3,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -2.5,
-            "market": -0.9,
-            "group": -0.9,
-            "group_name": "industrial",
-            "fund": "RSPN",
-            "own": -0.6
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -22571,15 +21203,7 @@
           "insider_sells": 9,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -3.7,
-            "market": -0.9,
-            "group": -0.9,
-            "group_name": "industrial",
-            "fund": "RSPN",
-            "own": -1.9
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -22707,15 +21331,7 @@
           "short_percent_float": 5.37,
           "short_ratio": 4.2,
           "high_proximity_warning": false,
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.8,
-            "market": -0.9,
-            "group": 0.4,
-            "group_name": "utility",
-            "fund": "RSPU",
-            "own": -0.2
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -22850,15 +21466,7 @@
           "insider_sells": 16,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 1.0,
-            "market": -0.9,
-            "group": 0.5,
-            "group_name": "financial",
-            "fund": "RSPF",
-            "own": 1.4
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -22994,15 +21602,7 @@
           "insider_sells": 13,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.2,
-            "market": -0.9,
-            "group": -1.7,
-            "group_name": "technology",
-            "fund": "RSPT",
-            "own": 2.8
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -23126,7 +21726,7 @@
           "revenue_growth": 5.9,
           "op_margin": 39.9,
           "pe": 23.0,
-          "forward_pe": 18.144821,
+          "forward_pe": 18.14624,
           "short_percent_float": 6.31,
           "short_ratio": 6.9,
           "high_proximity_warning": true,
@@ -23137,15 +21737,7 @@
           "insider_sells": 4,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.3,
-            "market": -0.9,
-            "group": -1.7,
-            "group_name": "technology",
-            "fund": "RSPT",
-            "own": 2.4
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -23279,15 +21871,7 @@
           "insider_sells": 6,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.3,
-            "market": -0.9,
-            "group": 1.0,
-            "group_name": "healthcare",
-            "fund": "RSPH",
-            "own": 0.3
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -23421,15 +22005,7 @@
           "high_proximity_note": "Only 6.1% from 52-week high \u2014 entry timing risk",
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.2,
-            "market": -0.9,
-            "group": 1.0,
-            "group_name": "healthcare",
-            "fund": "RSPH",
-            "own": 0.2
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -23562,15 +22138,7 @@
           "insider_sells": 3,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.0,
-            "market": -0.9,
-            "group": 1.0,
-            "group_name": "healthcare",
-            "fund": "RSPH",
-            "own": -0.0
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -23710,15 +22278,7 @@
           "insider_sells": 23,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.6,
-            "market": -0.9,
-            "group": 1.0,
-            "group_name": "healthcare",
-            "fund": "RSPH",
-            "own": -0.6
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -23846,15 +22406,7 @@
           "high_proximity_warning": false,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.9,
-            "market": -0.9,
-            "group": 1.0,
-            "group_name": "healthcare",
-            "fund": "RSPH",
-            "own": 0.9
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -23996,15 +22548,7 @@
           "insider_sells": 2,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.9,
-            "market": -0.9,
-            "group": 0.7,
-            "group_name": "everyday goods",
-            "fund": "RSPS",
-            "own": -0.7
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "market_expects_decline",
@@ -24138,15 +22682,7 @@
           "insider_sells": 11,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.6,
-            "market": -0.9,
-            "group": 0.7,
-            "group_name": "everyday goods",
-            "fund": "RSPS",
-            "own": -0.4
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -24259,15 +22795,7 @@
           "insider_sells": 6,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.0,
-            "market": -0.9,
-            "group": 0.5,
-            "group_name": "financial",
-            "fund": "RSPF",
-            "own": 0.4
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -24403,15 +22931,7 @@
           "insider_sells": 5,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -1.7,
-            "market": -0.9,
-            "group": 0.5,
-            "group_name": "financial",
-            "fund": "RSPF",
-            "own": -1.3
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -24544,15 +23064,7 @@
           "insider_sells": 1,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -2.0,
-            "market": -0.9,
-            "group": 0.5,
-            "group_name": "financial",
-            "fund": "RSPF",
-            "own": -1.6
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -24684,15 +23196,7 @@
           "high_proximity_note": "Only 10.8% from 52-week high \u2014 entry timing risk",
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -0.7,
-            "market": -0.9,
-            "group": 0.2,
-            "group_name": "real estate",
-            "fund": "RSPR",
-            "own": 0.1
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -24827,15 +23331,7 @@
           "insider_sells": 13,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 1.7,
-            "market": -0.9,
-            "group": 2.3,
-            "group_name": "media and communication",
-            "fund": "RSPC",
-            "own": 0.4
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -24963,15 +23459,7 @@
           "high_proximity_warning": false,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 0.4,
-            "market": -0.9,
-            "group": -0.1,
-            "group_name": "consumer spending",
-            "fund": "RSPD",
-            "own": 1.5
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -25100,15 +23588,7 @@
           "high_proximity_warning": false,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": 2.9,
-            "market": -0.9,
-            "group": 2.3,
-            "group_name": "media and communication",
-            "fund": "RSPC",
-            "own": 1.6
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "market_expects_decline",
@@ -25243,15 +23723,7 @@
           "insider_sells": 2,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -5.1,
-            "market": -0.9,
-            "group": -0.9,
-            "group_name": "industrial",
-            "fund": "RSPN",
-            "own": -3.2
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "ok",
@@ -25387,15 +23859,7 @@
           "insider_sells": 12,
           "conviction_holders": [],
           "hf_new_positions": [],
-          "move_split": {
-            "session": "2026-12-07",
-            "pct": -8.0,
-            "market": -0.9,
-            "group": -1.7,
-            "group_name": "technology",
-            "fund": "RSPT",
-            "own": -5.3
-          },
+          "move_split": null,
           "moved_since_rating": null,
           "valuation": {
             "status": "no_reliable_price",
@@ -33891,20 +32355,20 @@
     ]
   },
   "market_panel": {
-    "session": "2026-12-07",
-    "sp500": -0.95,
-    "nasdaq100": -1.57,
-    "treasury": 5.0,
-    "treasury_before": 5.02,
-    "up": 19,
-    "counted": 62,
+    "session": "2026-12-04",
+    "sp500": -1.5,
+    "nasdaq100": -2.64,
+    "treasury": 5.02,
+    "treasury_before": 5.08,
+    "up": 0,
+    "counted": 0,
     "best": {
-      "name": "media and communication",
-      "pct": 1.34
+      "name": "healthcare",
+      "pct": 1.47
     },
     "worst": {
       "name": "chip",
-      "pct": -4.12
+      "pct": -5.98
     }
   },
   "news_timelines": {
@@ -40484,7 +38948,7 @@
         "drawdown_pct": -46.0,
         "price": 678.12,
         "pe": 9.123099,
-        "forward_pe": 3.3092883,
+        "forward_pe": 3.3123763,
         "verdict": "WATCHLIST",
         "next_action": "WAIT \u2014 Cyclical memory leader trading at 3.6x forward earnings with net cash and management-guided tighter supply through 2028."
       },
