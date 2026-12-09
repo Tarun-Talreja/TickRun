@@ -106,6 +106,15 @@ def _ttm_capex(t) -> float | None:
     return float(-quarters.iloc[:4].sum()) if _four_in_a_row(quarters) else None
 
 
+def _quarterly_revenue(income):
+    """Revenue by quarter. Yahoo stopped sending "Total Revenue" in early Dec 2026;
+    gross profit plus cost of revenue is the same figure. Not "Operating Revenue":
+    for Visa that is 27% higher than what it reports."""
+    if "Total Revenue" in income.index:
+        return income.loc["Total Revenue"]
+    return income.loc["Gross Profit"] + income.loc["Cost Of Revenue"]
+
+
 def _latest_op_margin(t, info: dict) -> float | None:
     """Reported operating margin of the latest quarter, as a percent.
 
@@ -116,7 +125,7 @@ def _latest_op_margin(t, info: dict) -> float | None:
     try:
         income = t.quarterly_income_stmt
         latest = income.columns.max()
-        margin = income.loc["Operating Income", latest] / income.loc["Total Revenue", latest]
+        margin = income.loc["Operating Income", latest] / _quarterly_revenue(income)[latest]
     except (KeyError, TypeError, ValueError, ZeroDivisionError):
         margin = None
     if margin is None or margin != margin:
@@ -127,7 +136,7 @@ def _latest_op_margin(t, info: dict) -> float | None:
 def _latest_quarter(t, fx: float | None) -> dict:
     """The newest reported quarter, so notes quote it instead of remembering one."""
     try:
-        revenue = t.quarterly_income_stmt.loc["Total Revenue"].dropna()
+        revenue = _quarterly_revenue(t.quarterly_income_stmt).dropna()
         latest = revenue.index.max()
         return {"latest_quarter_end": latest.date().isoformat(),
                 "latest_quarter_revenue": float(revenue[latest]) * fx if fx else None}

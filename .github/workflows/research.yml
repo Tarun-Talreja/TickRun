@@ -27,6 +27,8 @@ concurrency:
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+  # Without this a cancelled run's log stops at the last finished ticker, hiding what hung.
+  PYTHONUNBUFFERED: "1"
 
 jobs:
   research:

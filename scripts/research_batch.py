@@ -51,6 +51,9 @@ RUN_BUDGET_SECONDS = 20 * 60
 # free tier failed 3 in a row and landed nothing, so stop early and leave the
 # queue for the next overnight run.
 MAX_FAILS_IN_A_ROW = 2
+# The budget above is only checked between tickers. This ends one that hangs, so the
+# status file, dashboard rebuild and commit still run.
+TICKER_TIMEOUT_SECONDS = 15 * 60
 
 # Index/benchmark ETFs are tracked for context, not as buy candidates —
 # spending a research slot on them starves real names in the queue.
@@ -204,6 +207,16 @@ def write_status(*, attempted: int, landed: list, failures: list) -> None:
         }, f, indent=2)
 
 
+def research_one(ticker: str) -> bool:
+    try:
+        result = subprocess.run([sys.executable, RESEARCH_SCRIPT, ticker],
+                                cwd=SCRIPT_DIR, timeout=TICKER_TIMEOUT_SECONDS)
+    except subprocess.TimeoutExpired:
+        print(f"   ⚠ {ticker} took over {TICKER_TIMEOUT_SECONDS // 60} minutes — stopped it")
+        return False
+    return result.returncode == 0
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--max", type=int, default=MAX_PER_RUN,
@@ -245,11 +258,7 @@ def main():
             tickers = tickers[:i]
             break
         print(f"── {ticker} " + "─" * 40)
-        result = subprocess.run(
-            [sys.executable, RESEARCH_SCRIPT, ticker],
-            cwd=SCRIPT_DIR,
-        )
-        if result.returncode != 0:
+        if not research_one(ticker):
             failures.append(ticker)
             fails_in_a_row += 1
             # A short pause after a failure — back-to-back-to-back API errors
