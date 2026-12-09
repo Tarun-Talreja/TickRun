@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:04:11Z",
+  "generated_at": "2026-12-09T19:18:56Z",
   "date": "2026-12-09",
   "first_run": false,
   "items": [
@@ -23,7 +23,7 @@
       "priority": 3,
       "kind": "mover",
       "ticker": "MU",
-      "headline": "MU \u25b2 +10.4%",
+      "headline": "MU \u25b2 +9.1%",
       "detail": "No clear company headline found for this move.",
       "action": "Its AI opinion is from Tue Dec 1 and doesn't account for anything since."
     },
@@ -31,25 +31,9 @@
       "priority": 3,
       "kind": "mover",
       "ticker": "CBRS",
-      "headline": "CBRS \u25b2 +7.5%",
+      "headline": "CBRS \u25b2 +5.3%",
       "detail": "No clear company headline found for this move.",
       "action": "Its AI opinion is from Sat Dec 5 and doesn't account for anything since."
-    },
-    {
-      "priority": 3,
-      "kind": "mover",
-      "ticker": "NBIS",
-      "headline": "NBIS \u25b2 +6.8%",
-      "detail": "No clear company headline found for this move.",
-      "action": "Its AI opinion is from Sat Dec 5 and doesn't account for anything since."
-    },
-    {
-      "priority": 3,
-      "kind": "mover_summary",
-      "ticker": "",
-      "headline": "1 more names moved 5%+",
-      "detail": null,
-      "action": "Full list in Signals."
     },
     {
       "priority": 5,
@@ -58,8 +42,24 @@
       "headline": "NVDA label changed: Passes checks \u2192 Serious news",
       "detail": "The company said it can't file its quarterly report on time, and that earlier financial or internal-control conclusions can't be relied on (SEC filing, 2026-12-04)",
       "action": null
+    },
+    {
+      "priority": 5,
+      "kind": "verdict_change",
+      "ticker": "NBIS",
+      "headline": "NBIS label changed: Serious news \u2192 Not enough data",
+      "detail": "Only 0 of 5 checks have figures",
+      "action": null
+    },
+    {
+      "priority": 5,
+      "kind": "verdict_change",
+      "ticker": "APP",
+      "headline": "APP label changed: Passes checks \u2192 Serious news",
+      "detail": "AppLovin's e-commerce surge is driven by shell and scam storefronts tied to Asia's scam economy, alleges short seller Culper Research (Dealroom, 2026-12-09)",
+      "action": null
     }
   ],
-  "hidden_count": 2,
+  "hidden_count": 0,
   "quiet_day": false
 }
