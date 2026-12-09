@@ -39,17 +39,61 @@ _SERIOUS_RE = re.compile(
     r"(?:withdraws?|pulls?|suspends?) (?:[\w-]+ ){0,3}(?:guidance|outlook|forecast)|going concern|bankrupt|"
     r"delist|accounting (?:probe|irregular)|"
     r"(?:cuts?|lowers?|slashes) (?:[\w-]+ ){0,3}(?:guidance|outlook)", re.IGNORECASE)
+# A notice of late filing is serious news by itself. NVIDIA's of 2026-12-04 also said its
+# own and its auditor's internal-control conclusions "should no longer be relied upon".
+LATE_FORMS = {"NT 10-Q": "quarterly", "NT 10-K": "annual"}
+NON_RELIANCE_RE = re.compile(r"should\s+no\s+longer\s+be\s+relied\s+upon", re.IGNORECASE)
+NON_RELIANCE_NOTE = "and that earlier financial or internal-control conclusions can't be relied on"
+FILING_URL = "https://www.sec.gov/Archives/edgar/data/{cik}/{accession}/{document}"
 # Law firms advertise for clients after any fall, and that isn't an event.
 _NOISE_RE = re.compile(r"class action|law (?:firm|offices)|shareholder alert|investors? (?:who|with)|deadline|"
                        r"reminds|anti-fraud|fraud (?:detection|prevention|protection|tool)|fight fraud|\?", re.IGNORECASE)
 
 
-def filing_events(recent: dict, today: date) -> list[dict]:
+def _filing_url(cik: str | None, accession: str, document: str | None) -> str | None:
+    if not (cik and document):
+        return None
+    return FILING_URL.format(cik=int(cik), accession=accession.replace("-", ""), document=document)
+
+
+def filing_events(recent: dict, today: date, cik: str | None = None) -> list[dict]:
     since = (today - timedelta(days=FILING_DAYS)).isoformat()
-    rows = zip(recent["form"], recent["filingDate"], recent["items"], recent["accessionNumber"])
-    return [{"date": filed, "source": "SEC filing", "text": f"The company {SERIOUS_ITEMS[item]}", "accession": acc}
-            for form, filed, items, acc in rows if form.startswith("8-K") and filed >= since
-            for item in items.split(",") if item in SERIOUS_ITEMS]
+    documents = recent.get("primaryDocument") or [None] * len(recent["form"])
+    rows = zip(recent["form"], recent["filingDate"], recent["items"], recent["accessionNumber"], documents)
+    events = []
+    for form, filed, items, acc, document in rows:
+        if filed < since:
+            continue
+        if form in LATE_FORMS:
+            events.append({"date": filed, "source": "SEC filing", "accession": acc, "late": True,
+                           "text": f"The company said it can't file its {LATE_FORMS[form]} report on time",
+                           "url": _filing_url(cik, acc, document)})
+        elif form.startswith("8-K"):
+            events += [{"date": filed, "source": "SEC filing", "text": f"The company {SERIOUS_ITEMS[item]}",
+                        "accession": acc} for item in items.split(",") if item in SERIOUS_ITEMS]
+    return events
+
+
+def with_non_reliance(events: list[dict], fetch) -> list[dict]:
+    """Late notices that also say earlier conclusions can't be relied on. `fetch(url)` returns the
+    filing's text; one that can't be read keeps its plain late-filing event."""
+    out = []
+    for event in events:
+        if event.get("late") and event.get("url"):
+            try:
+                if NON_RELIANCE_RE.search(fetch(event["url"])):
+                    event = {**event, "text": f"{event['text']}, {NON_RELIANCE_NOTE}"}
+            except (requests.RequestException, ValueError) as exc:
+                print(f"⚠ couldn't read {event['url']}: {str(exc)[:80]}")
+        out.append(event)
+    return out
+
+
+def _fetch_text(url: str) -> str:
+    response = requests.get(url, headers=HEADERS, timeout=30)
+    response.raise_for_status()
+    time.sleep(REQUEST_GAP_SECONDS)
+    return response.text
 
 
 def newer_results(recent: dict) -> str | None:
@@ -76,7 +120,7 @@ def main() -> None:
             response = requests.get(SUBMISSIONS_URL.format(cik=record["cik"]), headers=HEADERS, timeout=30)
             response.raise_for_status()
             recent = response.json()["filings"]["recent"]
-            filings = filing_events(recent, today)
+            filings = with_non_reliance(filing_events(recent, today, record["cik"]), _fetch_text)
             results = None if ticker in MEASURES else newer_results(recent)
         except (requests.RequestException, ValueError, KeyError) as exc:
             print(f"⚠ {ticker}: {str(exc)[:100]}")
