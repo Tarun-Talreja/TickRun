@@ -20,8 +20,9 @@ Usage:
 
 import json
 import os
+import re
 import sys
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from io_utils import load_json as _load
@@ -57,12 +58,35 @@ def market_line(quotes: dict, prices_as_of: str | None) -> str | None:
     return f"{_day(day.isoformat())}: the S&P 500 {_moved(spy)} and the Nasdaq 100 {_moved(qqq)}."
 
 
-def movers_line(movers: list[dict] | None) -> str | None:
+_QUOTED = re.compile(r"headline: \u201c(?P<title>.+?)\u201d(?: \((?P<pub>[^()]*)\))?\.")
+
+
+def _in_saved_news(mover: dict, news: dict) -> bool:
+    """Whether the headline in this mover's reason is in the saved news, as the check reads it.
+    The explainer fetches live, and the two can differ: NBIS on 2026-12-04."""
+    quoted = _QUOTED.search(mover.get("reason") or "")
+    if not quoted:
+        return False
+    day = mover["reason"].split(" headline:")[0]
+
+    def shown(iso: str) -> str:
+        published = date.fromisoformat(iso)
+        return f"{published:%b} {published.day}"
+
+    return any(n.get("title") == quoted["title"] and n.get("date") and shown(n["date"]) == day
+               and (not quoted["pub"] or n.get("publisher") == quoted["pub"])
+               for n in news.get(mover["ticker"], []))
+
+
+def movers_line(movers: list[dict] | None, news: dict | None = None) -> str | None:
     stocks = [m for m in movers or [] if m["ticker"] not in INDEX_FUNDS and m.get("pct") is not None]
     if not stocks:
         return None
-    listed = ", ".join(f"{m['ticker']} {m['pct']:+.1f}%" for m in stocks[:TOP_MOVERS])
-    lead = next((m for m in stocks if "headline:" in (m.get("reason") or "")), None)
+    shown = stocks[:TOP_MOVERS]
+    listed = ", ".join(f"{m['ticker']} {m['pct']:+.1f}%" for m in shown)
+    # Only a listed mover can lead, and only with a headline the saved news has.
+    lead = next((m for m in shown if "headline:" in (m.get("reason") or "")
+                 and (news is None or _in_saved_news(m, news))), None)
     quote = f" {lead['ticker']}, {lead['reason'].split(' The whole market')[0]}" if lead else ""
     return f"Biggest moves you follow: {listed}.{quote}"
 
@@ -74,10 +98,10 @@ def earnings_line(earnings: list[dict]) -> str | None:
 
 
 def summary(quotes: dict, prices_as_of: str | None, movers: list[dict] | None,
-            earnings: list[dict]) -> str | None:
+            earnings: list[dict], news: dict | None = None) -> str | None:
     """Built in code from saved data. A model wrote this until 2026-11-23, when it said
     no company headline explained any move on the day NVDA's CEO came back."""
-    lines = [market_line(quotes, prices_as_of), movers_line(movers), earnings_line(earnings)]
+    lines = [market_line(quotes, prices_as_of), movers_line(movers, news), earnings_line(earnings)]
     return " ".join(line for line in lines if line) or None
 
 
@@ -130,7 +154,8 @@ def main():
         c["ticker"] for c in wl.get("all", []) if c.get("data_ok") is False
     ]
 
-    narrative = summary(_load(QUOTES_PATH).get("tickers", {}), prices_as_of, movers, earnings)
+    narrative = summary(_load(QUOTES_PATH).get("tickers", {}), prices_as_of, movers, earnings,
+                        _load(NEWS_PATH).get("news", {}))
 
     digest = {
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
