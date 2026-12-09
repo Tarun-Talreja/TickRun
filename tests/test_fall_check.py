@@ -60,3 +60,34 @@ def test_missing_lines_mean_unexplained():
 
 def test_unknown_reason_is_unexplained():
     assert verified_fall_reason(_note("unknown", "none"), SOURCE) is None
+
+
+# NVDA, 2026-12-08: 46% below its high, a note with a real reason and a real quote, and the
+# reason was dropped because "delays" and "investigates" were not on the list of falling words.
+NVDA_HEADLINE = "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer"
+
+
+def _nvda(headline):
+    return f"{HEADLINES_MARKER}]\n- {headline} (CNBC)\n"
+
+
+def test_bad_news_that_is_not_a_price_move_can_explain_a_fall():
+    note = _note("A delayed filing and an investigation.", NVDA_HEADLINE)
+    assert verified_fall_reason(note, _nvda(NVDA_HEADLINE)) == "A delayed filing and an investigation."
+
+
+def test_other_bad_news_wording_is_accepted():
+    for headline in ("Piper Sandler Downgrades General Mills to Neutral From Overweight",
+                     "Microsoft Faces Consumer Probes Over Microsoft 365 And Copilot Changes",
+                     "Adobe Second-Quarter Results Top Estimates; CFO Resigns"):
+        assert verified_fall_reason(_note("x", headline), _nvda(headline)) == "x"
+
+
+def test_mixed_headline_cannot_explain_a_fall():
+    for headline in ("Shrugs off delay as shares rise", "Datadog upgraded, Accenture downgraded: top analyst calls"):
+        assert verified_fall_reason(_note("x", headline), _nvda(headline)) is None
+
+
+def test_law_firm_notices_do_not_count():
+    headline = "SueWallSt Reminds Shareholders of a Lead Plaintiff Deadline in AppLovin Corporation"
+    assert verified_fall_reason(_note("x", headline), _nvda(headline)) is None
