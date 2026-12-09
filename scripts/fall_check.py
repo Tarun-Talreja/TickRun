@@ -18,8 +18,11 @@ FALL_THRESHOLD_PCT = -25.0
 _DOWN_RE = re.compile(
     r"\b(?:plunge\w*|sinks?|sank|falls?|fell|drops?|tumbl\w+|slump\w*|slides?|selloff|sell-off|"
     r"rout|crash\w*|declin\w+|weak\w*|miss(?:es)?|cuts?|lower\w*|down|worr\w+|concerns?|fears?|"
-    r"squeez\w+|hit|hurt\w*|loses?|losses)\b", re.IGNORECASE)
-_UP_RE = re.compile(r"\b(?:rises?|rose|surg\w+|soar\w*|jumps?|rall\w+|climbs?|gains?|pops?)\b",
+    r"squeez\w+|hit|hurt\w*|loses?|losses|"
+    # Bad news that isn't a price move: NVDA's 10-Q delay and sales-chief probe, 2026-12.
+    r"delay\w*|investigat\w*|probe\w*|subpoena\w*|restat\w+|downgrad\w+|resign\w*)\b",
+    re.IGNORECASE)
+_UP_RE = re.compile(r"\b(?:rises?|rose|surg\w+|soar\w*|jumps?|rall\w+|climbs?|gains?|pops?|upgrad\w+)\b",
                     re.IGNORECASE)
 
 _REASON_RE = re.compile(r"^[\s*_#-]*WHY_IT_FELL[\s*_]*:[\s*_]*(.+)$", re.MULTILINE)
