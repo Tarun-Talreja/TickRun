@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T03:45:58Z",
-  "narrative": null,
+  "generated_at": "2026-12-11T06:34:16Z",
+  "narrative": "Thu Dec 10: the S&P 500 fell 2.9% and the Nasdaq 100 fell 3.2%. Biggest moves you follow: POWL -12.0%, NBIS -9.9%, SNDK -8.6%, CRDO -7.9%. POWL, Dec 10 headline: \u201cPowell Industries slides as broad selloff appears to outweigh strong recent fundamentals\u201d (Quiver Quantitative). Earnings next: GIS Thu Dec 17, MU Thu Dec 17.",
   "buy_ready": [
     {
       "ticker": "MSFT",
@@ -232,16 +232,16 @@
     {
       "ticker": "POWL",
       "pct": -11.98,
-      "reason": "Dec 10 headline: \u201cPowell Industries (POWL) Falls 8% as Industrials Sell Off in Broad Market Retreat\u201d (GuruFocus). The whole market moved the same way (Nasdaq 100 -3.2%, S&P 500 -2.9%)."
+      "reason": "Dec 10 headline: \u201cPowell Industries slides as broad selloff appears to outweigh strong recent fundamentals\u201d (Quiver Quantitative). The whole market moved the same way (Nasdaq 100 -3.2%, S&P 500 -2.9%)."
     },
     {
       "ticker": "NBIS",
       "pct": -9.87,
-      "reason": "Dec 10 headline: \u201cNebius Sinks 7% as Nvidia Flags Neocloud Financing Delays: Cramer Says \u201cThe Winnowing Out Is Beginning\u201d\u201d (TIKR.com). The whole market moved the same way (Nasdaq 100 -3.2%, S&P 500 -2.9%)."
+      "reason": "Dec 10 headline: \u201cNebius Sinks 7% as Nvidia Flags Neocloud Financing Delays: Cramer Says \u201cThe Winnowing Out Is Beginning\u201d\u201d (Yahoo Finance). The whole market moved the same way (Nasdaq 100 -3.2%, S&P 500 -2.9%)."
     },
     {
       "ticker": "SNDK",
-      "pct": -8.54,
+      "pct": -8.55,
       "reason": "The whole market moved the same way (Nasdaq 100 -3.2%, S&P 500 -2.9%). No clear company headline found for this move."
     },
     {
@@ -251,12 +251,12 @@
     },
     {
       "ticker": "VRT",
-      "pct": -7.86,
+      "pct": -7.87,
       "reason": "The whole market moved the same way (Nasdaq 100 -3.2%, S&P 500 -2.9%). No clear company headline found for this move."
     },
     {
       "ticker": "FIX",
-      "pct": -7.06,
+      "pct": -7.01,
       "reason": "The whole market moved the same way (Nasdaq 100 -3.2%, S&P 500 -2.9%). No clear company headline found for this move."
     }
   ],
@@ -265,17 +265,22 @@
     {
       "ticker": "GIS",
       "date": "2026-12-17",
-      "days_until": 7
+      "days_until": 6
     },
     {
       "ticker": "MU",
       "date": "2026-12-17",
-      "days_until": 7
+      "days_until": 6
     },
     {
       "ticker": "PAYX",
       "date": "2026-12-22",
-      "days_until": 12
+      "days_until": 11
+    },
+    {
+      "ticker": "STZ",
+      "date": "2027-01-06",
+      "days_until": 26
     }
   ],
   "sec_stakes": [
@@ -288,9 +293,5 @@
   "data_warnings": [
     "ASML",
     "TSM"
-  ],
-  "withheld": [
-    "COST reports Thu Dec 10 but isn't in the earnings list"
-  ],
-  "rejected_text": "Thu Dec 10: the S&P 500 fell 2.9% and the Nasdaq 100 fell 3.2%. Biggest moves you follow: POWL -12.0%, NBIS -9.9%, SNDK -8.5%, CRDO -7.9%. POWL, Dec 10 headline: \u201cPowell Industries (POWL) Falls 8% as Industrials Sell Off in Broad Market Retreat\u201d (GuruFocus). Earnings next: GIS Thu Dec 17, MU Thu Dec 17."
+  ]
 }
