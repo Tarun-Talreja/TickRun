@@ -33,7 +33,7 @@
     "BWXT": "Passes checks",
     "NVT": "Passes checks",
     "POWL": "Passes checks",
-    "MA": "Not enough data",
+    "MA": "Serious news",
     "ADP": "Passes checks",
     "PAYX": "Passes checks",
     "DHR": "Passes checks",
@@ -137,7 +137,7 @@
     "ASML",
     "TSM"
   ],
-  "day": "2026-12-11",
+  "day": "2026-12-12",
   "base": {
     "at_target": [],
     "labels": {
@@ -156,7 +156,7 @@
       "TSM": "Not enough data",
       "NOW": "Passes checks",
       "AMD": "Passes checks",
-      "NBIS": "Serious news",
+      "NBIS": "Not enough data",
       "LITE": "Fails checks",
       "RDDT": "Fails checks",
       "MU": "Fails checks",
@@ -212,7 +212,7 @@
       "GOOGL": "RESEARCH-WORTHY",
       "AMZN": "WATCHLIST",
       "NVDA": "WATCHLIST",
-      "META": "RESEARCH-WORTHY",
+      "META": "WATCHLIST",
       "AVGO": "RESEARCH-WORTHY",
       "LLY": "WATCHLIST",
       "UNH": "WATCHLIST",
@@ -222,7 +222,7 @@
       "TSM": "RESEARCH-WORTHY",
       "NOW": "RESEARCH-WORTHY",
       "AMD": "RESEARCH-WORTHY",
-      "NBIS": "WATCHLIST",
+      "NBIS": "PASS",
       "LITE": "PASS",
       "RDDT": "PASS",
       "MU": "WATCHLIST",
@@ -232,7 +232,7 @@
       "CEG": "RESEARCH-WORTHY",
       "VST": "RESEARCH-WORTHY",
       "VRT": "RESEARCH-WORTHY",
-      "GEV": "WATCHLIST",
+      "GEV": "RESEARCH-WORTHY",
       "ETN": "RESEARCH-WORTHY",
       "OKLO": "WATCHLIST",
       "TLN": "WATCHLIST",
@@ -272,9 +272,7 @@
       "QQQ": "WATCHLIST",
       "^TNX": "WATCHLIST"
     },
-    "sec_stakes": [
-      "NBIS:2026-12-02"
-    ],
+    "sec_stakes": [],
     "data_bad": [
       "ASML",
       "TSM"
