@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T04:51:43Z",
-  "narrative": null,
+  "generated_at": "2026-12-16T06:30:37Z",
+  "narrative": "Tue Dec 15: the S&P 500 fell 1.3% and the Nasdaq 100 fell 0.8%. Biggest moves you follow: CBRS +6.8%, FLUT +5.1%. Earnings next: GIS Thu Dec 17, MU Thu Dec 17, PAYX Tue Dec 22.",
   "buy_ready": [
     {
       "ticker": "MSFT",
@@ -191,7 +191,7 @@
     },
     {
       "ticker": "FLUT",
-      "pct": 5.18,
+      "pct": 5.14,
       "reason": "No clear company headline found for this move."
     }
   ],
@@ -200,31 +200,27 @@
     {
       "ticker": "GIS",
       "date": "2026-12-17",
-      "days_until": 2
+      "days_until": 1
     },
     {
       "ticker": "MU",
       "date": "2026-12-17",
-      "days_until": 2
+      "days_until": 1
     },
     {
       "ticker": "PAYX",
       "date": "2026-12-22",
-      "days_until": 7
+      "days_until": 6
     },
     {
       "ticker": "STZ",
       "date": "2027-01-06",
-      "days_until": 22
+      "days_until": 21
     }
   ],
   "sec_stakes": [],
   "data_warnings": [
     "ASML",
     "TSM"
-  ],
-  "withheld": [
-    "FLUT shown as +5.2% but its quote says +5.14%"
-  ],
-  "rejected_text": "Tue Dec 15: the S&P 500 fell 1.3% and the Nasdaq 100 fell 0.8%. Biggest moves you follow: CBRS +6.8%, FLUT +5.2%. Earnings next: GIS Thu Dec 17, MU Thu Dec 17, PAYX Tue Dec 22."
+  ]
 }
