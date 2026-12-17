@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T02:18:30Z",
+  "generated_at": "2026-12-17T10:47:23Z",
   "rules": {
     "roth": "Highest-growth convictions, REITs, and high-yield payers \u2014 shelter what is taxed hardest.",
     "taxable": "Broad-market index ETFs and anything you may need before 59.5.",
     "high_yield_threshold_pct": 3.0
   },
   "counts": {
-    "roth": 56,
+    "roth": 55,
     "taxable": 2
   },
   "roth": [
@@ -111,16 +111,6 @@
       "reason": "6.0% yield is taxed every year in a taxable account whether or not you sell \u2014 there is no deferral. Note this overrides the 'boring goes taxable' instinct: the criterion is taxability, not volatility."
     },
     {
-      "ticker": "GIS",
-      "name": "GIS",
-      "theme": "defensive_income",
-      "verdict": "WATCHLIST",
-      "div_yield_pct": 8.06,
-      "account": "ROTH",
-      "priority": "high",
-      "reason": "8.1% yield is taxed every year in a taxable account whether or not you sell \u2014 there is no deferral. Note this overrides the 'boring goes taxable' instinct: the criterion is taxability, not volatility."
-    },
-    {
       "ticker": "INVH",
       "name": "INVH",
       "theme": "real_estate",
@@ -181,21 +171,11 @@
       "reason": "Highest-conviction growth pick (12% revenue growth) \u2014 the names most likely to compound hardest belong where the gain is never taxed."
     },
     {
-      "ticker": "NOW",
-      "name": "ServiceNow, Inc.",
-      "theme": "cybersecurity",
-      "verdict": "RESEARCH-WORTHY",
-      "div_yield_pct": null,
-      "account": "ROTH",
-      "priority": "high",
-      "reason": "Highest-conviction growth pick (20% revenue growth) \u2014 the names most likely to compound hardest belong where the gain is never taxed."
-    },
-    {
       "ticker": "NVT",
       "name": "nVent Electric plc",
       "theme": "power_grid",
       "verdict": "RESEARCH-WORTHY",
-      "div_yield_pct": 0.73,
+      "div_yield_pct": 0.8,
       "account": "ROTH",
       "priority": "high",
       "reason": "Highest-conviction growth pick (44% revenue growth) \u2014 the names most likely to compound hardest belong where the gain is never taxed."
@@ -425,7 +405,7 @@
       "name": "Eli Lilly and Company",
       "theme": "uncategorized",
       "verdict": "WATCHLIST",
-      "div_yield_pct": 0.52,
+      "div_yield_pct": 0.6,
       "account": "ROTH",
       "priority": "medium",
       "reason": "Individual stock held for long-term gains \u2014 capital gains and any dividends go untaxed in the Roth. Default for single-name picks."
@@ -466,6 +446,16 @@
       "theme": "edge_ai_silicon",
       "verdict": "WATCHLIST",
       "div_yield_pct": 0.07,
+      "account": "ROTH",
+      "priority": "medium",
+      "reason": "Individual stock held for long-term gains \u2014 capital gains and any dividends go untaxed in the Roth. Default for single-name picks."
+    },
+    {
+      "ticker": "NOW",
+      "name": "ServiceNow, Inc.",
+      "theme": "cybersecurity",
+      "verdict": "RED FLAG",
+      "div_yield_pct": null,
       "account": "ROTH",
       "priority": "medium",
       "reason": "Individual stock held for long-term gains \u2014 capital gains and any dividends go untaxed in the Roth. Default for single-name picks."
@@ -603,16 +593,6 @@
       "account": "ROTH",
       "priority": "high",
       "reason": "4.4% yield is taxed every year in a taxable account whether or not you sell \u2014 there is no deferral. Note this overrides the 'boring goes taxable' instinct: the criterion is taxability, not volatility."
-    },
-    {
-      "ticker": "GIS",
-      "name": "GIS",
-      "theme": "defensive_income",
-      "verdict": "WATCHLIST",
-      "div_yield_pct": 8.06,
-      "account": "ROTH",
-      "priority": "high",
-      "reason": "8.1% yield is taxed every year in a taxable account whether or not you sell \u2014 there is no deferral. Note this overrides the 'boring goes taxable' instinct: the criterion is taxability, not volatility."
     },
     {
       "ticker": "INVH",
