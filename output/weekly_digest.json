@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T01:13:30Z",
-  "narrative": "Fri Dec 18: the S&P 500 rose 1.5% and the Nasdaq 100 rose 1.6%. Biggest moves you follow: ANT +12.8%, APP +9.2%, OKLO +8.3%, RDDT +7.3%. OKLO, Dec 18 headline: \u201cCathie Wood\u2019s ARK Added to Its Oklo Stake in the Third Quarter. The Stock Is Up 12% This Week but Still Down 71% in 2026\u201d (The Globe and Mail). Earnings next: PAYX Tue Dec 22.",
+  "generated_at": "2026-12-19T15:36:42Z",
+  "narrative": null,
   "buy_ready": [
     {
       "ticker": "MSFT",
@@ -71,13 +71,22 @@
       "price": 139.86,
       "buy_target": null,
       "at_or_below_target": false,
-      "confidence": "LOW",
+      "confidence": "MEDIUM",
       "theme": "nuclear_smr"
     },
     {
       "ticker": "VRT",
       "name": "Vertiv Holdings Co",
       "price": 191.81,
+      "buy_target": null,
+      "at_or_below_target": false,
+      "confidence": "LOW",
+      "theme": "power_grid"
+    },
+    {
+      "ticker": "GEV",
+      "name": "GE Vernova Inc.",
+      "price": 817.66,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "MEDIUM",
@@ -89,7 +98,7 @@
       "price": 136.01,
       "buy_target": null,
       "at_or_below_target": false,
-      "confidence": "MEDIUM",
+      "confidence": "LOW",
       "theme": "nuclear_smr"
     },
     {
@@ -98,7 +107,7 @@
       "price": 120.67,
       "buy_target": null,
       "at_or_below_target": false,
-      "confidence": "LOW",
+      "confidence": "MEDIUM",
       "theme": "power_grid"
     },
     {
@@ -170,7 +179,7 @@
       "price": 491.71,
       "buy_target": null,
       "at_or_below_target": false,
-      "confidence": "LOW",
+      "confidence": "MEDIUM",
       "theme": "uncategorized"
     }
   ],
@@ -223,5 +232,9 @@
   "data_warnings": [
     "ASML",
     "TSM"
-  ]
+  ],
+  "withheld": [
+    "SPY shown as +1.5% but the daily close says +1.1%"
+  ],
+  "rejected_text": "Fri Dec 18: the S&P 500 rose 1.5% and the Nasdaq 100 rose 1.6%. Biggest moves you follow: ANT +12.8%, APP +9.2%, OKLO +8.3%, RDDT +7.3%. OKLO, Dec 18 headline: \u201cCathie Wood\u2019s ARK Added to Its Oklo Stake in the Third Quarter. The Stock Is Up 12% This Week but Still Down 71% in 2026\u201d (The Globe and Mail). Earnings next: PAYX Tue Dec 22."
 }
