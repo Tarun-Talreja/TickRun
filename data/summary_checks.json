@@ -139,6 +139,16 @@
    "claims": 11,
    "checked_at": "2026-12-23T02:12:50Z",
    "failures": []
+  },
+  "2026-12-23": {
+   "runs": 1,
+   "failed_runs": 1,
+   "claims": 8,
+   "checked_at": "2026-12-23T14:33:23Z",
+   "failures": [
+    "SPY shown as -0.0% but the daily close says -0.4%",
+    "QQQ shown as -0.2% but the daily close says -1.4%"
+   ]
   }
  }
 }

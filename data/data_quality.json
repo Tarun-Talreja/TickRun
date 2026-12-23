@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:02:37Z",
+  "generated_at": "2026-12-23T14:33:21Z",
   "checked": 65,
   "flagged": 2,
   "quality": {
@@ -19,22 +19,13 @@
       "ok": true,
       "flags": []
     },
-    "AMZN": {
-      "ok": true,
-      "flags": []
-    },
     "APP": {
       "ok": true,
       "flags": []
     },
-    "ASML": {
-      "ok": false,
-      "flags": [
-        {
-          "level": "low",
-          "msg": "Reports in EUR; figures converted to USD at 1.0686. Trailing P/E may mix currencies \u2014 verify against filings"
-        }
-      ]
+    "AMZN": {
+      "ok": true,
+      "flags": []
     },
     "AVGO": {
       "ok": true,
@@ -44,11 +35,16 @@
       "ok": true,
       "flags": []
     },
-    "CBRS": {
-      "ok": true,
-      "flags": []
+    "ASML": {
+      "ok": false,
+      "flags": [
+        {
+          "level": "low",
+          "msg": "Reports in EUR; figures converted to USD at 1.0672. Trailing P/E may mix currencies \u2014 verify against filings"
+        }
+      ]
     },
-    "CEG": {
+    "CBRS": {
       "ok": true,
       "flags": []
     },
@@ -56,11 +52,15 @@
       "ok": true,
       "flags": []
     },
-    "COHR": {
+    "CEG": {
       "ok": true,
       "flags": []
     },
     "CMCSA": {
+      "ok": true,
+      "flags": []
+    },
+    "COHR": {
       "ok": true,
       "flags": []
     },
@@ -76,11 +76,11 @@
       "ok": true,
       "flags": []
     },
-    "DHR": {
+    "EIX": {
       "ok": true,
       "flags": []
     },
-    "EIX": {
+    "DHR": {
       "ok": true,
       "flags": []
     },
@@ -156,19 +156,19 @@
       "ok": true,
       "flags": []
     },
-    "MRVL": {
-      "ok": true,
-      "flags": []
-    },
     "MSFT": {
       "ok": true,
       "flags": []
     },
-    "MU": {
+    "MRVL": {
       "ok": true,
       "flags": []
     },
     "NBIS": {
+      "ok": true,
+      "flags": []
+    },
+    "MU": {
       "ok": true,
       "flags": []
     },
@@ -192,11 +192,11 @@
       "ok": true,
       "flags": []
     },
-    "PODD": {
+    "PAYX": {
       "ok": true,
       "flags": []
     },
-    "PAYX": {
+    "PODD": {
       "ok": true,
       "flags": []
     },
