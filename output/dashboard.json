@@ -1,6 +1,6 @@
 {
-  "last_built": "2026-12-25T19:17:32Z",
-  "quotes_updated": "2026-12-25T19:17:02Z",
+  "last_built": "2026-12-25T23:33:41Z",
+  "quotes_updated": "2026-12-25T23:33:08Z",
   "prices_as_of": "2026-12-24T18:00:01Z",
   "prices_due": "2026-12-28T15:15:00Z",
   "health": {
@@ -10,7 +10,7 @@
         "updated_at": "2026-12-24T18:00:01Z",
         "detail": null,
         "status": "ok",
-        "age_hours": 25.3,
+        "age_hours": 29.6,
         "affects": "The market has traded since these prices"
       },
       {
@@ -18,7 +18,7 @@
         "updated_at": "2026-12-25T11:11:36Z",
         "detail": "0/2 tickers",
         "status": "failing",
-        "age_hours": 8.1,
+        "age_hours": 12.4,
         "affects": "Ratings aren't being updated"
       },
       {
@@ -26,12 +26,12 @@
         "updated_at": "2026-12-25T16:43:28Z",
         "detail": null,
         "status": "ok",
-        "age_hours": 2.6,
+        "age_hours": 6.8,
         "affects": "Upcoming earnings dates may be missing"
       },
       {
         "name": "SEC filings",
-        "updated_at": "2026-12-25T19:17:07Z",
+        "updated_at": "2026-12-25T23:33:16Z",
         "detail": null,
         "status": "ok",
         "age_hours": 0.0,
@@ -39,7 +39,7 @@
       },
       {
         "name": "Prices",
-        "updated_at": "2026-12-25T19:17:02Z",
+        "updated_at": "2026-12-25T23:33:08Z",
         "detail": "61/61 have data",
         "status": "ok",
         "age_hours": 0.0,
@@ -47,7 +47,7 @@
       },
       {
         "name": "Company figures",
-        "updated_at": "2026-12-25T19:17:02Z",
+        "updated_at": "2026-12-25T23:33:08Z",
         "detail": "61/61 have data",
         "status": "ok",
         "age_hours": 0.0,
@@ -55,7 +55,7 @@
       },
       {
         "name": "News",
-        "updated_at": "2026-12-25T19:17:13Z",
+        "updated_at": "2026-12-25T23:33:23Z",
         "detail": "61/61 have data",
         "status": "ok",
         "age_hours": 0.0,
@@ -66,7 +66,7 @@
         "updated_at": "2026-12-21T01:11:19Z",
         "detail": "51/61 have data",
         "status": "ok",
-        "age_hours": 114.1,
+        "age_hours": 118.4,
         "affects": "Insider buying won't show on stocks or the radar"
       },
       {
@@ -74,7 +74,7 @@
         "updated_at": "2026-11-15T19:48:08Z",
         "detail": "57/60 have data",
         "status": "ok",
-        "age_hours": 959.5,
+        "age_hours": 963.8,
         "affects": "Hedge fund holdings may be out of date"
       },
       {
@@ -82,12 +82,12 @@
         "updated_at": "2026-12-25T17:35:18Z",
         "detail": "16/16 have data",
         "status": "ok",
-        "age_hours": 1.7,
+        "age_hours": 6.0,
         "affects": "The field briefing may be out of date"
       },
       {
         "name": "Movers",
-        "updated_at": "2026-12-25T19:17:29Z",
+        "updated_at": "2026-12-25T23:33:39Z",
         "detail": "0/0 have data",
         "status": "ok",
         "age_hours": 0.0,
@@ -98,7 +98,7 @@
         "updated_at": "2026-12-25T17:35:44Z",
         "detail": "12 found",
         "status": "ok",
-        "age_hours": 1.7,
+        "age_hours": 6.0,
         "affects": "The radar may be out of date"
       },
       {
@@ -106,12 +106,12 @@
         "updated_at": "2026-12-19T17:04:39Z",
         "detail": "429 found",
         "status": "ok",
-        "age_hours": 146.2,
+        "age_hours": 150.5,
         "affects": "New stock ideas may be out of date"
       },
       {
         "name": "Home summary",
-        "updated_at": "2026-12-25T19:17:31Z",
+        "updated_at": "2026-12-25T23:33:40Z",
         "detail": "1 found",
         "status": "ok",
         "age_hours": 0.0,
@@ -119,7 +119,7 @@
       },
       {
         "name": "Summary check",
-        "updated_at": "2026-12-25T19:17:31Z",
+        "updated_at": "2026-12-25T23:33:40Z",
         "detail": "6 found",
         "status": "ok",
         "age_hours": 0.0,
@@ -127,7 +127,7 @@
       },
       {
         "name": "Company events",
-        "updated_at": "2026-12-25T19:17:29Z",
+        "updated_at": "2026-12-25T23:33:39Z",
         "detail": "61 found",
         "status": "ok",
         "age_hours": 0.0,
@@ -138,7 +138,7 @@
         "updated_at": "2026-12-25T03:25:50Z",
         "detail": "61 found",
         "status": "ok",
-        "age_hours": 15.9,
+        "age_hours": 20.1,
         "affects": "Formula prices may be missing or out of date"
       },
       {
@@ -146,7 +146,7 @@
         "updated_at": "2026-12-25T18:52:35Z",
         "detail": "6 sources passed",
         "status": "ok",
-        "age_hours": 0.4,
+        "age_hours": 4.7,
         "affects": "One of the data sources failed its daily test"
       },
       {
@@ -1937,7 +1937,7 @@
         "data_flags": [
           {
             "level": "low",
-            "msg": "Reports in EUR; figures converted to USD at 1.0716. Trailing P/E may mix currencies \u2014 verify against filings"
+            "msg": "Reports in EUR; figures converted to USD at 1.0704. Trailing P/E may mix currencies \u2014 verify against filings"
           }
         ]
       },
@@ -14609,7 +14609,7 @@
           "data_flags": [
             {
               "level": "low",
-              "msg": "Reports in EUR; figures converted to USD at 1.0716. Trailing P/E may mix currencies \u2014 verify against filings"
+              "msg": "Reports in EUR; figures converted to USD at 1.0704. Trailing P/E may mix currencies \u2014 verify against filings"
             }
           ]
         },
@@ -18640,7 +18640,7 @@
           "data_flags": [
             {
               "level": "low",
-              "msg": "Reports in EUR; figures converted to USD at 1.0716. Trailing P/E may mix currencies \u2014 verify against filings"
+              "msg": "Reports in EUR; figures converted to USD at 1.0704. Trailing P/E may mix currencies \u2014 verify against filings"
             }
           ]
         },
@@ -25880,7 +25880,7 @@
     }
   },
   "digest": {
-    "generated_at": "2026-12-25T19:17:31Z",
+    "generated_at": "2026-12-25T23:33:40Z",
     "narrative": "Thu Dec 24: the S&P 500 rose 0.8% and the Nasdaq 100 rose 0.5%.",
     "buy_ready": [
       {
@@ -26101,7 +26101,7 @@
     ]
   },
   "analytics": {
-    "generated_at": "2026-12-25T19:17:29Z",
+    "generated_at": "2026-12-25T23:33:39Z",
     "funded": false,
     "total_value": 0.0,
     "total_invested": 0.0,
@@ -26198,7 +26198,7 @@
     "concentration_warnings": []
   },
   "track_record": {
-    "generated_at": "2026-12-25T19:17:29Z",
+    "generated_at": "2026-12-25T23:33:39Z",
     "tracked_since": "2026-04-25",
     "scoreboard": {
       "RESEARCH-WORTHY": {
@@ -34545,7 +34545,7 @@
     }
   },
   "asset_location": {
-    "generated_at": "2026-12-25T19:17:29Z",
+    "generated_at": "2026-12-25T23:33:39Z",
     "rules": {
       "roth": "Highest-growth convictions, REITs, and high-yield payers \u2014 shelter what is taxed hardest.",
       "taxable": "Broad-market index ETFs and anything you may need before 59.5.",
@@ -35806,6 +35806,12 @@
     ],
     "AMZN": [
       [
+        "2026-12-25",
+        "2,901 Amazon.com, Inc. $AMZN Shares Bought by Kentucky Retirement Systems Insurance Trust Fund",
+        "InsuranceNewsNet",
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxPME9DanRla2lOaHNHMng3YTAwTmExQVg1TXRDcjMyektNbWdHYjZyY3poYmpPcl9hcVFuUC1tMVl2eFkyLWVwNFdwalVJTEhqUHR6dTFRR0VSRmhwT0E2Q0R2ek41dzMwU3hLSTRDUjZ2Mm1CcEdkNGRZbG5LY2lZSzYxLUQ5dldpX3ZOLU9ic1RLeTdmNlFKT0g5MHJVQlVGZi1ldHhWQnJuU3ZyZVFDTjFqaHFib3JqQkdiMFFXYndldDRGaF9J?oc=5"
+      ],
+      [
         "2026-12-24",
         "Is Amazon.com (AMZN) Overvalued After 0.1% Rally?",
         "GuruFocus",
@@ -35816,6 +35822,12 @@
         "Amazon.com (AMZN) Shares Rose Even As Profit Fell",
         "Yahoo Finance",
         "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTTZNMzVham1sYmpBNXdIRnFRTlJYZTNUbmpOUXFTWUgtMlpGMG1hemxpaDd2Q2JuYURVOE1YVUMzeDVvcWYyQkkzY0ktLWxuNzNadlU3TnpuRzFObFhwVHBhTHZwMWVhQ213RlE2eWR4VGpKa1Y4U3BudmVwUDdGckNXSDVRbVpXREw2MEJVanNaOHZWcHRR?oc=5"
+      ],
+      [
+        "2026-12-24",
+        "Amazon.Com Inc (AMZN) Stock Price and Data",
+        "Business Insider",
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpemVOOTNqMjU5LXluNW1PakI2Q01ncWRhOGl3enJjQkVrRklTenpSOXg5cmFVWng3NFNoS0hrVk54ZlNQSWZPb0YzUlA5c2paU2J1LWRMaGN0d3FodHB0U0VOSVp5emxh?oc=5"
       ],
       [
         "2026-12-23",
@@ -35864,18 +35876,6 @@
         "Amazon (AMZN) Strengthens on AWS Backlog and Cloud Demand",
         "Yahoo Finance",
         "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWVhBTXExaVZFWVgwZHgxTzNILTVCSmpZMkZWNzFZWmZHcjRiQjJEdnpUZ01hcHJUYUMzclJhZ0hXRTMzbkZ3VXp4T3BHNXViRlZjTGxZakVMb1pMd2lSTk5iN1dHNzhETVV5R1BqbWt6SUE1R2VRM3F4aUg5NGFEYVh4SUhicVJHUUxNdHVrcHRJWGVCR3VPTUNla0Q2MnZ0VUE?oc=5"
-      ],
-      [
-        "2026-12-20",
-        "Amazon.com, Inc. (AMZN) Options Chain - Yahoo Finance",
-        "Yahoo! Finance Canada",
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRFp5amVqbGtHS2RwZWdsNzFBQWpNNUt4Q3oxZFFtUDUxa3lSTlhKem9FQnFVakROeFdUNnFyM3NqZUc1QWxyZDFfZXhhc3NpaVpDNGoxWUVMMFhqLXFSYktSaTJMenpIclRVaXIyclVXN053U29kRlRvdXNOajJycFhOV3BUcHBIRGtNeXUzTGw5dw?oc=5"
-      ],
-      [
-        "2026-12-19",
-        "Amazon.com (AMZN) Joined The White House Super Intelligence Accord",
-        "Yahoo Finance",
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcHRKRjJqaGdSblNxNk5YWjdDOTl3UzJvVFVJMFp5ZUdDeVZfanplNUt3Zlk2UExsenMzQzNaZEhvZ1FBSy1hdVhtdTRONmVCVTBFY0ZwaElMbW15UVdzdXZlTlp5SHJldG1uc0pYd3k4SDNZZTN1azFpYUpIR2lHSzBSOThCQUhhVkkzbnlySXJZZVJhaWR3?oc=5"
       ]
     ],
     "NVDA": [
@@ -35960,6 +35960,12 @@
         "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5"
       ],
       [
+        "2026-12-25",
+        "Dutch court orders ban on sales of Meta smart glasses over privacy concerns",
+        "Jurist.org",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ1U2QmE1U2lUZnFtWC0teGpaSXpoc1Q0dHF3Y2FrWkFNZzB5VEdIMmhyeTI0Y3BqRUZnNmdTemtrb2NmellTNFdZSmxTMkpYSWFrazZnY0dwYlJfMXY5MUkxaVJRQ2VCZmlrYmxaMlJHVHNHVnE5M000WWpfaHNDYU91aGlqeEo0NzZpSGhkb19wY2R1UE9RYU9HM2RxbldxZkI2ZDZGWWM0MWhWTW40V3dR?oc=5"
+      ],
+      [
         "2026-12-24",
         "Why Meta\u2019s Smart Glasses Sales Ban Is a Warning Shot for the Stock",
         "Barron's",
@@ -36018,12 +36024,6 @@
         "Meta Platforms Sued After Muse AI Agent Accessed Signal App (1)",
         "Bloomberg Law News",
         "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU0UyN2loanRpUl8taGZ1alRFcWEzaXhGTjRfdGd6eDdRM2pxSW82akRvOENvbFYzSHZzRDk3SEpaeHlCOFJrZmswWXlpVmVUSFd3WDFlZ2FESmJfNGxWeXlrTHFjLU5MRjJOSThSX0tOUm5qNnpZcHRKbXdnekZnYW1lMlk3eHZlcjZIbDFsemUxY3VJN3IxZjJMem1LM1JMX2FUeTF3bXFJc2Y1WEtpUFlMZGFwdw?oc=5"
-      ],
-      [
-        "2026-12-19",
-        "What Does Meta (META) Face From A New UK WhatsApp AI Probe?",
-        "Yahoo Finance",
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxNalVpN2FYa1pYUDBweDJaanpjcnlITGpxdE1fWXlmMENXYlZIdElmX3Q4VXJIZ3RLalZWZXR2MHREQWwza1czbi1wVTRMN0pXZHBqOHZUZHRGRGtUbExObDRyRkRlMTZLNEl1bFJOWmlJcnBnc3dRYkVVczNJTUpYbVlOOHBHc3ROX3lrS2o4aw?oc=5"
       ]
     ],
     "AVGO": [
@@ -36324,6 +36324,18 @@
     ],
     "COST": [
       [
+        "2026-12-24",
+        "Is Costco Wholesale (COST) a Bargain After 0.1% Drop?",
+        "GuruFocus",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQXzRfWWtRbHl3WnNyTk5aTzRhTFdDZDdJb0dpYkZ5QWhpQjhqdXdGUFBaaFVkb28weU9KWkJrVkRza3RGWlBEcDdnUWFZaFJCX3Jhc29mcThUZ2ZXTlBoNVpkVGlyRUotdWJxQ0c2aHNTTkF1enVXd2V5RGJ2anBjZk1jS0tzanZfbWtQWUM5U1o?oc=5"
+      ],
+      [
+        "2026-12-23",
+        "Costco Wholesale Corporation (COST) Stock Forecasts",
+        "Yahoo! Finance Canada",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxOem1FcTdjejU5Vm1HcE9CaGZkTm1tVElVbnZTS0d3cDhCc252ZDJsbTNZSzRSS28yY3YzR1doSXY0U0VzcDdnWnl2MFVVSkNnQ3U3bDRYMTg4NUZmSEI3NjV2bzNwTDJvSmhScndzak9QMmlLbVRjOTBIMmlvTGFncUU3Z3FQNktBMTBqbnNUVjk?oc=5"
+      ],
+      [
         "2026-12-22",
         "Costco Wholesale (COST) Cuts Prices And Expands Wellness, Is The Premium Already Priced In?",
         "Yahoo Finance",
@@ -36382,18 +36394,6 @@
         "Costco Remains A Favorite Dividend Growth Stock, Still A Sell At 46x Earnings (COST)",
         "Seeking Alpha",
         "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT05GeTZTTTVxN3pXZjdJSlZWSnhkTFYwcGN4ZVI2VFlxV3dMdGlSc3FJM3NrVFFPWXlOc0RhLWtBQmlVMGNscFBPbVNBc0hPeko2Uk9jME9lV2JiTmp1dUlaQnpwY21ERmlMYVJldmp6WjdVZG1HeFJNOXZnanozZjc5VFp3a1ZDLTNxTjRWdWk4ZThCMXBZc2c3UExyYlNLcjZMTWJCc25jX0E?oc=5"
-      ],
-      [
-        "2026-12-11",
-        "Costco Wholesale Corporation (COST) Stock Forecasts",
-        "Yahoo Finance",
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMDRxSElJQ2JETndoQXZBcF9qSF9rSTRhRjBiVVlXUi1yaEwzalhSVEM5SmxPTTk5cl9KbUwzZ012VXVRR01xSDIwcElDVkVTeTlqdjJLc2QybnlfVVdCX3pYUzVlVUd3elg4MFBiWDAySkJzRTUyajZrcUNQamh5Z2lLaVRVUDR1ODdwaHhR?oc=5"
-      ],
-      [
-        "2026-12-11",
-        "Costco Wholesale Corp Earnings \u2014 Q1 2027 Analysis & Highlights",
-        "Smartkarma",
-        "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcTU3U0xNLUdNV2RIbUtsZ0xFZ29yNTF3NS1ubWk4dWZub1h2d3JTQk0zQUp5RmVuSHN6MmRVS00wQ050ejZOejNXcGlrS2NwcUhKMFNOR0kwbTZpSFY0ZkVVQTNwdVZna3lOS1lGT0UzR3JzbTB0V1Y1cF9BZzJpbA?oc=5"
       ]
     ],
     "ASML": [
@@ -36842,6 +36842,12 @@
     ],
     "RDDT": [
       [
+        "2026-12-23",
+        "Reddit Just Bought Itself 120 More Days. Is Its $60 Million Google Deal at Risk?",
+        "Yahoo Finance",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcjJPQTNNYVo3M1Z2VmdNQk9TMXpuNkU1cnd5cXFrOGNlZlZSV0J0YXN5VFVUTnJoT29ya0hDQnUyYjZrLUNRMlFGMGR6X29RcVVIblJlOWdYRWFhdl9jelhfTEsydjR2bUdZdVpHMXhyb2Nfb2VmaHp4a21LZHVOc2lXblJYbHVkcTVrTnJZckxma2JmNlhjUDR3?oc=5"
+      ],
+      [
         "2026-12-20",
         "Reddit Soars 14% in a Week as Its Update \u201cPuts to Rest\u201d Google Deal Speculation, per B. Riley",
         "Yahoo Finance",
@@ -36906,12 +36912,6 @@
         "Hedge Funds Flee Reddit (NYSE: RDDT) As Short Sellers Circle, Yet 75% Earnings Growth Complicates The Bear Case",
         "Foreign Policy Journal",
         "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZFBLbU1VcURnak5Kc3lJU0dKRGRCQ3B5Q0dDSTR5NW5zUHRlcW1wOWgzejNpVXhUckM0NWYyRVprRnc2QXg5X1hNVEoxbF9yUmNhR1RqXzhtZlBNMmE4X2lkRjh5cDRhdVU5UWtFZ05VVlVYdExqYWtaWExsaExybzgtTmlHVEt5SDc1cFZaZzlhc1lRWjBZXy1nOG1SeVBXSmU3VzZGUWJsek00LVdrNHo0RDA0NTVDYVBrbTVkTUlCeTAzWldrSGpuN01jZGlXTU5aQURqanNzbHVyblBVbU1RUzZORkx6Um9V?oc=5"
-      ],
-      [
-        "2026-12-02",
-        "Caught Out By Reddit's 56% Fall? What Investors Missed",
-        "Yahoo Finance",
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxQM2hiS3BhWlVHQmgwOERSUE9CRnFzMlBJdFgtVDhQVjhDd0UyWnZtck1zN28teEJ1WFN5NVRTSW5jM3dJMWtJX1BFLUdYei1UR2VWdmN5REdQbWlPc050S1RjS3lPMVVqbnAxVDB3RTFiTzgxVU9KYTVRUWdTcXhCalBfY3JuWjB0OW15RnhqcF9ubVBma2Jiczg2OGdDUQ?oc=5"
       ]
     ],
     "MU": [
@@ -37440,6 +37440,12 @@
         "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOHBpUGFuQkxPX0praDl6RnliSlZ5V1pDRllmMEptNDVzSTFCMVBLQ0xETW5hOUpoU1hwNE43N2ZoeEUzQk9QTHpSUWkwSFZXSW9jWVFJNVdvS2pPUTJOc3hMMV9PZFNNd3BVOU5RZU1pdmEyTUtHYlhMRnQ4bUFIdWlzVUN0UTlGQjdiag?oc=5"
       ],
       [
+        "2026-12-23",
+        "GE Vernova (GEV) October 2026 Results Analysis: Nine-Month Free Cash Flow Hits $15.3 Billion | Grid Investment, Record Orders, and Trench Deal Fuel Growth Outlook",
+        "Yahoo Finance UK",
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxNU0RlSFoxYS1vOUl0Zm84X2lydFJXM0ZyeUViWm9HR0t4U3gzZDE3eE9LUnh4UmhYVlRldjdXV2pIaGk2Y2pZeXUwcjRfcDhCYmZRdXNtY0VfbDd4SjlEaEQ2T3RQZzhDeTNpb0JwLU5nS1BHR25HQkpfdlV1dDl1LWNR?oc=5"
+      ],
+      [
         "2026-12-20",
         "GE Vernova Inc. (GEV) Stock forecasts",
         "Yahoo Finance Singapore",
@@ -37498,12 +37504,6 @@
         "Own GE Vernova? You Own A $9 Billion Deal",
         "Trefis",
         "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNXgzTi1SR3BiRk03cWVkcURLTFB1Y1NpQnYzbXI3XzBaSG1GRUc4N0NSUlRhX3FRcHBudGR6cmxQaWdfakpGQU8xRHF0SDFfcGJzbC1jbnB2X1FsbG5pcmY0REtuWTdhNzA0M3FuQ21RZnN6eG5qenplVlJKcGNpb3JYai1ZNlBSWXdsaDdBeVU1S2EyOXhGZXpGUXRpdTkx?oc=5"
-      ],
-      [
-        "2026-12-14",
-        "Own GE Vernova? You Own A $9 Billion Deal",
-        "Yahoo Finance",
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLU5yZW9GUVZQTHBLa05SM01ZMzA5MVY5R2xhdlZmcVRHVmtNaklfRXlnd3M4RkdyMURLRFVoZGdQczlreDR5dEJfREhjZnZOcmh5b2hyeXJ2LUlZZ3ZZV2xYUFlEWVBYcDQ2Tk9teEEwQ0hsM19sMEdiN1dyNlhGSnJCdndObjhvMjkwRzh3?oc=5"
       ]
     ],
     "ETN": [
@@ -38735,6 +38735,12 @@
       ],
       [
         "2026-12-22",
+        "MarketAxess Director Hernandez Gets $167 Cash Rights in Merger",
+        "StockTitan",
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTWhBOEt6MGRwMVdBdmwyWWFEMlpxYWVvdGktTXRXRmZic3h2TWs1dUpTNEl2cXotQzc2QnpRdUxfOUJKV1hxRFJBNFR4emZiLUpyd01jNkd5cV9iWV9zdFJjalRqbENZUmZlQTZzQkhFTEsycDdoYVA5N1FtNmY2b1hEUVVtVFk1RDlOMnNSUjZndXptS2dsWl9sbkMwYlk1OGxoU0NlbVRTTWhhNkF2Wl9NNDhNTGNPbVZF?oc=5"
+      ],
+      [
+        "2026-12-22",
         "MarketAxess Director Gibson Disposes of 3,152 Shares in Merger",
         "StockTitan",
         "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLTFXaW9QTzVGTi1qREQxX3dwN1ZzMXNCTU5DSjRpZ3hNRlNvMEJIYzdZa2FQLXVaTGcwSEVaYmhiSTVSaTZOdlZGc3gtMXEzLW9kQXVRdVJPX25ULWsxRVJ4M2JrN1FsQy0tZU5XSWpya2ZGU0h3VDB2T1JEd3dPQVZzcmV5SUZXLUxPdUJsMGQ2b29SclZXemh2WHBuUHQ3TFRMa0lPcDhyQXROOW1qeGxqOUtHZ1UzZ2NF?oc=5"
@@ -38756,12 +38762,6 @@
         "MarketAxess Director Begleiter\u2019s 7,769 Shares Convert in Merger",
         "StockTitan",
         "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTVJaX0toRjhOTUZmaEY2VWNSZ3JCOWhfb3J2TUs2NG9fS0FfNmtWbDFvR3FCcEJDdUVEbXU5V285TlItTHFnYk5UYXA2dmVPX3RadzJBXzBlUnhWZUFKQ3pfT1VWdkYxamhIcHBiejRqT2RQQ3EwcklrTXlNaUp1dVBhTnJpU2JPNU94M0FFdFRRTy1PNXNrRnRsdjVtWjFLYklFN2ZrdG1mRXk1bEVBeG1XTnFYZnVHWHRz?oc=5"
-      ],
-      [
-        "2026-12-22",
-        "MarketAxess CEO Concannon\u2019s Shares Convert in Merger",
-        "StockTitan",
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY1gxQWUwN3dRdzRaMnFMSmkwSjllMmMzam9tajV0V3lvRkxIWmdCdFNCdTZCbG1GOG5xUktmaC1vMGQwdjZyM21lSjVuc1JEdjB0N0ZibXhEVFc2X2pwZUkxSlJzdEdiVzRGZy1Uc1J6MW5zTFZBVzE3VmlZV3YyY1MyQ2lxUTcxeVQ1TEd5R3VoVHFtRzQ4alZhRDRmeWxNUjVSbzgzYktXbmNOdXI2SWZ6WWR1XzVucW1v?oc=5"
       ]
     ],
     "LPLA": [
@@ -38770,6 +38770,12 @@
         "What Makes LPL Financial (LPLA) a Strong Bet?",
         "Yahoo Finance",
         "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbFdhaVBRZnJ1Rk9nWmNBbi1KTXZhT2NYZF95VnZVNjBZeGI3bnBzV3NLVE5lQWFIZ1hUNnd2UXBUN3g4OUUxclFsa3dpX1l0RVNubndUOXRxR2NhY2dJeWY3R1JYUnpqVEZaWU9xX1ptMDNyS2JiRWVlVGJxZDVlTVJYcktPTlhIMVJOOTJ6V0JfWjBiNHg1Y1E5OFo?oc=5"
+      ],
+      [
+        "2026-12-22",
+        "Lpl Financial Holdings Inc Live Share Prices and Trades. LPLA.US Live Streaming Share Prices.",
+        "London South East",
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxObFkwTWNBNlU0OUt2YTZUT25pb0ZwT0c1ekZHMmdGY3dna1JOeFFCbVMyTnB3c1VtOWhfaXNQWHYxVXM1MUlGNThucGhVYjNab0dYbnIxdkZFb3BITHRaWGtmdUJUOEl6RE9nN3BkSUZlLUhzU3p6d2NfZFIzRUVqWnB3ZFMyUFcwNTRMbDdHbWRxS0FnaFJWTg?oc=5"
       ],
       [
         "2026-12-18",
@@ -38994,6 +39000,12 @@
         "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkeTZHOVlPVkdGd3dCcW5ZSVFLMVRaY2pBYjhpOGgtSDNUeTJrckkwV1FlTk9rbWwtQUl5UnpaWU1HaVNFNUVVbG5Na0VEa1FVZW9oa1BYNGIwTk8wTEVBVnlNeTlaS0FHNDh5WnFnYkgzcXRhTGJHQ3MwVDVYZw?oc=5"
       ],
       [
+        "2026-12-25",
+        "Netflix Stock Fell 33% in 2026. Is It Finally a Buy?",
+        "Yahoo Finance",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaDU5NE0xMHFnTVdOVGdfdWYzekcwYnlLMlVoRGFZYW9BSUtpUWpScjFaWnkzMGRnZTBkTl9IUmdlVENqdmdxQkhvNkFZRVViRFNlc1dqSEJGWC0yRHo3RzZKd2t1MFp5Vk5SMXZfaWdMTUJXRk9uVTdzejI4OUdRV01zZFVFRWhtVk9PNFJBLUNvLWZMMXc?oc=5"
+      ],
+      [
         "2026-12-23",
         "Netflix stock climbs on analyst upgrade and valuation appeal",
         "StreetInsider",
@@ -39043,12 +39055,6 @@
       ],
       [
         "2026-12-16",
-        "Why Netflix's Massive World Cup Deal Could Be a Game-Changer for Shareholders",
-        "The Motley Fool",
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeHhTdTRxS1BsV21JS2FHckNyRzBwZ191N0kzbnltSGlQeUdSaWN4VDRjNktOdk9kQU51THBEcnRLUXNiRXpfZGRUSFJzdHNxSkdwekViTS1nZWlISm5nVzJ4TXdsbkJZWUVFclpMUGdDN2pzYnpnNTBjZHJrd3JDTTFvNDl0bXViSUp2Z21md1NEdE1Zb08yck44UllZYzhIYlNwckpuMEZiUXZpTGo5U3RKbUVjb1lhdmk3Xw?oc=5"
-      ],
-      [
-        "2026-12-15",
         "Why Netflix's Massive World Cup Deal Could Be a Game-Changer for Shareholders",
         "The Motley Fool",
         "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeHhTdTRxS1BsV21JS2FHckNyRzBwZ191N0kzbnltSGlQeUdSaWN4VDRjNktOdk9kQU51THBEcnRLUXNiRXpfZGRUSFJzdHNxSkdwekViTS1nZWlISm5nVzJ4TXdsbkJZWUVFclpMUGdDN2pzYnpnNTBjZHJrd3JDTTFvNDl0bXViSUp2Z21md1NEdE1Zb08yck44UllZYzhIYlNwckpuMEZiUXZpTGo5U3RKbUVjb1lhdmk3Xw?oc=5"
@@ -39859,6 +39865,12 @@
       ],
       [
         "2026-12-17",
+        "AppLovin could accelerate access to big brands with $1.5 billion Criteo deal",
+        "Yahoo! Finance Canada",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxORTVEcE1fMF9fYzFEYnZub29wVGNwUk56dXJodnpuWHZnOXBxdW1pbDlIbjRDdHYzTnpQc1B2aXRxTzYzSW9MUDk3UkFyM2lzb3NVMVNpMWRSaHhMaGUyR1h1c3NsSERTMFBLaVRXcXRNN2loT1FPUFFhY2pDRHFvVWE4OFhiQVVIZE9TRnJ3?oc=5"
+      ],
+      [
+        "2026-12-17",
         "AppLovin And Criteo Have A Deal, But Can They Make It Happen?",
         "AdExchanger",
         "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQXZvUE02SjhVWEswUERxRnRDaWFEN2pMRjRfZGNtT2dXcEZRUGFoVC1Fd0ZTRVQwWkJUSkNrS3VKU0Uxc2NQR2lQR05hN2E2dGtBWUwzOGRFOGVUN0FjbFktNmliRFhnOVM5c25tZk5aZkdEdHZNNHE0UVdMaXRwSmd0aWxyTjN6NXhPQ3N4d291QVZZOU9tX3B6NA?oc=5"
@@ -39874,12 +39886,6 @@
         "APP Stock Sinks 36% in a Year: Buy, Hold or Sell the Stock?",
         "Nasdaq",
         "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaWpkWWpuQ2xEYWRyamhWOEl4SHM2dmNUYlAtX1NsUWJTMDVnZGFnQVVNNGxWemU0a1ZJNllGYXdCM2xrcTRNNnZ5RlF4VzEyYVJQTTk4QklyYTZCT1dBcjRDMENwZnQ5d3hsb2hnaXFqeE40LV9nZ3hNZENxTFNOWGo1cTg?oc=5"
-      ],
-      [
-        "2026-12-16",
-        "How JPMorgan Upgrade Has Changed The Investment Story For AppLovin Stock",
-        "Yahoo Finance",
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ29wekoxUXFnTlBzS19VNlhJWFBUeFFmbi1MUGthSGE0WGlFUkt4RHRNaGtUZ0VGei10aXdfcFNDc2FuRFdYeXJnTGYtVndpd21ZaFZBUWN6VUlVSUhaNkZNNHJySDFobTJaT2FwV2J5V1oxNmNyVzZwS2lENnItQUlJYjYtd2hkUGxHUmM3Yk9mVjZDSjFDR0l3MHFlNnlpcHQ5clNhR09BUQ?oc=5"
       ]
     ],
     "ANT": [
@@ -39920,6 +39926,12 @@
         "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNHlDZW04bnk3cEF6U3VuQWduVU1Tb3RValRQanlDdjRUbUlaMEk1WFhDaUdieTMzWVhTbnBqcmpQVEdreENORmFkd0NtZFlBcTBsYml4MWdoa3JsQ0NkMWJnTVMxeGF4QmlCVEZvRXV5YUVDd1BtdEN3MnNUblQyV2lkUUpZVDNOVTlWekRScjk0TVI0RGZUb3ZiMndLTE1PN2dHbnotN2NFcDEzUHdHT1E5ZExxMS1seGZxSllLRzBwbW9QbGY2YXVVRTgwbWtxVXNValdMZUZrbWNLX3lpdkNjZHZ5aXlQZWpFbFk0QTVFdl9yZjNWb1BhYw?oc=5"
       ],
       [
+        "2026-12-23",
+        "Anthropic PBC Investigation Notice: SueWallSt Notifies Investors of Pending Investigation Into Anthropic PBC (ANT)",
+        "New Britain Herald",
+        "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQd3dSb1lBcjJyeXFQQWhJUUp6bE14ckY5ejYwb2dCUEdNVXJrbG5DUF9OQ0d2NWcyVmVTRWczMHg1ck9kdWcxeERQVkVCcmw5Z0RLVmY4bWt0LVpWbW9MbmhKak5vWjN4Ti1FblBIb0QxajJBeDlwVUt2UEFLVUJzTHR6LWh4SDI5UFloU05IY2RoeVZubm9YRnJNNjdadEhoNVlSTlhYRmdLdDFIN05ZWEdzRzJTS3ZXMGlNRklmUUtLSUlkbGNuVW9aTUdlY2l4RERHaTNneUxCM2lPSi1RR2JGamlabjgzVDR6X2p6SzhGM0dpT0x5YjYySVlNc0JLZ0dCQUxuMEp2VTVtaHNQSUdtQWNYWGFMdTV0RHFsSmFhQTVmdjBUbUJET1BfRU9Cdzd4bHhCdG1NM0tFY0drbjdUZEp4TUJ2?oc=5"
+      ],
+      [
         "2026-12-22",
         "Anthropic, PBC (ANT.SW) Stock Price, News, Quote & History",
         "Yahoo! Finance Canada",
@@ -39948,12 +39960,6 @@
         "Anthropic PBC CEDEAR Overview (ANT)",
         "Barron's",
         "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QWXhobU42RFcwYjVrLTYxdHVIWnd2cUhXVUJEel8xbE5fcVF1emQ4d3d3dTdtdnBTNVpxaGR5ZVhJR01SRTlZdUZWSFA5MWVoUjJEMy1SMGZuU1FmQjBheW5RbWRkai0zVDI0SQ?oc=5"
-      ],
-      [
-        "2026-12-18",
-        "Is Anthropic PBC (ANT) Fully Priced After Its 42% Rally?",
-        "Yahoo Finance Singapore",
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa0hfT0FvQW4wdzgzOHpKbHVhZjFyUUdZeVBQSW1FVGVNeGtKZ29sV1VuNEJQSE92VTRaX0dxZklnemwta1hHLXFsUExXaTJmLXhqeDJBUkNiZVhPdjlGa1ZiQVFVT2g2Sm9jMmdkM2M5aTkzNnJDWE5mZEdwX1lRNDc1T1gwdw?oc=5"
       ]
     ],
     "SNDK": [
@@ -40107,6 +40113,12 @@
     "QQQ": [
       [
         "2026-12-25",
+        "QQQ vs. QQQM: Which Invesco ETF Is Better for Long-Term Investors?",
+        "TipRanks",
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT19kbWxMNFhiM3JqSi1WMVM0cVA0QXZjaWVSVU4tMkxHaTc3OFRxZGdEUzRuS2NhR0Ffd1VWdkVPdm5ZRC1BTUpPbnBoNVl5V3hoNlFseW14eWJ1MjRGLVgyU3czUjhMNFMweEpNb3UyT1hPSUdSVHRmUl81TGp2NkNGZVluLU9oN2l3dlBWaG5ZX0tUdWR2M3dFQTJlencyVUJv?oc=5"
+      ],
+      [
+        "2026-12-25",
         "Invesco QQQ in 5 Years: What a $10,000 Stake Could Grow Into",
         "Nasdaq",
         "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2lKRFREbHZhbDJUMjg2elpPZEFQckhNeDhFRTRaeS1QTzhGQ2E3UktpNURYOThMaG01RnU5YnUxY2VvTmFPekR1Y00zd1N3QWtMbmZOYkJHdkdUel96bnNOS3p4a01SNlBNZWtCSUJUTEJXdmFTYjZrM0E5U1RVRGM4Qk8yZw?oc=5"
@@ -40170,12 +40182,6 @@
         "Prediction: The Invesco QQQ Trust Will Be the Top-Performing Index ETF in 2027",
         "Yahoo Finance",
         "https://news.google.com/rss/articles/CBMingFBVV95cUxNbVFUR29QTW1qQkhEVzkzY0tLZDl1Q1JVVFJaVGRCdFhJUWlBQV9rN1JienVjMFRwNkRlRHhDeFNHVGpVQjVxSTFfN0dqR21LVDU1MFR4M0JPVVpyNFZYVVNWY1prVU9MYWxScDU5TDk1QUptMmpBbXE3Smsyc0VhVzQ1Q2hrTUpmZVAwY1FIMDBoOFcwVmFROWpBOEJ2Zw?oc=5"
-      ],
-      [
-        "2026-12-22",
-        "Invesco QQQ Trust, Series 1 (QQQ) Forecast & Price Prediction 2026\u20132030",
-        "CoinCodex",
-        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UY3RESkVlYl8weVZhVTI2b1ZGOWhYdDRQbEM2dWxkTHZsZ01vQ1kyRlRZdFdlS2dpSE12V1FtNFgwR0hKOEtramR5RW5DdHNZX25OdjJUVEdUUnM?oc=5"
       ]
     ]
   },
@@ -40184,10 +40190,10 @@
     "needed": 14,
     "day": "2026-12-24",
     "latest": {
-      "runs": 18,
+      "runs": 19,
       "failed_runs": 0,
       "claims": 6,
-      "checked_at": "2026-12-25T19:17:31Z",
+      "checked_at": "2026-12-25T23:33:40Z",
       "failures": []
     }
   },
@@ -40670,7 +40676,7 @@
     }
   },
   "daily_brief": {
-    "generated_at": "2026-12-25T19:17:31Z",
+    "generated_at": "2026-12-25T23:33:40Z",
     "date": "2026-12-25",
     "first_run": false,
     "items": [
@@ -41315,7 +41321,7 @@
       }
     ],
     "price_movers": [],
-    "movers_updated": "2026-12-25T19:17:29Z",
+    "movers_updated": "2026-12-25T23:33:39Z",
     "target_hits": [],
     "target_approaching": [],
     "news": [
@@ -41370,14 +41376,6 @@
       {
         "ticker": "AMD",
         "verdict": "RESEARCH-WORTHY",
-        "title": "Wall Street Expects AMD Stock to Jump 33% by the End of 2027. Can It Deliver?",
-        "publisher": "The Motley Fool",
-        "date": "2026-12-24",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOczJwazFldWZBcWlwYlIwQk9HVWhKcmRfcEtBcEpySGR6VlpOazhkcWpHVUxic2RNM0FNd3RtV1pLNnBucHBsUTJ5VjlMSUpQLTFXVC1sQU9OamQ4ZFhkMDBTVUVYN2p0SVJUVTB6MUR0UkV0QUEwTE55emduLXZBcjlZajU5VGlSQUlYRDNNOTk1YXFiaGRaRzM0TnhvNHprLV9iZkl2Y29oakMxS2oyWVd1T0dOQkc5?oc=5"
-      },
-      {
-        "ticker": "AMD",
-        "verdict": "RESEARCH-WORTHY",
         "title": "AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year",
         "publisher": "Yahoo Finance",
         "date": "2026-12-24",
@@ -41386,10 +41384,10 @@
       {
         "ticker": "AMD",
         "verdict": "RESEARCH-WORTHY",
-        "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
+        "title": "Wall Street Expects AMD Stock to Jump 33% by the End of 2027. Can It Deliver?",
         "publisher": "Yahoo Finance",
         "date": "2026-12-24",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVlFqa1BSMnkyOGY4WV9yRzBGVk1pcUo5NFVleXJEU25wdTRoVzZNNFoySTZ4TkRQci1JUERCUWNOdnJFWEV4YjRlb082bW1GV21IS3lYMGNXZjYtYXpKXzhOMjZabUtCVkJtbFRscDlOTVVTNmJlNVlLd0JVZEYwQ2RYREQ1eERwMU4tc2ZQdUZuUkRnYnUwTg?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcHJOWFFiblRZb1ppQWxIaEYtcDcwQ1MtWVlyV01NcU53TnhzRWxRYjBYdkhFSjM5YjFEQ1FnQjM4cFZJeDdzQTNTam1pVkJDbDBaYzRYNVVpQWtMc1NUVlp3MU5GMTVkSDliM2JaMUlaMElyeHZSYUVwa2dadTFtc2pnYXBCVHpGcU5WdEFSRi1aNS1VY3VQVG9B?oc=5"
       },
       {
         "ticker": "CEG",
@@ -41528,6 +41526,14 @@
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa18zT242R08zNlZ2cmVyendIU1YweGxlbG5zYkx3eDl2ZWtyQll4Qkh0Ukw0Z21sTDRXYW5QOWFxNjBtTkMzX1Z2UzhiSURzamNOSlQ1d2phemFXaUltSTd6dkxQd2VKalhZMFpwUTlSS0c3bzNhSmtfWFpUNktXQmVnRy1fVTVTak9lZ1dkZE5PZGktQ2xFU3ZjXzd0dTJrekJLMnNJTzhZdGZXT1dpWA?oc=5"
       },
       {
+        "ticker": "RDDT",
+        "verdict": "RESEARCH-WORTHY",
+        "title": "Reddit Just Bought Itself 120 More Days. Is Its $60 Million Google Deal at Risk?",
+        "publisher": "Yahoo Finance",
+        "date": "2026-12-23",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcjJPQTNNYVo3M1Z2VmdNQk9TMXpuNkU1cnd5cXFrOGNlZlZSV0J0YXN5VFVUTnJoT29ya0hDQnUyYjZrLUNRMlFGMGR6X29RcVVIblJlOWdYRWFhdl9jelhfTEsydjR2bUdZdVpHMXhyb2Nfb2VmaHp4a21LZHVOc2lXblJYbHVkcTVrTnJZckxma2JmNlhjUDR3?oc=5"
+      },
+      {
         "ticker": "MRVL",
         "verdict": "RESEARCH-WORTHY",
         "title": "Marvell (MRVL) Could Soar in 2027 as AI Giants Ramp Up Spending on Custom Chips",
@@ -41568,6 +41574,14 @@
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLUJzRnhfMmFmRHFnOEJScWdNZEU2bEJwcnFJSzVVbS1uUGNVUW5vbzNpU3lheGc0YmFLa25odzJfRWhhNW45ZnptaUpralhhcjBSWVYzV2VMcDJpN1BpSDlzdU1NendXcWNDa3NwcmZUS0FHckpYcUF2WWtDamlfZ1drUDRRN2pHNjB5NG5YUk51X3RMMW05Z0RrSlU4YUE?oc=5"
       },
       {
+        "ticker": "GEV",
+        "verdict": "RESEARCH-WORTHY",
+        "title": "GE Vernova (GEV) October 2026 Results Analysis: Nine-Month Free Cash Flow Hits $15.3 Billion | Grid Investment, Record Orders, and Trench Deal Fuel Growth Outlook",
+        "publisher": "Yahoo Finance UK",
+        "date": "2026-12-23",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNU0RlSFoxYS1vOUl0Zm84X2lydFJXM0ZyeUViWm9HR0t4U3gzZDE3eE9LUnh4UmhYVlRldjdXV2pIaGk2Y2pZeXUwcjRfcDhCYmZRdXNtY0VfbDd4SjlEaEQ2T3RQZzhDeTNpb0JwLU5nS1BHR25HQkpfdlV1dDl1LWNR?oc=5"
+      },
+      {
         "ticker": "NVT",
         "verdict": "RESEARCH-WORTHY",
         "title": "nVent Electric plc (NVT) Stock Forecasts",
@@ -41586,6 +41600,14 @@
       {
         "ticker": "MSFT",
         "verdict": "RESEARCH-WORTHY",
+        "title": "Microsoft\u2019s (MSFT) Sharp Surge Validates the Scale of AI Investments",
+        "publisher": "Yahoo Finance",
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTDdaNGN2Qk9EX3IxSVkyWnJFUnQ5R0xCZTZFT0ZSM2hZVGc2Z0NHaU5iT1BCUnRicmVQQ2o1YnhUb3I5eFItaklIX3JJUWp5dkVHMWVueW9CbjNOalMzYUo0cWxPRHFHYkZfMENxS2ZmSW1JeVdEQm9hNzZPNWtSLXI3dllxQm94NWIxbXBkeWdTXzRNVm42Z3g5VnRabjFfWlE?oc=5"
+      },
+      {
+        "ticker": "MSFT",
+        "verdict": "RESEARCH-WORTHY",
         "title": "Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
         "publisher": "Trefis",
         "date": "2026-12-22",
@@ -41598,6 +41620,14 @@
         "publisher": "Reuters",
         "date": "2026-12-22",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDRHYTlNLVJGX25CZkZ4V09JLWNCNVg0ZkZ1cUM1b0xhZ2ZlamZpM25KbWpkcjA2T3RQQ0FyVEVvQmFvd3BITmlHQk5CcVd1eFlobjg0ejNaV0JBZjVCdU5UbEFaN2hObE43MmNrbUtWSmxSTmpRbWs0d1hlRk1rcjdhSzFwbENHRk9aNHlJclhZSlJ1WEhGeE5WX29kMGs?oc=5"
+      },
+      {
+        "ticker": "AMD",
+        "verdict": "RESEARCH-WORTHY",
+        "title": "Is AMD a Buy for 2027? Here's What I'll Be Watching (Hint: It's Not AI Chip Sales).",
+        "publisher": "Nasdaq",
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcENmTzRiOXNLRlpVMkpsbHBWdV81MTRsT0t6NENYOWE2Ukx1RDZpUkVET0xzTGRhUUpwcWxtV3A5dlFIeTZidW5DQVY1dzZWcWFpV3N4bGxKdk5udVhreHdEckE5VlhGd3JRd1RGc0lBT2xSQWxMZDNTVTNlRF8wdFJUVUxOSFhxU20tOW8yYjZTazUzSm1wRVY3WEkyOFU?oc=5"
       },
       {
         "ticker": "AMD",
@@ -41682,10 +41712,10 @@
       {
         "ticker": "LPLA",
         "verdict": "RESEARCH-WORTHY",
-        "title": "What Makes LPL Financial (LPLA) a Strong Bet?",
-        "publisher": "Yahoo Finance",
+        "title": "Lpl Financial Holdings Inc Live Share Prices and Trades. LPLA.US Live Streaming Share Prices.",
+        "publisher": "London South East",
         "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbFdhaVBRZnJ1Rk9nWmNBbi1KTXZhT2NYZF95VnZVNjBZeGI3bnBzV3NLVE5lQWFIZ1hUNnd2UXBUN3g4OUUxclFsa3dpX1l0RVNubndUOXRxR2NhY2dJeWY3R1JYUnpqVEZaWU9xX1ptMDNyS2JiRWVlVGJxZDVlTVJYcktPTlhIMVJOOTJ6V0JfWjBiNHg1Y1E5OFo?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObFkwTWNBNlU0OUt2YTZUT25pb0ZwT0c1ekZHMmdGY3dna1JOeFFCbVMyTnB3c1VtOWhfaXNQWHYxVXM1MUlGNThucGhVYjNab0dYbnIxdkZFb3BITHRaWGtmdUJUOEl6RE9nN3BkSUZlLUhzU3p6d2NfZFIzRUVqWnB3ZFMyUFcwNTRMbDdHbWRxS0FnaFJWTg?oc=5"
       },
       {
         "ticker": "CLS",
@@ -41694,30 +41724,6 @@
         "publisher": "GuruFocus",
         "date": "2026-12-22",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQXzNsYmNDWTlyN28wN0JzbHR4SG05MkhKbXRJRUstNVlrZW1KRzhTNVpJWjVOZFRQZ2NTNGVzV3RRU19BSnFwNlplbjRDYkZqQnl4WC1JcmFrQ0JuSTFMMXA2dzZ0VDY5STk1d1Bqak03UnlWR1lNUUpPVUZaYzNqZjln?oc=5"
-      },
-      {
-        "ticker": "VRT",
-        "verdict": "RESEARCH-WORTHY",
-        "title": "Corning vs. Vertiv: Which Infrastructure Innovator Is Seeing the Better Revenue Trend?",
-        "publisher": "The Motley Fool",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWEhTczN2WTlodkx4LWN3ams5dkxvQURaQjZZTUVqUmE0QlcwcTdNMnA3X2drdUtZdnpNWVl4Q1FHWDcwTmV6QkFYVzFMbUdEQ05TMFVaM0lNSVFWUnE2UzZWc1pYUW1faXZ0ZG9iRGNrWFFINUZneG9ZRDFxSjVvSHlKSUxnVGRjaS12R245eHNVbUZMTFZjRWRVaWt4V1hsTVczODdiTm82SEVISS1fS2VrQ01Fd2dITGR3WDVPX1J1My1QdW5GdHFidlg?oc=5"
-      },
-      {
-        "ticker": "VRT",
-        "verdict": "RESEARCH-WORTHY",
-        "title": "Grieve Says \u201c95% of Sales Engineers\u201d at Trane Skip Data Centers. An AI Pullback Would Hit It Less Than Vertiv",
-        "publisher": "Yahoo Finance",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYUF4VmNqV3ZfLW5ieWlWQ0U0T2F5amp3N04wblNta0F5OUVSaUFLTlRwLTFHRFJmUG8xYWZHZURYbjR5TVV4UlYtcVQ3OExRLS0yYmdGOWd1cm93akU0dmxhdjhMNklyYmNhT3dieF9fLXExLUQ4YXhfbHVCZWFLWTIwVGdqZXBGaW9xa25lY2NVdzVRR3c2eUkxQQ?oc=5"
-      },
-      {
-        "ticker": "CLS",
-        "verdict": "RESEARCH-WORTHY",
-        "title": "What Would Celestica\u2019s CEO Say Now?",
-        "publisher": "Trefis",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOGUydV9fYWY5Nmd2TWRUOVhEZWUxS1dSVUZ5ME1CdTYxaGNOY0ZhdE1IbzJsYUdrak1mN2VieXhjRHk1MHEzTTJvbk1RUXF1eFBYa0w4TG9PZ2ZyNXV0bi1nMUo4UVRWVXRvZmFtVjNsSmZxMnE2WnlTb05mV3hIbldvR0tELXdVQWZJSWo2Tm0ta0lxczVPRDVn?oc=5"
       }
     ],
     "insider_alerts": [
