@@ -78,6 +78,7 @@ CLS
 CRDO
 
 ## Discovered by the radar
+MPC
 DECK
 FIX
 EME
