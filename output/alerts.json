@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:16:06Z",
+  "generated_at": "2026-12-28T02:04:35Z",
   "pullback_alerts": [
     {
       "ticker": "OKLO",
@@ -314,18 +314,6 @@
       "action": "Consider deploying if thesis intact. Verify with research_ticker.py first."
     },
     {
-      "ticker": "APP",
-      "name": "AppLovin Corporation",
-      "theme": "uncategorized",
-      "verdict": "RESEARCH-WORTHY",
-      "price": 505.65,
-      "high_52w": 732.0,
-      "drawdown_pct": -30.9,
-      "severity": "MODERATE",
-      "thesis": "High-margin mobile ad platform growing revenue 55% YoY at 23x forward earnings with $4.9B FCF funding buybacks and a $1.5B acquisition.",
-      "action": "Consider deploying if thesis intact. Verify with research_ticker.py first."
-    },
-    {
       "ticker": "ETN",
       "name": "Eaton Corporation plc",
       "theme": "power_grid",
@@ -347,6 +335,18 @@
       "drawdown_pct": -28.6,
       "severity": "MODERATE",
       "thesis": "Pure-play AI infrastructure foundry at 15x forward earnings with 50%+ revenue growth, 66% gross margins, and $89B net cash.",
+      "action": "Consider deploying if thesis intact. Verify with research_ticker.py first."
+    },
+    {
+      "ticker": "APP",
+      "name": "AppLovin Corporation",
+      "theme": "uncategorized",
+      "verdict": "RESEARCH-WORTHY",
+      "price": 505.65,
+      "high_52w": 705.39,
+      "drawdown_pct": -28.3,
+      "severity": "MODERATE",
+      "thesis": "High-margin mobile ad platform growing revenue 55% YoY at 23x forward earnings with $4.9B FCF funding buybacks and a $1.5B acquisition.",
       "action": "Consider deploying if thesis intact. Verify with research_ticker.py first."
     },
     {
@@ -410,6 +410,18 @@
       "action": "Consider deploying if thesis intact. Verify with research_ticker.py first."
     },
     {
+      "ticker": "MPC",
+      "name": "Marathon Petroleum Corporation",
+      "theme": "uncategorized",
+      "verdict": "RESEARCH-WORTHY",
+      "price": 366.14,
+      "high_52w": 493.98,
+      "drawdown_pct": -25.9,
+      "severity": "MODERATE",
+      "thesis": "MPC trades at 7.3\u00d7 trailing P/E and 5.4\u00d7 EV/EBITDA while generating $20.8\u202fbillion TTM free cash flow, offering a cheap entry for a high\u2011free\u2011cash\u2011flow energy compounder.",
+      "action": "Consider deploying if thesis intact. Verify with research_ticker.py first."
+    },
+    {
       "ticker": "UNH",
       "name": "UnitedHealth Group Incorporated",
       "theme": "uncategorized",
@@ -450,21 +462,21 @@
     {
       "ticker": "QQQ",
       "last_researched": "2026-05-28",
-      "days_since": 212,
+      "days_since": 214,
       "verdict": "WATCHLIST",
       "action": "Re-run: python3 scripts/research_ticker.py QQQ"
     },
     {
       "ticker": "SPY",
       "last_researched": "2026-05-28",
-      "days_since": 212,
+      "days_since": 214,
       "verdict": "WATCHLIST",
       "action": "Re-run: python3 scripts/research_ticker.py SPY"
     },
     {
       "ticker": "^TNX",
       "last_researched": "2026-05-28",
-      "days_since": 212,
+      "days_since": 214,
       "verdict": "WATCHLIST",
       "action": "Re-run: python3 scripts/research_ticker.py ^TNX"
     }
