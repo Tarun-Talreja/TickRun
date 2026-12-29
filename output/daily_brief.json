@@ -1,15 +1,31 @@
 {
-  "generated_at": "2026-12-29T04:13:22Z",
+  "generated_at": "2026-12-29T14:33:28Z",
   "date": "2026-12-29",
   "first_run": false,
   "items": [
     {
-      "priority": 3,
-      "kind": "mover",
-      "ticker": "CBRS",
-      "headline": "CBRS \u25bc -5.2%",
-      "detail": "Dec 28 headline: \u201cCerebras Systems stock drops as OpenAI misses growth targets\u201d (StreetInsider).",
-      "action": "Its AI opinion is from Sat Dec 19 and doesn't account for anything since."
+      "priority": 5,
+      "kind": "verdict_change",
+      "ticker": "GOOGL",
+      "headline": "GOOGL label changed: Passes checks \u2192 Serious news",
+      "detail": "The company reported a serious cyber attack (SEC filing, 2026-12-29)",
+      "action": null
+    },
+    {
+      "priority": 5,
+      "kind": "verdict_change",
+      "ticker": "V",
+      "headline": "V label changed: Serious news \u2192 Not enough data",
+      "detail": "Only 2 of 5 checks have figures",
+      "action": null
+    },
+    {
+      "priority": 5,
+      "kind": "verdict_change",
+      "ticker": "MPC",
+      "headline": "MPC label changed: Not enough data \u2192 Passes checks",
+      "detail": "Passes 4 of 5 checks. Misses: profitable every year (lost money in 2020)",
+      "action": null
     }
   ],
   "hidden_count": 0,
