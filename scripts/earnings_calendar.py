@@ -31,6 +31,12 @@ os.makedirs(os.path.join(SCRIPT_DIR, "output"), exist_ok=True)
 LOOKAHEAD_DAYS = 30
 
 
+def is_upcoming(report: datetime, now: datetime) -> bool:
+    """A report counts through the end of its New York day. Yahoo's time is a nominal 4:00pm
+    for after-the-bell reports, so comparing times dropped AVGO at 4:03pm, before it reported."""
+    return session_date(now) <= session_date(report) and report <= now + timedelta(days=LOOKAHEAD_DAYS)
+
+
 def main():
     if not os.path.exists(QUOTES_PATH):
         print("No quotes cache. Run: python3 scripts/refresh_quotes.py first.")
@@ -42,7 +48,6 @@ def main():
         wl = json.load(f)
 
     today = datetime.now(timezone.utc)
-    deadline = today + timedelta(days=LOOKAHEAD_DAYS)
     candidates = {c["ticker"]: c for c in wl.get("candidates", [])}
     tickers_data = quotes.get("tickers", {})
 
@@ -60,7 +65,7 @@ def main():
         except (ValueError, OSError):
             continue
 
-        if today <= dt <= deadline:
+        if is_upcoming(dt, today):
             days_until = (session_date(dt) - session_date(today)).days
             candidate = candidates.get(ticker, {})
             upcoming.append({
