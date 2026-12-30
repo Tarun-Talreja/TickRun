@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-29T04:59:50Z",
- "treasury_10y": 0.0504,
+ "generated_at": "2026-12-30T03:46:22Z",
+ "treasury_10y": 0.0506,
  "margin_of_safety": 0.25,
  "equity_premium": 0.05,
  "tickers": {
   "AAPL": {
    "methods": {
-    "cash_flow": 126.47,
-    "own_multiple": 308.84
+    "cash_flow": 126.15,
+    "own_multiple": 308.9
    },
-   "price": 343.76,
+   "price": 343.4,
    "status": "no_reliable_price",
-   "low": 126.47,
-   "base": 217.65,
-   "high": 308.84,
+   "low": 126.15,
+   "base": 217.52,
+   "high": 308.9,
    "buy_below": null,
-   "no_growth_value": 93.41,
+   "no_growth_value": 93.19,
    "reason": "the methods disagree too much to trust (cash flow $126, own multiple $309)",
    "notes": [
     "left out as out of date in the filings: software_capex",
@@ -25,14 +25,14 @@
     "owner_cash_per_share": 7.85,
     "cash_margin": 0.2414,
     "growth_used": 0.0553,
-    "discount_rate": 0.1039,
+    "discount_rate": 0.1041,
     "beta": 1.07,
     "cyclical": false,
     "eps_normalised": 8.63,
     "median_past_pe": 37.4,
     "fair_pe": 35.8,
-    "terminal_share": 0.495,
-    "implied_growth": 0.2441,
+    "terminal_share": 0.494,
+    "implied_growth": 0.2445,
     "figures_as_of": "2026-09-26",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -47,16 +47,16 @@
   },
   "ADP": {
    "methods": {
-    "cash_flow": 220.13,
+    "cash_flow": 219.46,
     "own_multiple": 293.0
    },
-   "price": 319.25,
+   "price": 321.36,
    "status": "ok",
-   "low": 220.13,
-   "base": 256.56,
+   "low": 219.46,
+   "base": 256.23,
    "high": 293.0,
-   "buy_below": 192.42,
-   "no_growth_value": 155.8,
+   "buy_below": 192.17,
+   "no_growth_value": 155.35,
    "reason": null,
    "notes": [
     "growth cut from 7.9% to 6.1%, the latest quarter's pace"
@@ -65,14 +65,14 @@
     "owner_cash_per_share": 10.98,
     "cash_margin": 0.196,
     "growth_used": 0.061,
-    "discount_rate": 0.0904,
+    "discount_rate": 0.0906,
     "beta": 0.76,
     "cyclical": false,
     "eps_normalised": 11.17,
     "median_past_pe": 26.2,
     "fair_pe": 26.2,
-    "terminal_share": 0.56,
-    "implied_growth": 0.1279,
+    "terminal_share": 0.559,
+    "implied_growth": 0.1297,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -87,16 +87,16 @@
   },
   "AMD": {
    "methods": {
-    "cash_flow": 37.77,
-    "own_multiple": 131.3
+    "cash_flow": 37.7,
+    "own_multiple": 131.33
    },
-   "price": 484.13,
+   "price": 476.95,
    "status": "no_reliable_price",
-   "low": 37.77,
-   "base": 84.54,
-   "high": 131.3,
+   "low": 37.7,
+   "base": 84.52,
+   "high": 131.33,
    "buy_below": null,
-   "no_growth_value": 18.11,
+   "no_growth_value": 18.08,
    "reason": "the methods disagree too much to trust (cash flow $38, own multiple $131)",
    "notes": [
     "profit margins vary a lot, so they were averaged over every year on file",
@@ -106,12 +106,12 @@
     "owner_cash_per_share": 2.34,
     "cash_margin": 0.0852,
     "growth_used": 0.15,
-    "discount_rate": 0.1504,
+    "discount_rate": 0.1506,
     "beta": 2.57,
     "cyclical": true,
     "eps_normalised": 3.52,
     "median_past_pe": 124.9,
-    "fair_pe": 37.3,
+    "fair_pe": 37.4,
     "terminal_share": 0.384,
     "implied_growth": null,
     "figures_as_of": "2026-09-26",
@@ -128,13 +128,13 @@
   },
   "AMZN": {
    "methods": {
-    "own_multiple": 207.78
+    "own_multiple": 207.82
    },
-   "price": 274.04,
+   "price": 273.99,
    "status": "no_reliable_price",
-   "low": 207.78,
-   "base": 207.78,
-   "high": 207.78,
+   "low": 207.82,
+   "base": 207.82,
+   "high": 207.82,
    "buy_below": null,
    "no_growth_value": null,
    "reason": "only one valuation method could be used (no cash flow)",
@@ -147,12 +147,12 @@
     "owner_cash_per_share": -1.65,
     "cash_margin": -0.0226,
     "growth_used": 0.121,
-    "discount_rate": 0.1234,
+    "discount_rate": 0.1236,
     "beta": 1.46,
     "cyclical": true,
     "eps_normalised": 5.7,
     "median_past_pe": 39.7,
-    "fair_pe": 36.4,
+    "fair_pe": 36.5,
     "terminal_share": null,
     "implied_growth": null,
     "figures_as_of": "2026-09-30",
@@ -169,7 +169,7 @@
   },
   "ANT": {
    "methods": {},
-   "price": 154.16,
+   "price": 150.34,
    "status": "no_reliable_price",
    "low": null,
    "base": null,
@@ -182,13 +182,13 @@
   },
   "APP": {
    "methods": {
-    "own_multiple": 218.0
+    "own_multiple": 218.04
    },
-   "price": 499.06,
+   "price": 493.94,
    "status": "no_reliable_price",
-   "low": 218.0,
-   "base": 218.0,
-   "high": 218.0,
+   "low": 218.04,
+   "base": 218.04,
+   "high": 218.04,
    "buy_below": null,
    "no_growth_value": null,
    "reason": "only one valuation method could be used (no cash flow)",
@@ -200,12 +200,12 @@
     "owner_cash_per_share": 0.0,
     "cash_margin": null,
     "growth_used": 0.15,
-    "discount_rate": 0.1504,
+    "discount_rate": 0.1506,
     "beta": 2.21,
     "cyclical": true,
     "eps_normalised": 5.84,
     "median_past_pe": 69.1,
-    "fair_pe": 37.3,
+    "fair_pe": 37.4,
     "terminal_share": null,
     "implied_growth": null,
     "figures_as_of": "2026-09-30",
@@ -223,7 +223,7 @@
   },
   "ASML": {
    "methods": {},
-   "price": 1402.11,
+   "price": 1375.28,
    "status": "no_reliable_price",
    "low": null,
    "base": null,
@@ -236,15 +236,15 @@
   },
   "AVGO": {
    "methods": {
-    "cash_flow": 142.03
+    "cash_flow": 141.72
    },
-   "price": 404.12,
+   "price": 397.98,
    "status": "no_reliable_price",
-   "low": 142.03,
-   "base": 142.03,
-   "high": 142.03,
+   "low": 141.72,
+   "base": 141.72,
+   "high": 141.72,
    "buy_below": null,
-   "no_growth_value": 65.44,
+   "no_growth_value": 65.32,
    "reason": "only one valuation method could be used (no own multiple)",
    "notes": [
     "left out as out of date in the filings: net_income"
@@ -253,14 +253,14 @@
     "owner_cash_per_share": 6.88,
     "cash_margin": 0.3154,
     "growth_used": 0.15,
-    "discount_rate": 0.1254,
+    "discount_rate": 0.1256,
     "beta": 1.5,
     "cyclical": false,
     "eps_normalised": null,
     "median_past_pe": null,
     "fair_pe": null,
-    "terminal_share": 0.464,
-    "implied_growth": 0.3622,
+    "terminal_share": 0.463,
+    "implied_growth": 0.3595,
     "figures_as_of": "2026-11-01",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -274,16 +274,16 @@
   },
   "BWXT": {
    "methods": {
-    "cash_flow": 77.12,
-    "own_multiple": 141.74
+    "cash_flow": 76.88,
+    "own_multiple": 141.77
    },
-   "price": 140.67,
+   "price": 139.17,
    "status": "ok",
-   "low": 77.12,
-   "base": 109.43,
-   "high": 141.74,
-   "buy_below": 82.07,
-   "no_growth_value": 47.62,
+   "low": 76.88,
+   "base": 109.33,
+   "high": 141.77,
+   "buy_below": 82.0,
+   "no_growth_value": 47.48,
    "reason": null,
    "notes": [
     "left out as out of date in the filings: software_capex",
@@ -293,14 +293,14 @@
     "owner_cash_per_share": 3.35,
     "cash_margin": 0.0857,
     "growth_used": 0.0854,
-    "discount_rate": 0.0904,
+    "discount_rate": 0.0906,
     "beta": 0.75,
     "cyclical": false,
     "eps_normalised": 4.01,
     "median_past_pe": 36.3,
-    "fair_pe": 35.3,
-    "terminal_share": 0.573,
-    "implied_growth": 0.1955,
+    "fair_pe": 35.4,
+    "terminal_share": 0.572,
+    "implied_growth": 0.1942,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -315,7 +315,7 @@
   },
   "CBRS": {
    "methods": {},
-   "price": 124.55,
+   "price": 118.96,
    "status": "no_reliable_price",
    "low": null,
    "base": null,
@@ -328,15 +328,15 @@
   },
   "CEG": {
    "methods": {
-    "company_measure": 164.63
+    "company_measure": 164.25
    },
-   "price": 275.06,
+   "price": 278.82,
    "status": "ok",
-   "low": 164.63,
-   "base": 164.63,
-   "high": 164.63,
-   "buy_below": 123.47,
-   "no_growth_value": 143.71,
+   "low": 164.25,
+   "base": 164.25,
+   "high": 164.25,
+   "buy_below": 123.19,
+   "no_growth_value": 143.38,
    "reason": null,
    "notes": [
     "valued on Adjusted operating earnings per share (company guidance, used as a cash proxy), with no growth beyond inflation"
@@ -353,24 +353,24 @@
     "release_filed": "2026-11-09",
     "release_url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000116/ceg-20261109991.htm",
     "per_share": 12.65,
-    "discount_rate": 0.1079,
+    "discount_rate": 0.1081,
     "growth_used": 0.025,
-    "implied_growth": 0.1205,
+    "implied_growth": 0.1235,
     "beta": 1.15
    }
   },
   "CLS": {
    "methods": {
-    "cash_flow": 72.09,
+    "cash_flow": 71.93,
     "own_multiple": 186.38
    },
-   "price": 228.17,
+   "price": 228.64,
    "status": "no_reliable_price",
-   "low": 72.09,
-   "base": 129.24,
+   "low": 71.93,
+   "base": 129.16,
    "high": 186.38,
    "buy_below": null,
-   "no_growth_value": 32.97,
+   "no_growth_value": 32.9,
    "reason": "the methods disagree too much to trust (cash flow $72, own multiple $186)",
    "notes": [
     "profit margins vary a lot, so they were averaged over every year on file"
@@ -379,14 +379,14 @@
     "owner_cash_per_share": 3.32,
     "cash_margin": 0.0215,
     "growth_used": 0.15,
-    "discount_rate": 0.1209,
+    "discount_rate": 0.1211,
     "beta": 1.41,
     "cyclical": true,
     "eps_normalised": 7.28,
     "median_past_pe": 25.6,
     "fair_pe": 25.6,
-    "terminal_share": 0.48,
-    "implied_growth": 0.3832,
+    "terminal_share": 0.479,
+    "implied_growth": 0.3842,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -401,16 +401,16 @@
   },
   "CMCSA": {
    "methods": {
-    "cash_flow": 56.03,
+    "cash_flow": 55.86,
     "own_multiple": 37.24
    },
-   "price": 27.53,
+   "price": 27.51,
    "status": "market_expects_decline",
    "low": 37.24,
-   "base": 46.64,
-   "high": 56.03,
+   "base": 46.55,
+   "high": 55.86,
    "buy_below": null,
-   "no_growth_value": 56.03,
+   "no_growth_value": 55.86,
    "reason": "today's price implies the business shrinks about 12% a year; find out why before trusting a higher value",
    "notes": [
     "growth cut from 0.6% to 0.0%, the latest quarter's pace"
@@ -419,14 +419,14 @@
     "owner_cash_per_share": 3.95,
     "cash_margin": 0.115,
     "growth_used": 0.0,
-    "discount_rate": 0.0904,
+    "discount_rate": 0.0906,
     "beta": 0.66,
     "cyclical": false,
     "eps_normalised": 4.39,
     "median_past_pe": 8.5,
     "fair_pe": 8.5,
-    "terminal_share": 0.523,
-    "implied_growth": -0.1235,
+    "terminal_share": 0.522,
+    "implied_growth": -0.1232,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -442,7 +442,7 @@
   },
   "COHR": {
    "methods": {},
-   "price": 252.0,
+   "price": 248.2,
    "status": "no_reliable_price",
    "low": null,
    "base": null,
@@ -457,7 +457,7 @@
     "owner_cash_per_share": -4.0,
     "cash_margin": -0.1023,
     "growth_used": 0.15,
-    "discount_rate": 0.1504,
+    "discount_rate": 0.1506,
     "beta": 2.16,
     "cyclical": false,
     "eps_normalised": 2.06,
@@ -479,16 +479,16 @@
   },
   "COST": {
    "methods": {
-    "cash_flow": 424.28,
-    "own_multiple": 745.03
+    "cash_flow": 422.97,
+    "own_multiple": 745.17
    },
-   "price": 1053.08,
+   "price": 1056.83,
    "status": "ok",
-   "low": 424.28,
-   "base": 584.65,
-   "high": 745.03,
-   "buy_below": 438.49,
-   "no_growth_value": 253.97,
+   "low": 422.97,
+   "base": 584.07,
+   "high": 745.17,
+   "buy_below": 438.05,
+   "no_growth_value": 253.25,
    "reason": null,
    "notes": [
     "past P/E of 52x cut to a 35x ceiling (growth above 6% isn't credited)"
@@ -497,14 +497,14 @@
     "owner_cash_per_share": 18.15,
     "cash_margin": 0.0259,
     "growth_used": 0.0912,
-    "discount_rate": 0.0914,
+    "discount_rate": 0.0916,
     "beta": 0.82,
     "cyclical": false,
     "eps_normalised": 21.06,
     "median_past_pe": 51.8,
     "fair_pe": 35.4,
-    "terminal_share": 0.572,
-    "implied_growth": 0.2606,
+    "terminal_share": 0.571,
+    "implied_growth": 0.2619,
     "figures_as_of": "2026-11-22",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -519,7 +519,7 @@
   },
   "CRDO": {
    "methods": {},
-   "price": 93.34,
+   "price": 89.53,
    "status": "no_reliable_price",
    "low": null,
    "base": null,
@@ -534,7 +534,7 @@
     "owner_cash_per_share": -2.35,
     "cash_margin": -0.2459,
     "growth_used": 0.15,
-    "discount_rate": 0.1504,
+    "discount_rate": 0.1506,
     "beta": 3.34,
     "cyclical": true,
     "eps_normalised": -0.15,
@@ -556,16 +556,16 @@
   },
   "DECK": {
    "methods": {
-    "cash_flow": 111.5,
-    "own_multiple": 112.79
+    "cash_flow": 111.23,
+    "own_multiple": 112.47
    },
-   "price": 74.92,
+   "price": 74.19,
    "status": "market_expects_decline",
-   "low": 111.5,
-   "base": 112.15,
-   "high": 112.79,
+   "low": 111.23,
+   "base": 111.85,
+   "high": 112.47,
    "buy_below": null,
-   "no_growth_value": 92.06,
+   "no_growth_value": 91.84,
    "reason": "today's price implies the business shrinks about 4% a year; find out why before trusting a higher value",
    "notes": [
     "growth cut from 15.0% to 3.5%, the latest quarter's pace",
@@ -576,14 +576,14 @@
     "owner_cash_per_share": 7.83,
     "cash_margin": 0.1922,
     "growth_used": 0.035,
-    "discount_rate": 0.1049,
+    "discount_rate": 0.1051,
     "beta": 1.09,
     "cyclical": false,
     "eps_normalised": 7.62,
     "median_past_pe": 17.7,
     "fair_pe": 14.8,
     "terminal_share": 0.478,
-    "implied_growth": -0.0375,
+    "implied_growth": -0.0388,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -598,16 +598,16 @@
   },
   "DHR": {
    "methods": {
-    "cash_flow": 122.22,
-    "own_multiple": 102.86
+    "cash_flow": 121.86,
+    "own_multiple": 102.53
    },
-   "price": 239.1,
+   "price": 239.68,
    "status": "ok",
-   "low": 102.86,
-   "base": 112.54,
-   "high": 122.22,
-   "buy_below": 84.41,
-   "no_growth_value": 109.24,
+   "low": 102.53,
+   "base": 112.19,
+   "high": 121.86,
+   "buy_below": 84.14,
+   "no_growth_value": 108.93,
    "reason": null,
    "notes": [
     "past P/E of 43x cut to a 17x ceiling (3% growth)"
@@ -616,14 +616,14 @@
     "owner_cash_per_share": 7.7,
     "cash_margin": 0.2129,
     "growth_used": 0.0197,
-    "discount_rate": 0.0904,
+    "discount_rate": 0.0906,
     "beta": 0.8,
     "cyclical": false,
     "eps_normalised": 6.14,
     "median_past_pe": 43.4,
-    "fair_pe": 16.8,
-    "terminal_share": 0.535,
-    "implied_growth": 0.14,
+    "fair_pe": 16.7,
+    "terminal_share": 0.534,
+    "implied_growth": 0.141,
     "figures_as_of": "2026-09-25",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -638,13 +638,13 @@
   },
   "EIX": {
    "methods": {
-    "own_multiple": 66.57
+    "own_multiple": 66.42
    },
-   "price": 64.98,
+   "price": 64.92,
    "status": "no_reliable_price",
-   "low": 66.57,
-   "base": 66.57,
-   "high": 66.57,
+   "low": 66.42,
+   "base": 66.42,
+   "high": 66.42,
    "buy_below": null,
    "no_growth_value": null,
    "reason": "only one valuation method could be used (no cash flow)",
@@ -657,12 +657,12 @@
     "owner_cash_per_share": -7.22,
     "cash_margin": -0.1505,
     "growth_used": 0.0,
-    "discount_rate": 0.0904,
+    "discount_rate": 0.0906,
     "beta": 0.52,
     "cyclical": true,
     "eps_normalised": 6.02,
     "median_past_pe": 23.0,
-    "fair_pe": 11.1,
+    "fair_pe": 11.0,
     "terminal_share": null,
     "implied_growth": null,
     "figures_as_of": "2026-09-30",
@@ -679,16 +679,16 @@
   },
   "EME": {
    "methods": {
-    "cash_flow": 695.08,
+    "cash_flow": 693.3,
     "own_multiple": 487.37
    },
-   "price": 692.28,
+   "price": 688.13,
    "status": "ok",
    "low": 487.37,
-   "base": 591.23,
-   "high": 695.08,
-   "buy_below": 443.42,
-   "no_growth_value": 326.84,
+   "base": 590.34,
+   "high": 693.3,
+   "buy_below": 442.75,
+   "no_growth_value": 326.11,
    "reason": null,
    "notes": [
     "profit margins vary a lot, so they were averaged over every year on file",
@@ -698,14 +698,14 @@
     "owner_cash_per_share": 29.09,
     "cash_margin": 0.0653,
     "growth_used": 0.1407,
-    "discount_rate": 0.1089,
+    "discount_rate": 0.1091,
     "beta": 1.17,
     "cyclical": true,
     "eps_normalised": 23.1,
     "median_past_pe": 21.1,
     "fair_pe": 21.1,
-    "terminal_share": 0.521,
-    "implied_growth": 0.1399,
+    "terminal_share": 0.52,
+    "implied_growth": 0.1393,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "Revenues",
@@ -719,16 +719,16 @@
   },
   "ETN": {
    "methods": {
-    "cash_flow": 192.14,
+    "cash_flow": 191.67,
     "own_multiple": 351.81
    },
-   "price": 336.07,
+   "price": 333.16,
    "status": "ok",
-   "low": 192.14,
-   "base": 271.98,
+   "low": 191.67,
+   "base": 271.74,
    "high": 351.81,
-   "buy_below": 203.99,
-   "no_growth_value": 118.37,
+   "buy_below": 203.81,
+   "no_growth_value": 118.11,
    "reason": null,
    "notes": [
     "left out as out of date in the filings: operating_income, stock_comp"
@@ -737,14 +737,14 @@
     "owner_cash_per_share": 10.54,
     "cash_margin": 0.1283,
     "growth_used": 0.0898,
-    "discount_rate": 0.1089,
+    "discount_rate": 0.1091,
     "beta": 1.17,
     "cyclical": false,
     "eps_normalised": 11.54,
     "median_past_pe": 30.5,
     "fair_pe": 30.5,
-    "terminal_share": 0.494,
-    "implied_growth": 0.196,
+    "terminal_share": 0.493,
+    "implied_growth": 0.1949,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -757,16 +757,16 @@
   },
   "FIX": {
    "methods": {
-    "cash_flow": 679.12,
+    "cash_flow": 677.75,
     "own_multiple": 794.08
    },
-   "price": 1186.03,
+   "price": 1183.71,
    "status": "ok",
-   "low": 679.12,
-   "base": 736.6,
+   "low": 677.75,
+   "base": 735.91,
    "high": 794.08,
-   "buy_below": 552.45,
-   "no_growth_value": 317.06,
+   "buy_below": 551.93,
+   "no_growth_value": 316.52,
    "reason": null,
    "notes": [
     "profit margins vary a lot, so they were averaged over every year on file"
@@ -775,13 +775,13 @@
     "owner_cash_per_share": 35.78,
     "cash_margin": 0.1005,
     "growth_used": 0.15,
-    "discount_rate": 0.1334,
+    "discount_rate": 0.1336,
     "beta": 1.66,
     "cyclical": true,
     "eps_normalised": 27.35,
     "median_past_pe": 29.0,
     "fair_pe": 29.0,
-    "terminal_share": 0.437,
+    "terminal_share": 0.436,
     "implied_growth": 0.2627,
     "figures_as_of": "2026-09-30",
     "sources": {
@@ -797,15 +797,15 @@
   },
   "FLUT": {
    "methods": {
-    "cash_flow": 43.01
+    "cash_flow": 42.91
    },
-   "price": 74.25,
+   "price": 74.33,
    "status": "no_reliable_price",
-   "low": 43.01,
-   "base": 43.01,
-   "high": 43.01,
+   "low": 42.91,
+   "base": 42.91,
+   "high": 42.91,
    "buy_below": null,
-   "no_growth_value": 38.38,
+   "no_growth_value": 38.3,
    "reason": "only one valuation method could be used (no own multiple)",
    "notes": [
     "profit margins vary a lot, so they were averaged over every year on file",
@@ -817,14 +817,14 @@
     "owner_cash_per_share": 3.42,
     "cash_margin": 0.0347,
     "growth_used": 0.021,
-    "discount_rate": 0.1089,
+    "discount_rate": 0.1091,
     "beta": 1.17,
     "cyclical": true,
     "eps_normalised": null,
     "median_past_pe": null,
     "fair_pe": null,
-    "terminal_share": 0.453,
-    "implied_growth": 0.1228,
+    "terminal_share": 0.452,
+    "implied_growth": 0.1235,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerIncludingAssessedTax",
@@ -841,7 +841,7 @@
    "methods": {
     "own_multiple": 81.87
    },
-   "price": 80.4,
+   "price": 79.96,
    "status": "no_reliable_price",
    "low": 81.87,
    "base": 81.87,
@@ -856,7 +856,7 @@
     "owner_cash_per_share": 0.0,
     "cash_margin": null,
     "growth_used": 0.0407,
-    "discount_rate": 0.0904,
+    "discount_rate": 0.0906,
     "beta": 0.68,
     "cyclical": false,
     "eps_normalised": 4.54,
@@ -877,15 +877,15 @@
   },
   "GEV": {
    "methods": {
-    "cash_flow": 298.23
+    "cash_flow": 297.51
    },
-   "price": 816.09,
+   "price": 809.29,
    "status": "no_reliable_price",
-   "low": 298.23,
-   "base": 298.23,
-   "high": 298.23,
+   "low": 297.51,
+   "base": 297.51,
+   "high": 297.51,
    "buy_below": null,
-   "no_growth_value": 186.92,
+   "no_growth_value": 186.51,
    "reason": "only one valuation method could be used (no own multiple)",
    "notes": [
     "profit margins vary a lot, so they were averaged over every year on file"
@@ -894,14 +894,14 @@
     "owner_cash_per_share": 16.82,
     "cash_margin": 0.1031,
     "growth_used": 0.0868,
-    "discount_rate": 0.1099,
+    "discount_rate": 0.1101,
     "beta": 1.19,
     "cyclical": true,
     "eps_normalised": 9.87,
     "median_past_pe": null,
     "fair_pe": null,
     "terminal_share": 0.488,
-    "implied_growth": 0.2812,
+    "implied_growth": 0.2801,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -916,15 +916,15 @@
   },
   "GIS": {
    "methods": {
-    "cash_flow": 51.51
+    "cash_flow": 51.36
    },
-   "price": 31.36,
+   "price": 30.98,
    "status": "market_expects_decline",
-   "low": 51.51,
-   "base": 51.51,
-   "high": 51.51,
+   "low": 51.36,
+   "base": 51.36,
+   "high": 51.36,
    "buy_below": null,
-   "no_growth_value": 51.51,
+   "no_growth_value": 51.36,
    "reason": "today's price implies the business shrinks about 9% a year; find out why before trusting a higher value",
    "notes": [
     "profit margins vary a lot, so they were averaged over every year on file",
@@ -934,14 +934,14 @@
     "owner_cash_per_share": 3.63,
     "cash_margin": 0.1079,
     "growth_used": 0.0,
-    "discount_rate": 0.0904,
+    "discount_rate": 0.0906,
     "beta": -0.01,
     "cyclical": true,
     "eps_normalised": 2.95,
     "median_past_pe": null,
     "fair_pe": null,
-    "terminal_share": 0.523,
-    "implied_growth": -0.0863,
+    "terminal_share": 0.522,
+    "implied_growth": -0.088,
     "figures_as_of": "2026-11-29",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -956,30 +956,30 @@
   },
   "GOOGL": {
    "methods": {
-    "cash_flow": 92.46,
+    "cash_flow": 92.22,
     "own_multiple": 311.73
    },
-   "price": 290.16,
+   "price": 285.55,
    "status": "no_reliable_price",
-   "low": 92.46,
-   "base": 202.09,
+   "low": 92.22,
+   "base": 201.98,
    "high": 311.73,
    "buy_below": null,
-   "no_growth_value": 41.51,
+   "no_growth_value": 41.42,
    "reason": "the methods disagree too much to trust (cash flow $92, own multiple $312)",
    "notes": [],
    "inputs": {
     "owner_cash_per_share": 3.76,
     "cash_margin": 0.0983,
     "growth_used": 0.15,
-    "discount_rate": 0.1104,
+    "discount_rate": 0.1106,
     "beta": 1.2,
     "cyclical": false,
     "eps_normalised": 12.94,
     "median_past_pe": 24.1,
     "fair_pe": 24.1,
     "terminal_share": 0.519,
-    "implied_growth": 0.3777,
+    "implied_growth": 0.375,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "Revenues",
@@ -994,16 +994,16 @@
   },
   "IBM": {
    "methods": {
-    "cash_flow": 217.3,
-    "own_multiple": 236.12
+    "cash_flow": 216.65,
+    "own_multiple": 235.04
    },
-   "price": 281.79,
+   "price": 284.51,
    "status": "ok",
-   "low": 217.3,
-   "base": 226.71,
-   "high": 236.12,
-   "buy_below": 170.03,
-   "no_growth_value": 171.95,
+   "low": 216.65,
+   "base": 225.84,
+   "high": 235.04,
+   "buy_below": 169.38,
+   "no_growth_value": 171.46,
    "reason": null,
    "notes": [
     "capital spending raised 1.5x to match Yahoo; some is filed under company-specific names",
@@ -1013,14 +1013,14 @@
     "owner_cash_per_share": 12.11,
     "cash_margin": 0.1652,
     "growth_used": 0.0412,
-    "discount_rate": 0.0904,
+    "discount_rate": 0.0906,
     "beta": 0.78,
     "cyclical": false,
     "eps_normalised": 9.79,
     "median_past_pe": 26.5,
-    "fair_pe": 24.1,
-    "terminal_share": 0.549,
-    "implied_growth": 0.0875,
+    "fair_pe": 24.0,
+    "terminal_share": 0.548,
+    "implied_growth": 0.0898,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "Revenues",
@@ -1034,13 +1034,13 @@
   },
   "INVH": {
    "methods": {
-    "own_multiple": 13.34
+    "own_multiple": 13.3
    },
-   "price": 28.13,
+   "price": 27.53,
    "status": "no_reliable_price",
-   "low": 13.34,
-   "base": 13.34,
-   "high": 13.34,
+   "low": 13.3,
+   "base": 13.3,
+   "high": 13.3,
    "buy_below": null,
    "no_growth_value": null,
    "reason": "only one valuation method could be used (no cash flow)",
@@ -1053,7 +1053,7 @@
     "owner_cash_per_share": 0.0,
     "cash_margin": null,
     "growth_used": 0.013,
-    "discount_rate": 0.0904,
+    "discount_rate": 0.0906,
     "beta": 0.79,
     "cyclical": false,
     "eps_normalised": 1.02,
@@ -1073,16 +1073,16 @@
   },
   "ISRG": {
    "methods": {
-    "cash_flow": 88.01,
-    "own_multiple": 316.36
+    "cash_flow": 87.81,
+    "own_multiple": 316.42
    },
-   "price": 436.4,
+   "price": 432.49,
    "status": "no_reliable_price",
-   "low": 88.01,
-   "base": 202.19,
-   "high": 316.36,
+   "low": 87.81,
+   "base": 202.12,
+   "high": 316.42,
    "buy_below": null,
-   "no_growth_value": 40.31,
+   "no_growth_value": 40.24,
    "reason": "the methods disagree too much to trust (cash flow $88, own multiple $316)",
    "notes": [
     "past P/E of 72x cut to a 36x ceiling (growth above 9% isn't credited)"
@@ -1091,14 +1091,14 @@
     "owner_cash_per_share": 4.1,
     "cash_margin": 0.1262,
     "growth_used": 0.15,
-    "discount_rate": 0.1219,
+    "discount_rate": 0.1221,
     "beta": 1.43,
     "cyclical": false,
     "eps_normalised": 8.69,
     "median_past_pe": 71.9,
     "fair_pe": 36.4,
-    "terminal_share": 0.476,
-    "implied_growth": 0.4807,
+    "terminal_share": 0.475,
+    "implied_growth": 0.4793,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -1113,15 +1113,15 @@
   },
   "LITE": {
    "methods": {
-    "cash_flow": 11.34
+    "cash_flow": 11.32
    },
-   "price": 633.54,
+   "price": 626.93,
    "status": "no_reliable_price",
-   "low": 11.34,
-   "base": 11.34,
-   "high": 11.34,
+   "low": 11.32,
+   "base": 11.32,
+   "high": 11.32,
    "buy_below": null,
-   "no_growth_value": 6.33,
+   "no_growth_value": 6.32,
    "reason": "only one valuation method could be used (no own multiple)",
    "notes": [
     "profit margins vary a lot, so they were averaged over every year on file"
@@ -1130,13 +1130,13 @@
     "owner_cash_per_share": 0.74,
     "cash_margin": 0.0202,
     "growth_used": 0.1158,
-    "discount_rate": 0.1384,
+    "discount_rate": 0.1386,
     "beta": 1.76,
     "cyclical": true,
     "eps_normalised": -21.95,
     "median_past_pe": null,
     "fair_pe": null,
-    "terminal_share": 0.403,
+    "terminal_share": 0.402,
     "implied_growth": null,
     "figures_as_of": "2026-09-26",
     "sources": {
@@ -1153,16 +1153,16 @@
   },
   "LLY": {
    "methods": {
-    "cash_flow": 68.95,
-    "own_multiple": 875.02
+    "cash_flow": 68.73,
+    "own_multiple": 875.18
    },
-   "price": 1346.24,
+   "price": 1350.39,
    "status": "no_reliable_price",
-   "low": 68.95,
-   "base": 471.99,
-   "high": 875.02,
+   "low": 68.73,
+   "base": 471.95,
+   "high": 875.18,
    "buy_below": null,
-   "no_growth_value": 29.83,
+   "no_growth_value": 29.74,
    "reason": "the methods disagree too much to trust (cash flow $69, own multiple $875)",
    "notes": [
     "capital spending raised 1.7x to match Yahoo; some is filed under company-specific names",
@@ -1173,13 +1173,13 @@
     "owner_cash_per_share": 2.1,
     "cash_margin": 0.0217,
     "growth_used": 0.15,
-    "discount_rate": 0.0904,
+    "discount_rate": 0.0906,
     "beta": 0.4,
     "cyclical": false,
     "eps_normalised": 24.76,
     "median_past_pe": 65.9,
-    "fair_pe": 35.3,
-    "terminal_share": 0.605,
+    "fair_pe": 35.4,
+    "terminal_share": 0.604,
     "implied_growth": null,
     "figures_as_of": "2026-09-30",
     "sources": {
@@ -1194,16 +1194,16 @@
   },
   "LMB": {
    "methods": {
-    "cash_flow": 35.1,
+    "cash_flow": 35.02,
     "own_multiple": 53.83
    },
-   "price": 55.61,
+   "price": 56.0,
    "status": "ok",
-   "low": 35.1,
-   "base": 44.47,
+   "low": 35.02,
+   "base": 44.42,
    "high": 53.83,
-   "buy_below": 33.35,
-   "no_growth_value": 30.52,
+   "buy_below": 33.31,
+   "no_growth_value": 30.46,
    "reason": null,
    "notes": [
     "profit margins vary a lot, so they were averaged over every year on file"
@@ -1212,14 +1212,14 @@
     "owner_cash_per_share": 2.93,
     "cash_margin": 0.0483,
     "growth_used": 0.0262,
-    "discount_rate": 0.1159,
+    "discount_rate": 0.1161,
     "beta": 1.31,
     "cyclical": true,
     "eps_normalised": 2.08,
     "median_past_pe": 25.9,
     "fair_pe": 25.9,
     "terminal_share": 0.428,
-    "implied_growth": 0.1133,
+    "implied_growth": 0.1151,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "Revenues",
@@ -1236,7 +1236,7 @@
    "methods": {
     "own_multiple": 461.77
    },
-   "price": 254.1,
+   "price": 250.83,
    "status": "no_reliable_price",
    "low": 461.77,
    "base": 461.77,
@@ -1251,7 +1251,7 @@
     "owner_cash_per_share": -2.8,
     "cash_margin": -0.0109,
     "growth_used": 0.15,
-    "discount_rate": 0.0904,
+    "discount_rate": 0.0906,
     "beta": 0.54,
     "cyclical": false,
     "eps_normalised": 19.85,
@@ -1272,15 +1272,15 @@
   },
   "MA": {
    "methods": {
-    "cash_flow": 576.27
+    "cash_flow": 574.4
    },
-   "price": 682.01,
+   "price": 683.18,
    "status": "no_reliable_price",
-   "low": 576.27,
-   "base": 576.27,
-   "high": 576.27,
+   "low": 574.4,
+   "base": 574.4,
+   "high": 574.4,
    "buy_below": null,
-   "no_growth_value": 263.26,
+   "no_growth_value": 262.51,
    "reason": "only one valuation method could be used (no own multiple)",
    "notes": [
     "growth cut from 15.0% to 14.0%, the latest quarter's pace",
@@ -1291,14 +1291,14 @@
     "owner_cash_per_share": 18.55,
     "cash_margin": 0.4518,
     "growth_used": 0.14,
-    "discount_rate": 0.0904,
+    "discount_rate": 0.0906,
     "beta": 0.75,
     "cyclical": false,
     "eps_normalised": null,
     "median_past_pe": null,
     "fair_pe": null,
-    "terminal_share": 0.6,
-    "implied_growth": 0.171,
+    "terminal_share": 0.599,
+    "implied_growth": 0.172,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "Revenues",
@@ -1312,30 +1312,30 @@
   },
   "META": {
    "methods": {
-    "cash_flow": 326.08,
+    "cash_flow": 325.28,
     "own_multiple": 739.61
    },
-   "price": 729.11,
+   "price": 722.07,
    "status": "no_reliable_price",
-   "low": 326.08,
-   "base": 532.85,
+   "low": 325.28,
+   "base": 532.44,
    "high": 739.61,
    "buy_below": null,
-   "no_growth_value": 147.18,
-   "reason": "the methods disagree too much to trust (cash flow $326, own multiple $740)",
+   "no_growth_value": 146.87,
+   "reason": "the methods disagree too much to trust (cash flow $325, own multiple $740)",
    "notes": [],
    "inputs": {
     "owner_cash_per_share": 13.75,
     "cash_margin": 0.1462,
     "growth_used": 0.15,
-    "discount_rate": 0.1134,
+    "discount_rate": 0.1136,
     "beta": 1.26,
     "cyclical": false,
     "eps_normalised": 30.13,
     "median_past_pe": 24.5,
     "fair_pe": 24.5,
-    "terminal_share": 0.508,
-    "implied_growth": 0.3088,
+    "terminal_share": 0.507,
+    "implied_growth": 0.3073,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -1350,15 +1350,15 @@
   },
   "MKTX": {
    "methods": {
-    "cash_flow": 124.21
+    "cash_flow": 123.85
    },
    "price": 167.12,
    "status": "no_reliable_price",
-   "low": 124.21,
-   "base": 124.21,
-   "high": 124.21,
+   "low": 123.85,
+   "base": 123.85,
+   "high": 123.85,
    "buy_below": null,
-   "no_growth_value": 118.67,
+   "no_growth_value": 118.33,
    "reason": "only one valuation method could be used (no own multiple)",
    "notes": [
     "growth cut from 4.2% to 0.8%, the latest quarter's pace"
@@ -1367,14 +1367,14 @@
     "owner_cash_per_share": 8.36,
     "cash_margin": 0.3386,
     "growth_used": 0.008,
-    "discount_rate": 0.0904,
+    "discount_rate": 0.0906,
     "beta": 0.79,
     "cyclical": false,
     "eps_normalised": 8.06,
     "median_past_pe": null,
     "fair_pe": null,
-    "terminal_share": 0.528,
-    "implied_growth": 0.0604,
+    "terminal_share": 0.527,
+    "implied_growth": 0.061,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -1390,17 +1390,17 @@
   },
   "MPC": {
    "methods": {
-    "cash_flow": 988.31,
-    "own_multiple": 217.15
+    "cash_flow": 985.11,
+    "own_multiple": 216.67
    },
-   "price": 365.38,
+   "price": 376.57,
    "status": "market_expects_decline",
-   "low": 217.15,
-   "base": 602.73,
-   "high": 988.31,
+   "low": 216.67,
+   "base": 600.89,
+   "high": 985.11,
    "buy_below": null,
-   "no_growth_value": 458.46,
-   "reason": "today's price implies the business shrinks about 4% a year; find out why before trusting a higher value",
+   "no_growth_value": 457.14,
+   "reason": "today's price implies the business shrinks about 3% a year; find out why before trusting a higher value",
    "notes": [
     "profit margins vary a lot, so they were averaged over every year on file",
     "past P/E of 12x cut to a 11x ceiling (0% growth)"
@@ -1409,14 +1409,14 @@
     "owner_cash_per_share": 32.3,
     "cash_margin": 0.0532,
     "growth_used": 0.1372,
-    "discount_rate": 0.0904,
+    "discount_rate": 0.0906,
     "beta": 0.57,
     "cyclical": true,
     "eps_normalised": 19.63,
     "median_past_pe": 12.3,
-    "fair_pe": 11.1,
-    "terminal_share": 0.599,
-    "implied_growth": -0.0396,
+    "fair_pe": 11.0,
+    "terminal_share": 0.598,
+    "implied_growth": -0.0339,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -1431,15 +1431,15 @@
   },
   "MRVL": {
    "methods": {
-    "cash_flow": 17.82
+    "cash_flow": 17.79
    },
-   "price": 161.91,
+   "price": 159.62,
    "status": "no_reliable_price",
-   "low": 17.82,
-   "base": 17.82,
-   "high": 17.82,
+   "low": 17.79,
+   "base": 17.79,
+   "high": 17.79,
    "buy_below": null,
-   "no_growth_value": 8.54,
+   "no_growth_value": 8.53,
    "reason": "only one valuation method could be used (no own multiple)",
    "notes": [
     "profit margins vary a lot, so they were averaged over every year on file"
@@ -1448,7 +1448,7 @@
     "owner_cash_per_share": 1.1,
     "cash_margin": 0.0954,
     "growth_used": 0.15,
-    "discount_rate": 0.1504,
+    "discount_rate": 0.1506,
     "beta": 2.4,
     "cyclical": true,
     "eps_normalised": -0.13,
@@ -1471,17 +1471,17 @@
   },
   "MSFT": {
    "methods": {
-    "cash_flow": 236.77,
-    "own_multiple": 639.17
+    "cash_flow": 236.12,
+    "own_multiple": 639.29
    },
-   "price": 463.73,
+   "price": 461.84,
    "status": "no_reliable_price",
-   "low": 236.77,
-   "base": 437.97,
-   "high": 639.17,
+   "low": 236.12,
+   "base": 437.7,
+   "high": 639.29,
    "buy_below": null,
-   "no_growth_value": 107.39,
-   "reason": "the methods disagree too much to trust (cash flow $237, own multiple $639)",
+   "no_growth_value": 107.14,
+   "reason": "the methods disagree too much to trust (cash flow $236, own multiple $639)",
    "notes": [
     "past P/E of 36x cut to a 36x ceiling (growth above 7% isn't credited)"
    ],
@@ -1489,14 +1489,14 @@
     "owner_cash_per_share": 8.97,
     "cash_margin": 0.1928,
     "growth_used": 0.1457,
-    "discount_rate": 0.1034,
+    "discount_rate": 0.1036,
     "beta": 1.06,
     "cyclical": false,
     "eps_normalised": 17.86,
     "median_past_pe": 36.5,
     "fair_pe": 35.8,
-    "terminal_share": 0.546,
-    "implied_growth": 0.2753,
+    "terminal_share": 0.545,
+    "implied_growth": 0.2751,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -1511,17 +1511,17 @@
   },
   "MU": {
    "methods": {
-    "cash_flow": 235.75,
+    "cash_flow": 235.34,
     "own_multiple": 627.21
    },
-   "price": 746.26,
+   "price": 712.35,
    "status": "no_reliable_price",
-   "low": 235.75,
-   "base": 431.48,
+   "low": 235.34,
+   "base": 431.28,
    "high": 627.21,
    "buy_below": null,
-   "no_growth_value": 113.04,
-   "reason": "the methods disagree too much to trust (cash flow $236, own multiple $627)",
+   "no_growth_value": 112.88,
+   "reason": "the methods disagree too much to trust (cash flow $235, own multiple $627)",
    "notes": [
     "profit margins vary a lot, so they were averaged over every year on file"
    ],
@@ -1529,14 +1529,14 @@
     "owner_cash_per_share": 14.58,
     "cash_margin": 0.0912,
     "growth_used": 0.15,
-    "discount_rate": 0.1504,
+    "discount_rate": 0.1506,
     "beta": 2.46,
     "cyclical": true,
     "eps_normalised": 39.02,
     "median_past_pe": 16.1,
     "fair_pe": 16.1,
     "terminal_share": 0.384,
-    "implied_growth": 0.3937,
+    "implied_growth": 0.384,
     "figures_as_of": "2026-12-03",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -1551,7 +1551,7 @@
   },
   "NBIS": {
    "methods": {},
-   "price": 93.86,
+   "price": 91.11,
    "status": "no_reliable_price",
    "low": null,
    "base": null,
@@ -1564,16 +1564,16 @@
   },
   "NFLX": {
    "methods": {
-    "cash_flow": 38.4,
-    "own_multiple": 99.04
+    "cash_flow": 38.32,
+    "own_multiple": 99.06
    },
-   "price": 64.6,
+   "price": 63.03,
    "status": "no_reliable_price",
-   "low": 38.4,
-   "base": 68.72,
-   "high": 99.04,
+   "low": 38.32,
+   "base": 68.69,
+   "high": 99.06,
    "buy_below": null,
-   "no_growth_value": 20.96,
+   "no_growth_value": 20.93,
    "reason": "the methods disagree too much to trust (cash flow $38, own multiple $99)",
    "notes": [
     "growth cut from 12.6% to 11.8%, the latest quarter's pace",
@@ -1584,14 +1584,14 @@
     "owner_cash_per_share": 2.3,
     "cash_margin": 0.1962,
     "growth_used": 0.118,
-    "discount_rate": 0.1299,
+    "discount_rate": 0.1301,
     "beta": 1.59,
     "cyclical": false,
     "eps_normalised": 2.7,
     "median_past_pe": 40.5,
     "fair_pe": 36.7,
-    "terminal_share": 0.432,
-    "implied_growth": 0.2215,
+    "terminal_share": 0.431,
+    "implied_growth": 0.217,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "Revenues",
@@ -1606,16 +1606,16 @@
   },
   "NOW": {
    "methods": {
-    "cash_flow": 55.85,
-    "own_multiple": 49.89
+    "cash_flow": 55.69,
+    "own_multiple": 49.9
    },
-   "price": 79.62,
+   "price": 80.25,
    "status": "ok",
-   "low": 49.89,
-   "base": 52.87,
-   "high": 55.85,
-   "buy_below": 39.65,
-   "no_growth_value": 24.67,
+   "low": 49.9,
+   "base": 52.8,
+   "high": 55.69,
+   "buy_below": 39.6,
+   "no_growth_value": 24.61,
    "reason": null,
    "notes": [
     "profit margins vary a lot, so they were averaged over every year on file",
@@ -1625,14 +1625,14 @@
     "owner_cash_per_share": 2.01,
     "cash_margin": 0.1354,
     "growth_used": 0.15,
-    "discount_rate": 0.1014,
+    "discount_rate": 0.1016,
     "beta": 1.02,
     "cyclical": true,
     "eps_normalised": 1.4,
     "median_past_pe": 91.7,
     "fair_pe": 35.7,
-    "terminal_share": 0.556,
-    "implied_growth": 0.2174,
+    "terminal_share": 0.555,
+    "implied_growth": 0.2195,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -1648,16 +1648,16 @@
   },
   "NVDA": {
    "methods": {
-    "cash_flow": 75.97,
-    "own_multiple": 239.43
+    "cash_flow": 75.84,
+    "own_multiple": 239.47
    },
-   "price": 141.85,
+   "price": 140.11,
    "status": "no_reliable_price",
-   "low": 75.97,
-   "base": 157.7,
-   "high": 239.43,
+   "low": 75.84,
+   "base": 157.66,
+   "high": 239.47,
    "buy_below": null,
-   "no_growth_value": 36.43,
+   "no_growth_value": 36.37,
    "reason": "the methods disagree too much to trust (cash flow $76, own multiple $239)",
    "notes": [
     "profit margins vary a lot, so they were averaged over every year on file",
@@ -1667,14 +1667,14 @@
     "owner_cash_per_share": 4.7,
     "cash_margin": 0.3153,
     "growth_used": 0.15,
-    "discount_rate": 0.1504,
+    "discount_rate": 0.1506,
     "beta": 2.32,
     "cyclical": true,
     "eps_normalised": 6.41,
     "median_past_pe": 48.5,
-    "fair_pe": 37.3,
+    "fair_pe": 37.4,
     "terminal_share": 0.384,
-    "implied_growth": 0.28,
+    "implied_growth": 0.2778,
     "figures_as_of": "2026-10-25",
     "sources": {
      "revenue": "Revenues",
@@ -1689,16 +1689,16 @@
   },
   "NVT": {
    "methods": {
-    "cash_flow": 92.88,
+    "cash_flow": 92.67,
     "own_multiple": 97.56
    },
-   "price": 121.02,
+   "price": 119.76,
    "status": "ok",
-   "low": 92.88,
-   "base": 95.22,
+   "low": 92.67,
+   "base": 95.12,
    "high": 97.56,
-   "buy_below": 71.41,
-   "no_growth_value": 44.1,
+   "buy_below": 71.34,
+   "no_growth_value": 44.01,
    "reason": null,
    "notes": [
     "profit margins vary a lot, so they were averaged over every year on file"
@@ -1707,14 +1707,14 @@
     "owner_cash_per_share": 4.44,
     "cash_margin": 0.1377,
     "growth_used": 0.1427,
-    "discount_rate": 0.1209,
+    "discount_rate": 0.1211,
     "beta": 1.41,
     "cyclical": true,
     "eps_normalised": 4.13,
     "median_past_pe": 23.6,
     "fair_pe": 23.6,
-    "terminal_share": 0.476,
-    "implied_growth": 0.1945,
+    "terminal_share": 0.475,
+    "implied_growth": 0.1929,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -1729,7 +1729,7 @@
   },
   "OKLO": {
    "methods": {},
-   "price": 20.44,
+   "price": 20.23,
    "status": "no_reliable_price",
    "low": null,
    "base": null,
@@ -1742,33 +1742,33 @@
   },
   "PAYX": {
    "methods": {
-    "cash_flow": 104.51,
-    "own_multiple": 122.05
+    "cash_flow": 104.2,
+    "own_multiple": 121.53
    },
-   "price": 113.92,
+   "price": 114.23,
    "status": "ok",
-   "low": 104.51,
-   "base": 113.28,
-   "high": 122.05,
-   "buy_below": 84.96,
-   "no_growth_value": 81.4,
+   "low": 104.2,
+   "base": 112.87,
+   "high": 121.53,
+   "buy_below": 84.65,
+   "no_growth_value": 81.17,
    "reason": null,
    "notes": [
     "growth cut from 9.9% to 4.4%, the latest quarter's pace",
-    "past P/E of 26x cut to a 23x ceiling (4% growth)"
+    "past P/E of 26x cut to a 22x ceiling (4% growth)"
    ],
    "inputs": {
     "owner_cash_per_share": 5.73,
     "cash_margin": 0.3065,
     "growth_used": 0.044,
-    "discount_rate": 0.0904,
+    "discount_rate": 0.0906,
     "beta": 0.78,
     "cyclical": false,
     "eps_normalised": 5.42,
     "median_past_pe": 25.7,
-    "fair_pe": 22.5,
-    "terminal_share": 0.55,
-    "implied_growth": 0.0593,
+    "fair_pe": 22.4,
+    "terminal_share": 0.549,
+    "implied_growth": 0.0603,
     "figures_as_of": "2026-11-30",
     "sources": {
      "revenue": "Revenues",
@@ -1783,13 +1783,13 @@
   },
   "PODD": {
    "methods": {
-    "own_multiple": 134.59
+    "own_multiple": 134.62
    },
-   "price": 143.86,
+   "price": 139.4,
    "status": "no_reliable_price",
-   "low": 134.59,
-   "base": 134.59,
-   "high": 134.59,
+   "low": 134.62,
+   "base": 134.62,
+   "high": 134.62,
    "buy_below": null,
    "no_growth_value": null,
    "reason": "only one valuation method could be used (no cash flow)",
@@ -1801,7 +1801,7 @@
     "owner_cash_per_share": -0.68,
     "cash_margin": -0.0148,
     "growth_used": 0.15,
-    "discount_rate": 0.1034,
+    "discount_rate": 0.1036,
     "beta": 1.06,
     "cyclical": true,
     "eps_normalised": 3.76,
@@ -1824,16 +1824,16 @@
   },
   "POWL": {
    "methods": {
-    "cash_flow": 122.16,
+    "cash_flow": 121.86,
     "own_multiple": 77.37
    },
-   "price": 166.14,
+   "price": 161.62,
    "status": "ok",
    "low": 77.37,
-   "base": 99.77,
-   "high": 122.16,
-   "buy_below": 74.83,
-   "no_growth_value": 54.94,
+   "base": 99.62,
+   "high": 121.86,
+   "buy_below": 74.72,
+   "no_growth_value": 54.83,
    "reason": null,
    "notes": [
     "profit margins vary a lot, so they were averaged over every year on file"
@@ -1842,14 +1842,14 @@
     "owner_cash_per_share": 5.03,
     "cash_margin": 0.1464,
     "growth_used": 0.15,
-    "discount_rate": 0.1114,
+    "discount_rate": 0.1116,
     "beta": 1.22,
     "cyclical": true,
     "eps_normalised": 3.77,
     "median_past_pe": 20.5,
     "fair_pe": 20.5,
     "terminal_share": 0.515,
-    "implied_growth": 0.2094,
+    "implied_growth": 0.2045,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -1865,7 +1865,7 @@
   },
   "RDDT": {
    "methods": {},
-   "price": 112.08,
+   "price": 107.67,
    "status": "no_reliable_price",
    "low": null,
    "base": null,
@@ -1880,7 +1880,7 @@
     "owner_cash_per_share": -1.32,
     "cash_margin": -0.0862,
     "growth_used": 0.15,
-    "discount_rate": 0.1504,
+    "discount_rate": 0.1506,
     "beta": 2.17,
     "cyclical": true,
     "eps_normalised": -0.49,
@@ -1902,7 +1902,7 @@
   },
   "SNDK": {
    "methods": {},
-   "price": 87.7,
+   "price": 86.52,
    "status": "no_reliable_price",
    "low": null,
    "base": null,
@@ -1915,7 +1915,7 @@
   },
   "STZ": {
    "methods": {},
-   "price": 130.92,
+   "price": 131.94,
    "status": "no_reliable_price",
    "low": null,
    "base": null,
@@ -1928,15 +1928,15 @@
   },
   "TLN": {
    "methods": {
-    "company_measure": 296.74
+    "company_measure": 296.18
    },
-   "price": 444.7,
+   "price": 445.02,
    "status": "ok",
-   "low": 296.74,
-   "base": 296.74,
-   "high": 296.74,
-   "buy_below": 222.56,
-   "no_growth_value": 260.51,
+   "low": 296.18,
+   "base": 296.18,
+   "high": 296.18,
+   "buy_below": 222.13,
+   "no_growth_value": 260.03,
    "reason": null,
    "notes": [
     "valued on Adjusted free cash flow (company guidance), with no growth beyond inflation"
@@ -1953,21 +1953,21 @@
     "release_filed": "2026-11-03",
     "release_url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000084/a20261103q32026earningsrel.htm",
     "per_share": 27.27,
-    "discount_rate": 0.1249,
+    "discount_rate": 0.1251,
     "growth_used": 0.025,
-    "implied_growth": 0.103,
+    "implied_growth": 0.1036,
     "beta": 1.49
    }
   },
   "TPL": {
    "methods": {
-    "own_multiple": 309.24
+    "own_multiple": 309.3
    },
-   "price": 282.13,
+   "price": 282.04,
    "status": "no_reliable_price",
-   "low": 309.24,
-   "base": 309.24,
-   "high": 309.24,
+   "low": 309.3,
+   "base": 309.3,
+   "high": 309.3,
    "buy_below": null,
    "no_growth_value": null,
    "reason": "only one valuation method could be used (no cash flow)",
@@ -1979,12 +1979,12 @@
     "owner_cash_per_share": 0.0,
     "cash_margin": null,
     "growth_used": 0.15,
-    "discount_rate": 0.0904,
+    "discount_rate": 0.0906,
     "beta": 0.65,
     "cyclical": false,
     "eps_normalised": 8.75,
     "median_past_pe": 41.2,
-    "fair_pe": 35.3,
+    "fair_pe": 35.4,
     "terminal_share": null,
     "implied_growth": null,
     "figures_as_of": "2026-09-30",
@@ -2001,7 +2001,7 @@
   },
   "TSM": {
    "methods": {},
-   "price": 348.03,
+   "price": 342.59,
    "status": "no_reliable_price",
    "low": null,
    "base": null,
@@ -2014,16 +2014,16 @@
   },
   "TW": {
    "methods": {
-    "cash_flow": 155.58,
-    "own_multiple": 128.95
+    "cash_flow": 155.07,
+    "own_multiple": 128.97
    },
-   "price": 126.11,
+   "price": 125.68,
    "status": "ok",
-   "low": 128.95,
-   "base": 142.26,
-   "high": 155.58,
-   "buy_below": 106.69,
-   "no_growth_value": 67.67,
+   "low": 128.97,
+   "base": 142.02,
+   "high": 155.07,
+   "buy_below": 106.52,
+   "no_growth_value": 67.48,
    "reason": null,
    "notes": [
     "growth cut from 15.0% to 14.9%, the latest quarter's pace",
@@ -2033,14 +2033,14 @@
     "owner_cash_per_share": 4.77,
     "cash_margin": 0.4435,
     "growth_used": 0.149,
-    "discount_rate": 0.0904,
+    "discount_rate": 0.0906,
     "beta": 0.54,
     "cyclical": false,
     "eps_normalised": 3.65,
     "median_past_pe": 53.0,
-    "fair_pe": 35.3,
-    "terminal_share": 0.604,
-    "implied_growth": 0.1107,
+    "fair_pe": 35.4,
+    "terminal_share": 0.603,
+    "implied_growth": 0.1106,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -2056,16 +2056,16 @@
   },
   "UNH": {
    "methods": {
-    "cash_flow": 411.65,
-    "own_multiple": 267.09
+    "cash_flow": 410.47,
+    "own_multiple": 266.5
    },
-   "price": 355.21,
+   "price": 353.85,
    "status": "market_expects_decline",
-   "low": 267.09,
-   "base": 339.37,
-   "high": 411.65,
+   "low": 266.5,
+   "base": 338.49,
+   "high": 410.47,
    "buy_below": null,
-   "no_growth_value": 411.65,
+   "no_growth_value": 410.47,
    "reason": "today's price implies the business shrinks about 3% a year; find out why before trusting a higher value",
    "notes": [
     "profit margins vary a lot, so they were averaged over every year on file",
@@ -2076,14 +2076,14 @@
     "owner_cash_per_share": 29.0,
     "cash_margin": 0.0584,
     "growth_used": 0.0,
-    "discount_rate": 0.0904,
+    "discount_rate": 0.0906,
     "beta": 0.56,
     "cyclical": true,
     "eps_normalised": 24.15,
     "median_past_pe": 24.9,
-    "fair_pe": 11.1,
-    "terminal_share": 0.523,
-    "implied_growth": -0.0258,
+    "fair_pe": 11.0,
+    "terminal_share": 0.522,
+    "implied_growth": -0.0259,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "Revenues",
@@ -2098,7 +2098,7 @@
   },
   "V": {
    "methods": {},
-   "price": 447.08,
+   "price": 446.89,
    "status": "no_reliable_price",
    "low": null,
    "base": null,
@@ -2111,16 +2111,16 @@
   },
   "VRT": {
    "methods": {
-    "cash_flow": 51.18,
-    "own_multiple": 68.03
+    "cash_flow": 51.09,
+    "own_multiple": 68.04
    },
-   "price": 187.58,
+   "price": 183.45,
    "status": "ok",
-   "low": 51.18,
-   "base": 59.61,
-   "high": 68.03,
-   "buy_below": 44.71,
-   "no_growth_value": 24.54,
+   "low": 51.09,
+   "base": 59.57,
+   "high": 68.04,
+   "buy_below": 44.68,
+   "no_growth_value": 24.51,
    "reason": null,
    "notes": [
     "profit margins vary a lot, so they were averaged over every year on file",
@@ -2130,14 +2130,14 @@
     "owner_cash_per_share": 3.16,
     "cash_margin": 0.0947,
     "growth_used": 0.15,
-    "discount_rate": 0.1504,
+    "discount_rate": 0.1506,
     "beta": 2.16,
     "cyclical": true,
     "eps_normalised": 1.82,
     "median_past_pe": 47.5,
-    "fair_pe": 37.3,
+    "fair_pe": 37.4,
     "terminal_share": 0.384,
-    "implied_growth": 0.4261,
+    "implied_growth": 0.4216,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -2153,15 +2153,15 @@
   },
   "VST": {
    "methods": {
-    "company_measure": 150.68
+    "company_measure": 150.38
    },
-   "price": 147.99,
+   "price": 146.81,
    "status": "ok",
-   "low": 150.68,
-   "base": 150.68,
-   "high": 150.68,
-   "buy_below": 113.01,
-   "no_growth_value": 132.09,
+   "low": 150.38,
+   "base": 150.38,
+   "high": 150.38,
+   "buy_below": 112.78,
+   "no_growth_value": 131.83,
    "reason": null,
    "notes": [
     "valued on Adjusted free cash flow before growth (company guidance), with no growth beyond inflation"
@@ -2178,24 +2178,24 @@
     "release_filed": "2026-11-06",
     "release_url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000023/vistra-20260930xearningsre.htm",
     "per_share": 13.25,
-    "discount_rate": 0.1204,
+    "discount_rate": 0.1206,
     "growth_used": 0.025,
-    "implied_growth": 0.0216,
+    "implied_growth": 0.0204,
     "beta": 1.4
    }
   },
   "ZBH": {
    "methods": {
-    "cash_flow": 120.21,
-    "own_multiple": 55.04
+    "cash_flow": 119.86,
+    "own_multiple": 54.85
    },
-   "price": 106.03,
+   "price": 105.34,
    "status": "no_reliable_price",
-   "low": 55.04,
-   "base": 87.62,
-   "high": 120.21,
+   "low": 54.85,
+   "base": 87.36,
+   "high": 119.86,
    "buy_below": null,
-   "no_growth_value": 100.78,
+   "no_growth_value": 100.49,
    "reason": "the methods disagree too much to trust (cash flow $120, own multiple $55)",
    "notes": [
     "profit margins vary a lot, so they were averaged over every year on file",
@@ -2206,14 +2206,14 @@
     "owner_cash_per_share": 7.1,
     "cash_margin": 0.1602,
     "growth_used": 0.031,
-    "discount_rate": 0.0904,
+    "discount_rate": 0.0906,
     "beta": 0.41,
     "cyclical": true,
     "eps_normalised": 3.17,
     "median_past_pe": 24.9,
-    "fair_pe": 17.4,
-    "terminal_share": 0.542,
-    "implied_growth": 0.0089,
+    "fair_pe": 17.3,
+    "terminal_share": 0.541,
+    "implied_growth": 0.0083,
     "figures_as_of": "2026-09-30",
     "sources": {
      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
