@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:33:37Z",
+  "generated_at": "2026-12-30T15:48:36Z",
   "checked": 66,
   "flagged": 2,
   "quality": {
@@ -15,10 +15,6 @@
       "ok": true,
       "flags": []
     },
-    "ANT": {
-      "ok": true,
-      "flags": []
-    },
     "AMZN": {
       "ok": true,
       "flags": []
@@ -27,11 +23,11 @@
       "ok": true,
       "flags": []
     },
-    "AVGO": {
+    "ANT": {
       "ok": true,
       "flags": []
     },
-    "BWXT": {
+    "AVGO": {
       "ok": true,
       "flags": []
     },
@@ -40,9 +36,13 @@
       "flags": [
         {
           "level": "low",
-          "msg": "Reports in EUR; figures converted to USD at 1.0618. Trailing P/E may mix currencies \u2014 verify against filings"
+          "msg": "Reports in EUR; figures converted to USD at 1.0621. Trailing P/E may mix currencies \u2014 verify against filings"
         }
       ]
+    },
+    "BWXT": {
+      "ok": true,
+      "flags": []
     },
     "CBRS": {
       "ok": true,
@@ -60,7 +60,7 @@
       "ok": true,
       "flags": []
     },
-    "CRDO": {
+    "COHR": {
       "ok": true,
       "flags": []
     },
@@ -68,11 +68,11 @@
       "ok": true,
       "flags": []
     },
-    "COHR": {
+    "DECK": {
       "ok": true,
       "flags": []
     },
-    "DECK": {
+    "CRDO": {
       "ok": true,
       "flags": []
     },
@@ -100,15 +100,15 @@
       "ok": true,
       "flags": []
     },
+    "GEV": {
+      "ok": true,
+      "flags": []
+    },
     "GEHC": {
       "ok": true,
       "flags": []
     },
     "GIS": {
-      "ok": true,
-      "flags": []
-    },
-    "GEV": {
       "ok": true,
       "flags": []
     },
@@ -120,11 +120,11 @@
       "ok": true,
       "flags": []
     },
-    "INVH": {
+    "ISRG": {
       "ok": true,
       "flags": []
     },
-    "ISRG": {
+    "INVH": {
       "ok": true,
       "flags": []
     },
@@ -192,11 +192,11 @@
       "ok": true,
       "flags": []
     },
-    "PAYX": {
+    "OKLO": {
       "ok": true,
       "flags": []
     },
-    "OKLO": {
+    "PAYX": {
       "ok": true,
       "flags": []
     },
@@ -212,11 +212,11 @@
       "ok": true,
       "flags": []
     },
-    "RDDT": {
+    "SNDK": {
       "ok": true,
       "flags": []
     },
-    "SNDK": {
+    "RDDT": {
       "ok": true,
       "flags": []
     },
@@ -261,11 +261,11 @@
       "ok": true,
       "flags": []
     },
-    "VTI": {
+    "VST": {
       "ok": true,
       "flags": []
     },
-    "VST": {
+    "VTI": {
       "ok": true,
       "flags": []
     },
