@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T01:52:01Z",
+  "generated_at": "2026-12-30T02:39:46Z",
   "date": "2026-12-30",
   "first_run": false,
   "items": [
@@ -9,6 +9,14 @@
       "ticker": "GOOGL",
       "headline": "GOOGL label changed: Passes checks \u2192 Serious news",
       "detail": "The company reported a serious cyber attack (SEC filing, 2026-12-29)",
+      "action": null
+    },
+    {
+      "priority": 5,
+      "kind": "verdict_change",
+      "ticker": "V",
+      "headline": "V label changed: Serious news \u2192 Not enough data",
+      "detail": "Only 2 of 5 checks have figures",
       "action": null
     },
     {
