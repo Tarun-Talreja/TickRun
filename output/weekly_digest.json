@@ -1,20 +1,11 @@
 {
-  "generated_at": "2026-12-31T02:33:27Z",
-  "narrative": "Wed Dec 30: the S&P 500 fell 0.9% and the Nasdaq 100 fell 0.8%. Earnings next: STZ Wed Jan 6.",
+  "generated_at": "2026-12-31T14:33:28Z",
+  "narrative": "Thu Dec 31: the S&P 500 fell 0.3% and the Nasdaq 100 fell 0.3%. Biggest moves you follow: ANT -3.2%. Earnings next: STZ Wed Jan 6.",
   "buy_ready": [
     {
       "ticker": "MSFT",
       "name": "Microsoft Corporation",
-      "price": 462.17,
-      "buy_target": null,
-      "at_or_below_target": false,
-      "confidence": "MEDIUM",
-      "theme": "mega_cap_ai"
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
-      "price": 136.67,
+      "price": 459.8223,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "MEDIUM",
@@ -23,7 +14,7 @@
     {
       "ticker": "AVGO",
       "name": "Broadcom Inc.",
-      "price": 393.69,
+      "price": 390.45,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "MEDIUM",
@@ -32,7 +23,7 @@
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V.",
-      "price": 1367.67,
+      "price": 1364.76,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "MEDIUM",
@@ -41,7 +32,7 @@
     {
       "ticker": "TSM",
       "name": "Taiwan Semiconductor Manufacturing Company",
-      "price": 341.38,
+      "price": 342.73,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "LOW",
@@ -50,7 +41,7 @@
     {
       "ticker": "AMD",
       "name": "Advanced Micro Devices, Inc.",
-      "price": 473.05,
+      "price": 472.37,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "LOW",
@@ -59,7 +50,7 @@
     {
       "ticker": "RDDT",
       "name": "Reddit, Inc.",
-      "price": 107.59,
+      "price": 106.99,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "LOW",
@@ -68,7 +59,7 @@
     {
       "ticker": "MU",
       "name": "Micron Technology, Inc.",
-      "price": 698.22,
+      "price": 694.625,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "MEDIUM",
@@ -77,25 +68,16 @@
     {
       "ticker": "MRVL",
       "name": "Marvell Technology, Inc.",
-      "price": 157.96,
+      "price": 158.095,
       "buy_target": null,
       "at_or_below_target": false,
-      "confidence": "LOW",
+      "confidence": "MEDIUM",
       "theme": "edge_ai_silicon"
-    },
-    {
-      "ticker": "CEG",
-      "name": "Constellation Energy Corporation",
-      "price": 270.99,
-      "buy_target": null,
-      "at_or_below_target": false,
-      "confidence": "LOW",
-      "theme": "nuclear_smr"
     },
     {
       "ticker": "VST",
       "name": "Vistra Corp.",
-      "price": 142.48,
+      "price": 142.225,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "MEDIUM",
@@ -104,16 +86,16 @@
     {
       "ticker": "VRT",
       "name": "Vertiv Holdings Co",
-      "price": 180.58,
+      "price": 179.915,
       "buy_target": null,
       "at_or_below_target": false,
-      "confidence": "LOW",
+      "confidence": "MEDIUM",
       "theme": "power_grid"
     },
     {
       "ticker": "NVT",
       "name": "nVent Electric plc",
-      "price": 118.37,
+      "price": 117.825,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "LOW",
@@ -122,7 +104,7 @@
     {
       "ticker": "POWL",
       "name": "Powell Industries, Inc.",
-      "price": 157.2,
+      "price": 157.26,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "MEDIUM",
@@ -131,7 +113,7 @@
     {
       "ticker": "LPLA",
       "name": "LPLA",
-      "price": 247.02,
+      "price": 245.55,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "LOW",
@@ -140,7 +122,7 @@
     {
       "ticker": "CLS",
       "name": "Celestica Inc.",
-      "price": 225.45,
+      "price": 225.406,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "LOW",
@@ -149,7 +131,7 @@
     {
       "ticker": "CRDO",
       "name": "Credo Technology Group Holding Ltd",
-      "price": 88.23,
+      "price": 88.45,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "LOW",
@@ -158,65 +140,71 @@
     {
       "ticker": "MPC",
       "name": "Marathon Petroleum Corporation",
-      "price": 376.13,
+      "price": 381.0,
       "buy_target": null,
       "at_or_below_target": false,
       "confidence": "LOW",
       "theme": "uncategorized"
     }
   ],
-  "movers": [],
-  "prices_as_of": "2026-12-30T21:00:01Z",
+  "movers": [
+    {
+      "ticker": "ANT",
+      "pct": -3.19,
+      "reason": "No clear company headline found for this move."
+    }
+  ],
+  "prices_as_of": "2026-12-31T14:32:30Z",
   "upcoming_earnings": [
     {
       "ticker": "STZ",
       "date": "2027-01-06",
-      "days_until": 7
+      "days_until": 6
     },
     {
       "ticker": "TSM",
       "date": "2027-01-14",
-      "days_until": 15
+      "days_until": 14
     },
     {
       "ticker": "UNH",
       "date": "2027-01-15",
-      "days_until": 16
+      "days_until": 15
     },
     {
       "ticker": "ISRG",
       "date": "2027-01-21",
-      "days_until": 22
+      "days_until": 21
     },
     {
       "ticker": "NFLX",
       "date": "2027-01-21",
-      "days_until": 22
+      "days_until": 21
     },
     {
       "ticker": "ADP",
       "date": "2027-01-27",
-      "days_until": 28
+      "days_until": 27
     },
     {
       "ticker": "ASML",
       "date": "2027-01-27",
-      "days_until": 28
+      "days_until": 27
     },
     {
       "ticker": "DHR",
       "date": "2027-01-27",
-      "days_until": 28
+      "days_until": 27
     },
     {
       "ticker": "GEV",
       "date": "2027-01-27",
-      "days_until": 28
+      "days_until": 27
     },
     {
       "ticker": "CMCSA",
       "date": "2027-01-28",
-      "days_until": 29
+      "days_until": 28
     }
   ],
   "sec_stakes": [
