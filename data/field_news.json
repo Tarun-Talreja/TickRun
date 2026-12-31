@@ -1,45 +1,99 @@
 {
-  "generated_at": "2026-12-30T17:54:28Z",
+  "generated_at": "2026-12-31T18:01:20Z",
   "fields": {
     "power_grid": {
       "name": "Power Grid / Electrification",
-      "summary": "Major power providers NRG and Microsoft-Chevron signed multi-gigawatt, long-term deals to supply Texas data centers with new natural gas generation, while a grid operator warned that capacity shortfalls have more than doubled due to surging data center demand. Meanwhile, Hitachi advanced technology to interconnect global electrical grids and several states moved to restrict data center development through moratoriums.",
+      "summary": "Xcel Energy and NRG Energy each signed long-term power supply deals with AI data center operators totaling over 5 GW of capacity and billions in investment, while Texas halted new data center grid connections for a statewide audit and industry warnings emerged about delivery constraints threatening 2027 expansion plans.",
       "sources": [
         {
-          "title": "NRG Inks 1 GW Data Center Power Deal, Plans Texas Natural Gas Plant",
-          "source": "Natural Gas Intelligence",
+          "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+          "source": "Reuters",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5"
+        },
+        {
+          "title": "Xcel Energy Signs 20-Year AI Data Center Power Deal for About 4.4 GW",
+          "source": "ClashReport",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUktVandEemoyTTBfME85ZS1sc0hHdGpDTWlPb1ZYN3A2NkY0LWR0Y1JqSlduYVI2MlVBOGVHVld0UkpVcDFrTmZqd0tiUVhUSXR6WDYzT1RSZ25wMVRaa1E5VDVlazBnQ2FabjdMal9NOW5ySVZTUkdZTmc3WjJiWWRydk1qdXhndXVPcUtWVWpTd01YOW9sNnFpa0pkVnQ1Zk5yeENnLVJrYks5QXUwU0Q3NjBqWklyQzVkMUxnR0U?oc=5"
+        },
+        {
+          "title": "News | NRG strikes major power deal for Texas data center campus",
+          "source": "CoStar",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWmhJUEhRLVY4NGJubFQtZFRQWUVKMWFHRVVvMTdWNWVkZWNocHpISENmUWp2b216Y182cW90ZlcwLWxsUjRNWTFtaWlDcHhldVJwTllabXVsTHFLa3NpYUV6N0xkdHllVXdwZmhfRzFzR2dITTdMal9RTFQxN2RBSzBPREhuSE1NclY4OUJSVnlLWUlmX3FpX2ExLVpzQQ?oc=5"
+        },
+        {
+          "title": "NRG Energy signs 15-year Texas power deal with AI cloud firm",
+          "source": "qz.com",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kVFZLY1FQel90Y2l1ZFB1bjJfUnRRWkdOTy01eTE0QXpNWFg4LTRKWktGY3ZEdHJ1VVdiMVc5bnpjbjI2bWIzQ0Npd1M4NHdmb1prdXI3OC1LTFFCRXA2RjNpajNwWEhaQ3NaWU10QXY?oc=5"
+        },
+        {
+          "title": "NRG Signs AI Data Center Power Deal Worth $500 Million in Annual EBITDA",
+          "source": "GuruFocus",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQSlhPNVdyYk9yQk16SlIzQmEwdXpGalJrZGdySHJQeHc2b1JKMElkNTUtRWFpMS0ycTNNTjFKRXduVFBUSHZaZnpyWnZUUF8xdHFIYWY5VGVLRjIxczItZlhud1VrRU1UUDhJdF9xVTBPSW4tMEhZWUszeVdYUmZ1Si1kSmJFU0plLXJOVlhoSkRBQ05pTHdEZkxUWW9rY1Z2OGVISXc4LW93ZllRMXAzNlg2cmlnWDFBSzc1UjBoak91WGtDczJwVzVWSDdXZGM2ZkM3eThuNEtCV1RsMnhibWRmRkgxMmVpZW5vSW50bkxuQnV2UmFtWDZIdVBtZ3VIaHcySmZ3dF9DMHBDeHM0aFBXVU11MTFZM01WRGpBNTBncW1qWWRIRGZPbnB3ZV9ndEZscHZ0TzIxcTg?oc=5"
+        },
+        {
+          "title": "NRG Signs 15-Year 1 GW Texas Data Center Power Deal",
+          "source": "GuruFocus",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdXExVHh1S2ctanE3VTJUNzl2OGd4QWpqZUtGYy15RWtkQ0lPNXdPaW9vOXdXQWNnWFFyZzJKbGxURjhMbHlUNUJ4Q0NTQ1hDNk9GLVVYWk9uVG5nSk43V2xyVWx3NTZCdEVRc3dtOGRVQlVENDFjTzBEWXJpdXlqRFVFaXNHTTlCWG5TVG8zVERkQms?oc=5"
+        },
+        {
+          "title": "Power sector delivery constraints challenge 2027 data center expansion plans",
+          "source": "ET Datacenters",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPWUtuREdJZE4ybGZ0MUsyTkxLWXAtVHFFWjRFNHNxaTNTbWFYMWhXa3UzdVJoX2NheElpNjJ3VTdvdmc3QWNNMHEyN1UxdHBhWUt6UHhOVGU5RDQxcEhzUnR6cTM3SEkyVV9laGZWREdVMlBHV3NGTExNUzloNGhNV3pFVzMxVEZvYWhUbmxVLWx2enkydVlmOTBZQWJlV25HcFFuQkxJWHRFSURaOFItQzA2aFBhNDJBRFBVMFl4YzNWSWpkeHo1bW9CeXpXbW8tcXcxS3dGbHpORE9ZejZrNDhTcjIzWnRoQ3JJeHdwUE12RWFhQU5UUmRhLXVZMVJTVkl0emVwRG5oVmE2TXo4ZkZIQVdEaFV0VGhPa0ppSHVRQmcwTGYxQW54NksxTXZQV1RQTtIBhAJBVV95cUxQNEFTNlZmQ2dmX2sxVGdBaVRnYjZIN1FKUUdBNUh3eDd6akJVTElHS0MxTGdsUzFUTE45amxONmpEeUJfMEdxVjdGZ3VnbUFORVRkTTk0VXZnUjJ1dzFGYzRjMnh2QU1Nb0xiYzRCaTFKWk41UEhrMldVQURzUzF2UWFZNTd6TXdIZnFxTW9fNVhyRUF6aFBNNXJGb2p4MjZGYy02ZGE3Mkp0VG1hWkV2c2JZYVBkX1N6V2h2Z1MzM01GejBJZGVCNjA3Q2dtUEZ3SlFPNThoUVB0YjhCREZLSEJYdjR2WUllTTlCdl9FRkh4ZHZPRllFdnhlQ05MejV5YmxPbQ?oc=5"
+        },
+        {
+          "title": "NRG Data Center Power Deal Advances 1.2 GW Texas Gas Plant",
+          "source": "Microgrid Media",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tVXNTQkdsSmVGeE9nX29XUVdSZXhDSUZ3RVhaUnc0cDk4QXg1R21sbDhIaDN6bXlIMmJiZldaQTBOdG5iYXB0MENNazBtM1dOSUJkTllUMnRreUZDcDFJU05nR0dsdw?oc=5"
+        },
+        {
+          "title": "Xcel Energy Plans $8 Billion Investment to Power AI Data Center Under 20-Year Deal",
+          "source": "SSBCrack",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56ZG0tNmtweHREaTJGUjdSekZNenJtMzN0YnBRMVplMVVKaUdtSVB1emRoSDNIMEx1TU9MdG13V281VW9PUGJCMWwtQXk0eXhhUFhqd2JUcThIRVZlcjdVRUY0TVZtVWN3ZlQzdmVaSkJqUGhpSGNoczFRYXJuck0?oc=5"
+        },
+        {
+          "title": "Texas Halts Data Center Grid Connections Pending A Statewide Audit",
+          "source": "Legal 500",
           "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSlIzaHQteWZId0d0MzB3UzBObkVBeW9GSjdiT0tRcm55RzRJNENSSmd2aVlqQmJabkdncXFTM2VLTVIySUYyYlk5Xy1pSjdWLTAyVGdsTVhqNl9tcG5BUUhsQmYtUUUzendBUGVvYm8wWkdTMXFJUlU1Y09qZlY0djBIbjRDb2hPaGl4Q1JDSURydm54N01mc0pZNUU1Zy14UGc?oc=5"
-        },
-        {
-          "title": "Hitachi\u2019s Technology to Unite the World\u2019s Electrical Grids",
-          "source": "Bismarck Brief",
-          "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13aDVKVkVRaGszUC1kX2J0dTBNcnFnc1hUMVNlZlJVNkJzcTZXX1RFdU1pM0U2OUVHNGFCR0ZNeXJESjYteGRjUmJycUdnOHhOZkhHaHZienNDM2lrd29ZTWJGbU1fOFdyWW5NTzRNVEtDb1pINzZxeQ?oc=5"
-        },
-        {
-          "title": "Power grid operator issues 'urgent' call after shortfall more than doubles amid data center demand",
-          "source": "The Business Journals",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV0IzcDBTVWt0VWVvQ2stOC1QM3Vscm9Wcm1LLVZqUEFGQlk5NzhCRVNyV0xDNlNLb3R6SmpWN2FWaFFQb3JTOWd5eVdhdksxQUl0RXhQT3JLamdjV2xlZjhIOXBWQ2hZUVVRekdYTzVjUzBWVXl2NVBTbVdXb2ktbUZXaFdNSGlCdExPNw?oc=5"
-        },
-        {
-          "title": "Microsoft and Chevron Sign 20-Year Power Deal For Texas Data Center",
-          "source": "EnergyNow.com",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmtOMnRJVnZpV0VpVE1FdDZhSGJtLWtoY0Q0ODhXaVpfdzBmQU16X3A3MUw5TEo2T0VoRTBwZXlvX19kLXcyMFVXUE9yNGpxekRWcG4wOFQzYVJiMHJVWTEtY0JiOVhyeXlhaS1EX1ZaRDhPN1Q4S2tCOTlNT216eVl5WnhBeFpNa2RDOVBhWk1CdElYMWZ6eHZqSFBjN1k?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdjhlZU9JNHQ1R3lvaGh3T2swVkF3aFpjaGlJaGN4dDNPaGVYcDdwTkg5OVAyemhmQUZ6QVhJQVFUazhMMFIwUkI1dkFnaVVBRzg0ZklOYlBsRHg0U2lvZUNmcG53MnVXT0E4VXJLV1RiN2lLcC1hazFuYkVuelowV2xoeFc1TUxQdGNLaXdVTnhoTWhNekJPTmZCUVprdTFoMDU3QktFb3NlUEMwc2tvM3RDTE1MWTA3RzNubWhsYXRtcWdZeFp4ZktTemhHX0NTY1VpNmtXX3dYU2luUTUzWQ?oc=5"
         }
       ],
       "companies": [
-        "Hitachi",
-        "Microsoft",
-        "Chevron"
+        "Xcel Energy",
+        "NRG Energy",
+        "Tesla"
       ]
     },
     "nuclear_smr": {
       "name": "Small Modular Nuclear / Uranium",
-      "summary": "Amazon signed a 20-year nuclear power agreement while the U.S. reached a nuclear cooperation deal with Saudi Arabia and CGN inked China's first zero-carbon certified nuclear contract. NuScale Power's liquidity more than doubled as its first reactor module entered production, Eagle Nuclear Energy agreed to acquire Noble Plains Uranium in an all-stock deal, Parabellum raised A$2 million for a 70% stake in a Senegal uranium project, and a signed deal added 5,965 Wyoming uranium acres to an Oregon portfolio.",
+      "summary": null,
       "sources": [
+        {
+          "title": "What Issues Do The US And Iran Need to Resolve for Any Peace Deal?",
+          "source": "EnergyNow.com",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOXM1MjUyU1dYUko1cVY3eVNralFFLWdTSEdNZkFadnBrMlY0dFc4LUlSek4wZk1HVTU3ZEZjRXRCOFJSWEFPbnQtRGF0SHB4LU52MXJxRUdhZnVmeXhuUU1fVmVSVWs3YVlTa0hYN2lza0JiSTRzX3ZjR2VBTTNzaVZXZGhnclZyT0M0UFhmdE5KZVpVM09VelA5eUY?oc=5"
+        },
+        {
+          "title": "GE Vernova (NYSE: GEV) Books $29.3 Billion In A Single Quarter While Oklo (NYSE: OKLO) Has Yet To Sell A Single Watt Of Nuclear Power",
+          "source": "Foreign Policy Journal",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVnZ1aXhyWXN3WWVPRnR5bjl4U004SUZxaWpzUnhlTHQxdm9KX2ZDSHVfMzdVTzZOZTV0ZFdrbXNVaXBOMlB1OHNKZnpHVHlUMDh5Z3N1RDZFNWJsZUliY1hkS0RDdVl4Z21xNWpOeGY0dUMyVUNWclBEdU9RRVUtVGpFWjVKYldoVVVDNXF4Q3JyTVBDcnI5SENqaFpLQ2JyMjN6ZC1sRnN6TFo3Q3k1azdTckEydnEwUm1NdXBXRlpNX1g4bnAxOVppd1VFbXJ0QTVNQ3E1ZlhmdUhtOXZjVjZnNzFwTTNHMEM1SDNCTjdyb25KVTEydk5Bc0dZVW9CUU5BVE13?oc=5"
+        },
+        {
+          "title": "Nevada Company Betting On Wyoming Uranium Comeback With Converse County Deal",
+          "source": "Cowboy State Daily",
+          "date": "2026-12-30",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYVF1UWdBbWdsWVFuTTAtbU1rdXBkS2JPN3F5eE9fWjFxTTRydFhnbGs3VXk2aVZhY0Zab2UyVVFIc3BWbTAtNTZmTVBSRlJZRkY4UHVicktFNnJudVB6STNDcGdtUXQ2ckFDV1FPNG1lNVpBZTFKbzkxbHd2ZUdtYkdEZjJSdUwwUkFsY3NSWXN1b1htMFZiQ1pyTGtweWwtWFRGN0xPb1o5aGVoWHpUYVpTY2xLelpq?oc=5"
+        },
         {
           "title": "Amazon Just Signed Up for 20 Years of Nuclear Power",
           "source": "Yahoo Finance",
@@ -47,51 +101,59 @@
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZkZ4aGtlNHpGbzQ3Uzd3VUhtWHUwUzd2aWZsQXpUQ0ZqMzRpSGNxbHlqS2ZhYkVpaXd0bzVkMWpHdzBRdm5JRWRyZTdHbFU3Y1lDNVJKUG1oSE5zallQNDd6VG9SMmktclVMbDNYdUFXMnhtSTg5WVVLcHV3MTFzb0YwQWpHaFlGS3JHNQ?oc=5"
         },
         {
+          "title": "Amazon Just Locked Up 20 Years of Nuclear Power. Here\u2019s the Stock to Research Before Investing More in AMZN",
+          "source": "Yahoo Finance",
+          "date": "2026-12-30",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUEVxbGV0WHVRLUxCS0ZQT0ZCaS1FcFprWE1MZERhNU5iWjhlR2NJaEZHdGZLRUxIXzZwbEM5S2txVldaTzNLUnRxUHJBa2t3MS1TNHdBR1E2eUtFa2FpVjlmMk5TdU5IWmo2em5OYlNrTEtFaG9ldWpBYjVyZjZjSm5HSU5ob3ZkLTZjeF9Jd25JRTVoRWNz?oc=5"
+        },
+        {
+          "title": "Modi-Carney talks: India, Canada seal landmark uranium deal; set USD 50 bn trade target",
+          "source": "Press Trust of India",
+          "date": "2026-12-30",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT2J6V2YzakRXUzRCeG9VMmhvb2NCTFE0Vnl1OU1ueUxiTXZXWnZ0aHdtMXRPS1EwMlBMYUxvM0o1WEJvR01GejNYWlJTNVJEOV83UVBVQlNxZzN4NVA4ZUxJcElwX1NiaC05RVduYnhEZzBTVlBKVlJYZ290dFhxU00wVlo1MmZCVnNfdVNucEFfMEpFNlcwZjlvN3VISGIwMGw5eEl4N19QSjJLOHlzODFsbVI4WkdoRUpvSExldU53aW5YUy03VmVvYW5IZw?oc=5"
+        },
+        {
+          "title": "enCore Energy begins uranium extraction at Upper Spring Creek project",
+          "source": "scanx.trade",
+          "date": "2026-12-30",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRnJKampiLWlLM0hrV3VCREdkUzMtVHZobWZadVpvOFVaMHFOU055LTJqTDJXaGdtYVc3WTZMVUV4SjN4eUxjX3dvQ2ZOOHpNR1Z3M3ZDUVpRbjY0d19tQjc5Wlp0V2NqWVhkdjVGYVBhRk9ubGtJdTFaMVBUOTZhQkRvNk4wZTl3Ymxzd2lUT012YzhQRUtBTkxWckJEUHdVaXNFa3pPMjFVMXQ2VklLaVNJUWpPdGlMQnAxSTZBQkE?oc=5"
+        },
+        {
+          "title": "Amazon (AMZN) Stock:Secures Vistra Nuclear Power in 20-Year Deal as VST Stock Gains Appeal",
+          "source": "Blockonomi",
+          "date": "2026-12-30",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSlVQY0hKMlc1alloZ0hMRll3cHdqb3A1eXVJWnotUXpabUhNaHpnNWVxZzhramptYk0zeW5LVHlILW00dzNHa2tSYmFyU0xVSHJIZWEtUjZMaVVCMXRFWExFX3hNWlBxbDdoblFKNHgzMmFTXzZBbGx1Tk9JR3RJUVhsdUxZM0lWWm85YW44eGxrbHRaVVdTazh6b0g5eVNpQTJIVUtWa2V4VTRQQklSZw?oc=5"
+        },
+        {
+          "title": "US Says it Reaches Nuclear Power Deal With Saudi Arabia",
+          "source": "EnergyNow.com",
+          "date": "2026-12-29",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRnZFeUh1WlluVHpsRGhhNG50ckVPREpMTjdubF95QVlnLVRiYjlJMXY4R1o3N0ZLemF0aTlGc3ZWMEVqQ3Z5VWdVUWQwR09nLWp2ZUpHZ2pMWWR3dGRaU3JvWjFTQnpNTDRZM1JjN2lvQTlvQzZUUmU0ZUYydFdCVThNamU5b041SDhIa052RQ?oc=5"
+        },
+        {
+          "title": "Parabellum Secures Funding For Senegal Uranium Deal",
+          "source": "Finimize",
+          "date": "2026-12-29",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUXlndng0Z0cyV1B1bTFmZEVBc2diaXFIdkFFZi1DRWhiZXVRSjQ1SzJWRktvckdHRVVHUFZtbzVrNG1TYmJNTjJPRlpseTFzeEpsY1lQN0hwN0NTSjd5ak1KQzM2MHV3U3ZJQUZXSkpJV1Jmc18xelM1N0FDbGxiN3AtNkJaNVE?oc=5"
+        },
+        {
+          "title": "How Trump and AI Data Centers Are Boosting Nuclear Power",
+          "source": "EnergyNow.com",
+          "date": "2026-12-29",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbHlPNnRFRUJ1Qnh5azFRSVRfdmx2YjNXakw0UUFQTTJhM2VLMTlRcERENlRycTFVRWgzNTNZUlpvRklJWFBvSW1BZU5XeUtzTG8zLU5wTWJHOHk1NndIYWJwWjZpWWoxYVBWdFZCVnZVUWR3Q3M4NlI2cTB0Z2N4T2Z6aWIwck03Y09RZmlwYmg?oc=5"
+        },
+        {
           "title": "Parabellum raises A$2M to chase 70% of Senegal uranium project",
           "source": "Dealroom",
           "date": "2026-12-29",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdnVDSmdXd2VhR1U1SUF1OXpZZ21CWF9rU0NnSmdOZzdLbFl1a1c2akR6Q1k2MWF4NHpiR0xyOVo4b0ZUMUs2NDdEbE8xYmEwSzBHWmp6NnRQc2gycGw2cG5wQ0VjajVBTC1pX2tBaDYyNXVVUDg4eENvaDNsQXRyYmd2Z2FkZk1IaEtYSkNBNkdRTDcydTFXOUFDbw?oc=5"
-        },
-        {
-          "title": "US Says it Reaches Nuclear Power Deal With Saudi Arabia",
-          "source": "EnergyNow",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT09FYmdCY25TZ0d1a3NMazB6NWs2dHFOdjc1a3o0X0g0UFBLanZyQWJ1WW0yQmowZVEtMXNQZlRXeXBEZ0RQSVl5UldZb0M1d2xMWE1IOFZUekdPV2pCQzNubjRTU3IyYmx5VDFEVUpjdjJrVWVDdzMyQzRNRkM2cE5jUTZUUmh4RXpjSjFR?oc=5"
-        },
-        {
-          "title": "Eagle Nuclear Energy To Acquire Noble Plains Uranium In All-Stock Deal",
-          "source": "Pulse 2.0",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNREtrUmdaRXAtemZ6cFU4Y2ZfWi1YUWtkTWFZSDJELXdOWGlWQ0h4NUR6ZVlPWTdQbGVUS2N3UXBUUU9qNXZYSG80eERXd29la0h1Y1JYRFljUDVOeHQwOHNDOHg1TE1vTmhBYmpkdU96dkZfNDllcEpDb2lmSmV5ZDQwc25oSUY4RXNzcFQ1dFh4UThj?oc=5"
-        },
-        {
-          "title": "NuScale Power's (NYSE: SMR) Liquidity More Than Doubles As First Reactor Module Enters Production",
-          "source": "Foreign Policy Journal",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUFF1MWltb2d3UnpDT3NLclVheUo5SGxpcjBhWGRyVlBXSEZfS2pFay1IMWZGekVNRVZsQ3pleWt2ejIwek51eloyZjdEZm5fNDVLY3ItcVRGanUxS1U1QzRXMm8ybWdfeGI3ZXI4YnFhWU9ocjRQZ1ltdExtUzc1UXlEX1ZEWTQ4UFFKWkhnZWlPRmR2VFNMcWI3aGo1YmdjUGNLamRYQVc3N0RQS0Q4UW15aU1RaVJXS1VLd25XWmxEdWJyd2dJYWItR3p4UXBjYk5aaUZYT0xVZw?oc=5"
-        },
-        {
-          "title": "CGN Inks China\u2019s First Nuclear Power Deal Backed by Zero-Carbon Certification",
-          "source": "Yicai Global",
-          "date": "2026-12-28",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdzFtTVRLanl2U3NtVG5mb0ltdzhVd0pLRHJES2hZVkhQSjM2S3JTRGc1ZEkzNndZN0JqeHpGLTh5ZEs0Z19yWjVQMDBXZlVJUVlEek1Fa3JvcmZKUF9mNGw2Z2xQaTZleC1TVWhmZ3pIaGRaUG5ubmV3SjlhMEJ0WS1HbmFKMi1seU9nZVpfTENheWUz?oc=5"
-        },
-        {
-          "title": "Signed Deal Would Add 5,965 Wyoming Uranium Acres to an Oregon Portfolio",
-          "source": "Quantisnow",
-          "date": "2026-12-28",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOejJtempiSEVHX2xvOWoxMmdaNVZZTkxUV2ttTEJ6Nk9FallNT1VCdWgtRFp3WTY5d0dYSFlnSXJHUGFlSlFtekFLOW53UXo5RkVOYUNrQ0Q3OEFYZzRMZTlHbktGT1Flb2FXWF9VdklNZVFiWWE0LUNZSGU3aHpwaXVXVGxQMGdlaFVEck95YjE4MFlHdWJacUpxUERxUQ?oc=5"
         }
       ],
-      "companies": [
-        "Amazon",
-        "NuScale Power",
-        "CGN"
-      ]
+      "companies": []
     },
     "edge_ai_silicon": {
       "name": "Edge AI / Specialty Silicon",
-      "summary": "The U.S. enacted new export restrictions on AI chips to China, prompting a Chinese rival to debut a new training chip just before the rules took effect, while major silicon suppliers including TSMC, SK Hynix, and Broadcom signaled massive ongoing capital investment and new financing deals to expand AI chip production capacity.",
+      "summary": "The U.S. enacted legislation restricting China's access to AI chips, prompting Beijing to threaten retaliation, while a Chinese Nvidia rival launched a new AI training chip ahead of the controls. Nvidia committed billions to expand Samsung's AI chip substrate and FC-BGA packaging capacity, and Google projected it would match Nvidia's AI chip volume by 2027.",
       "sources": [
         {
           "title": "One of China\u2019s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect",
@@ -100,16 +162,10 @@
           "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVzBuRVdDVV8xUm1zaW5JQzNuWUJaMUFwalJ2ZXdYZ01idUtxa2JFcFhRcDAtYlJyYVJFRnRDMWw3ekdOOUY3SEp3LXpiajVaUDdpRFBuZVowU0VnbTA4ZGdGTjY3akpYdDl2V1NwcnRGSElaUzJFR3dxZUxTbDc3cWRNbmxxTnRoUEE5ZG5mdXYtZDMxS0JlZ05IQ1BRNWctdXF1X1BXTjQxbU5KRTBsckw2MERjSHdkOFRkNWxVanlIbWNpX2J0czFQSGJfZ2ZkeHRuak1BQ0EzN2M0cTgxUE5tajJOQQ?oc=5"
         },
         {
-          "title": "Record TSMC spending estimate signals the $1.4 trillion AI capex bonanza will continue in 2027",
-          "source": "Fortune",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EdTl5Ujk4V2xfc19tRUxFQ044T1hUaXFrWVJGTnowRmhmY0dzTVdXLXJQYkZpNWZ5Rk1uZWlIeE5WVGJyMHdhM3JiVXJVS01MRGliU0xKM1UzZlJWbHY2c0hkaU9qY0xKeUZj?oc=5"
-        },
-        {
-          "title": "Trump will not sign China AI chip bill but will let it become law",
-          "source": "Reuters",
-          "date": "2026-12-27",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5"
+          "title": "Trump Says He Will Sign Chip Export Control Legislation",
+          "source": "Bloomberg.com",
+          "date": "2026-12-25",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcDRqOElzaFlLNl8xUFdlUGxJZ0JLWm12Rk9QeVdlX1diREd0OVdxbjJMNXZCNHFvSUhJeXBIVHlUX1VUT2pnOXRxd1BEamwtSGM4OGo3UURDYUVwV1cwVEw1VzlrMWJxUW5IN01iYkx1Z2hhMktDWHhxNEU0dFlOQ1B0YmwzR2o2V01UZXBiVlRJd2NSbmRNSmhCdXZoRVY4dGZ0Rmx2V3E0cEljZ21jTDlBNA?oc=5"
         },
         {
           "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
@@ -118,32 +174,41 @@
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5"
         },
         {
-          "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
-          "source": "Yahoo Finance",
-          "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeGw5VHdTSDZZcjdGQnhmUkJ3VjVoTkJkQzJWXzhPSEhMeENMM0RlYm03dW5ra2NRcl9ySmozaFUwQ09vZHR1NjRZekxqS2NveGhhT2pSWXFUMk0xYlRtdnc4Rno4cy1sakJQLUp2OWVjWEtuSHI4VWk3VGV6enBIcGlwQ0RBZGNySWFMemduQTdPU2hvZkFZNXFIcVMtWGN0T0I2N2E3cl92LUpoLTkxOTEyUXppNWtEcGVZMDBJa3Badm1iQlJsZ1BxNko?oc=5"
+          "title": "Nvidia to invest $6.8 billion in Samsung Electro-Mechanics\u2019 AI chip substrate expansion",
+          "source": "KED Global",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4UUxyMl8zZGF5bU0xRGVnWFVYaDE5aW90eVdidV90Qmo3cGJ2RWpOQWdySXlPZGpvY3NqZjM4UlJXeW9Ia1YzLWlLU2JhcUdVRjI5TXBHLS01NVhPanZjeGMtSEZibzdJaHRIOXp0czBQSEVTQkJlQm9LMA?oc=5"
         },
         {
-          "title": "SK Hynix to spend $7B on ASML equipment to boost AI chip output (SKHY)",
-          "source": "Seeking Alpha",
+          "title": "NVIDIA Taps Jensen Huang\u2019s Supply-Chain Playbook Again By Throwing $6.1 Billion At Samsung For Dedicated AI Chip FC-BGA Lines, Leaving AMD & Broadcom Searching For Scraps",
+          "source": "Wccftech",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOR2dUQUw3dU1USE1LUzBHU2d3NUJEX2xKMVBILWVtWk92bXY2enprXzFraDZEMU1rRWQxcFVfNEIwaVlHQjYzbHAwbUttOFg5MkF6cUx3dXhrVXNfbU9DbE16cGhlS3FEbkw1RUE0SXl3SkNBS3pkOFd3akFGZGxOcnZKYlJudWxoRnBrVmJUdHR2VE5iRXZydmxKbFlBV2RoR0tBZFczdFJpTUFSZzAyckhiNzVHczUtSmZVNk1GdlBnYkE5eW13R29NX0p1d0hrcHpSajZRQmlMVUtTSHJLcTNwMW02TGhkdy0yRnVlV19rejZHMUpLSFJqbEh4Tk1ORHZ1T19LMmt6amdzeF9DVmtIVXRGUdIBmwJBVV95cUxNbDlsZWRwaTFBZk5JWW03UzhybnE5R1h3VnJsOHVWTFBJdGZoU2RvNHFsVzBScWo1eVdXVi1UZTQ5OXBCbmQ1aFZnVW5pejhiNkZCbURoMGUtd2dnSUhoU1p6YUxYY2xsN0o3UGVoazhqUFpsajkyMkwtY09pczNOV3N6U2NGU29jeXJBU0FoWDFtTWoxMFFnX2llYmdNSm11TVdQSFRHM3lYaWdYYWpPM0RZRkZBWjlURUpON0RNVThFN3BJRFhJR3lnaFpXcFp0cGw2cmFpeXJhdHZxTmtsYi1MYVp5UjJUQTNmQWNGdTBNekdPWkZuZHRPcS04N21malRBTmJCOW9lcC13R3BQbXR4RXVBdmxMcDdz?oc=5"
+        },
+        {
+          "title": "Google expects to match Nvidia on AI chip volume in 2027, Reuters reports",
+          "source": "The Next Web",
           "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ0ZmeWpGaldpTlZ5YVBOYU1RV2V2U0NabWZodnM2bGRyWnFfREJNRDBYWEI2UFJKRGdYTnE1R3BseEt2YUZSZUxtRzBENEU2aHlQOUFKbzFHcldNVF80cmgyWWs4MU10dFNDclFmcTRlUXpvczV5ZENja1pDeEZzS1VfejN3NEQ4TlFkV1JRMHJSbUVyNmlySTlGZzdxV1gyWkE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNc1ZBTm14WkFFdVUyMm95N2NRWXM2dzVBQkR2NXc4VXNaeVl2aFhJcnhnQ3B3X1FsZUVaUHYyTUNpYUJLdTNkbWdGZTh4Y2o2d3FEWFVyRWtIRUFLbjFrQlNNS193UnpYclgwNDJjbDloOHJiamxiWHl1ekU?oc=5"
         }
       ],
       "companies": [
         "Nvidia",
-        "TSMC",
-        "Broadcom",
-        "Oracle",
+        "Samsung Electro-Mechanics",
         "Google",
-        "SK Hynix",
-        "ASML"
+        "AMD"
       ]
     },
     "cybersecurity": {
       "name": "Cybersecurity (AI Era)",
-      "summary": "Google disclosed that a hacker stole Gemini AI code, sparking alarm and a surge in cybersecurity shares such as SentinelOne and Fortinet, while Palo Alto Networks bought Terra Security to bolster offensive testing. At the same time, ransomware struck utilities, law enforcement, and manufacturers globally, driving West African regulators to tighten banking cyber rules.",
+      "summary": "AI-driven threats materialized with the theft of Google's Gemini code while ransomware struck critical infrastructure in India and Indonesia, fueling a surge in cybersecurity stocks and a landmark $44 billion CrowdStrike-Zscaler deal.",
       "sources": [
+        {
+          "title": "Rubrik SentinelOne rally amid AI attack fears",
+          "source": "Startup Fortune",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUExfS3ZWdXlaWWlHTDFXUzZHU0pyaUx4M0lvWlh1SVlkMDB5QTFHcHRTUk1DRGRjM2ZzNTJ5QjJMcEtEc2ZneW5KRzhVRms1SUFDX3JqWkFTQTFBVVlWS2k2U0NIWW1OZ05GZjFta2JhQVFybkdCTC16eV9SN1JMX0tidw?oc=5"
+        },
         {
           "title": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts",
           "source": "Bloomberg.com",
@@ -151,76 +216,58 @@
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5"
         },
         {
-          "title": "FIR registered over LockBit ransomware attack on BESCOM server",
-          "source": "CNBC TV18",
-          "date": "2026-12-26",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRjNqc0Rwc3BrV3R6OGw3OHZsVHlobjdvQnVTUjQ0My1ReE1Wa09RR3N3Y0ZFVXRYUHZVLWFjQ2FxcWZhOVVsY3pHVlB2cWZnSkxkaEQ3SHdUZ0RLQlhHMmtGeV9xUUxnM2txNEs1MDFzUkg4QndPZVVEMWNmUjVSWElITTRoMVQtcHhqN01Ta24yWEdvY09na0Nwblp1Zm1pdDRZX3l1VXhBUW9iTTd1UExUVGMzdndSOHc00gHAAUFVX3lxTE5HSS1IQl9pa1lIQl91NWVKUEpjZDRoZ0poSzhET0VsOUlUaElMY0dEanBLdU8xaVZQLUtOY3VjUVJxVG5VYkhGbXFGdllZcnRzc3k5NnRxUGtnRk9IYjFUY1pPcWFDOXhYOWg2U2dEanBfdzNiYWRnSWhVblV3NWN4RHBzVFF5alFmaThqOXd5c1N3Z1BzejZtVFQyX0tXcFVBeVNMU0xrWGE5RllQVHZ1ZU9LaE0wcWVTdVdYcGFkVw?oc=5"
+          "title": "CrowdStrike soared 132% in 2026 as George Kurtz went all in with a $44 billion Zscaler deal",
+          "source": "CTech by Calcalist",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90Y2hmT0JTQ3hMelBSenFKNFVjNXd4bkEzSFNnT2o2U0xjU0REbkdHRnV6NThSVzFtcnB4SVlJUUg5ZkU0OFpvNkp1RWhBMG96bVctZ0lsT1pGejJueUs2RjBaUWdlRzQ?oc=5"
         },
         {
-          "title": "Palo Alto Networks is buying Terra Security to attack your network first",
-          "source": "Startup Fortune",
-          "date": "2026-12-24",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFB3YVNjdi1Mb2lvTm90YUtoNGRoeUxQVlRKcHJ3YkM2eHZfSVhxY2JzMTg1dFJ0bnV5RmRXek1MWWljSC14YzFSYkN1ZGV4MVNsTTRHUWxBNmpIczQ3a19EaUVna25XMmdGbEpBR281TWJPaHpIOFNUcW5xOG1PU3BsbnNlRndFVHpWaDF3eXVGVUY2eTZCeXVJOThwdXJ4SGc?oc=5"
+          "title": "Google AI Breach Echoes SolarWinds. Here\u2019s What Cybersecurity Stocks Did in the Year After.",
+          "source": "The Globe and Mail",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSVNWQk1ZdndURFdaekVIdEFSSWJubW5lWVk1anpKTnozUExqRmZEWWVQdWlBMmFXYzhOSFJ6YVJYN3ZQQWRWejZCc093U2Jsc2pOVVhUZFVKaV9xdEhxdnU2S2d1YTNsWVAxcXZ2ZVZDZVdVS0xQdUVzeF9GNUZ3ZnhnUjItNENlVlRyVkZFNnA3MnFIQUd0ZEljb3BaUFpzLVI0TmpMTEctcHoycThFbXlOMWZldGN2VkdKUEFJaEtWcFg0UE9lUTBaeTVVMEdTakVFcXNiNkpDZnNLSTB5YzRxRGxJelNDRnJya2h6UV80VHotMjhSSXNfc2tnWUZHajgxVw?oc=5"
         },
         {
-          "title": "Ransomware Attack Hits Henderson County Sheriff\u2019s Office",
-          "source": "Lexington Progress",
-          "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRFJITGRpZjBiM0phMThScnBVRV82LVZDcU9UdmtsXy1HTS1VRGp0WlI3T0hXcjA2MlV3QTBUS2VhMFlFSE1JNXBsQTVHanE4eDlFYkNjdHNiT0tDZEJtcDV0dG9IVDNNQ0MycE5SS1d1TmNUa0Y3TnNLUGpsNHVBWkxHbWVNcFEzR3ZlT3JwYjdETndHSHpaejBBR3VDZGNXVktR?oc=5"
-        },
-        {
-          "title": "Fronius confirms limited ransomware attack and extortion attempt",
-          "source": "pv magazine Global",
-          "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTXFxS1ZqV2IteFVod0FCblBscEN3czlmZ2JJUnBxMzc4ME1HbmJxU1ZGUDVWeWpRNUV2RGp6OW5IY3BzamxoMlBNVExPTEdld3Jqc2Fubkt3LTdTUDVfUW44OGJRU2k3RTZzWUNGSG1zXzB5T3BQdlE2VHdNV0NOMDlzSUNfZk9YZ0pEZ2dQLW1ZSDRKck9Yb1NVdEdZbVNYV0pUeTBYZw?oc=5"
-        },
-        {
-          "title": "SentinelOne climbs 9% as cybersecurity shares rise on Google AI-code breach (S)",
-          "source": "Seeking Alpha",
-          "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUzR2TDNCbGp6bG5Ld3JfMmlkNDlPRDVRalBPbnJYMzEtVnROM05GbjFtajhfR1VHWHB6dlppMHZaVlpJX3dWQmc5bm4yOGQwOVZtaEhLcXREZnhBdjV6M1N5enJlZ3dsWDNUMVZ1NjhUYTBvcFZSSUdpNm5xSW5pWEdNOFNPQlBOUmRSVFRuR0N1UlhpM3h1T04tYWtCSmNGVkJNZ2xSLV9lRjlicTRBUFBDVWlCYk41Q1dfSQ?oc=5"
-        },
-        {
-          "title": "BOAD confirms ransomware attack as West African banking regulator tightens cybersecurity rules",
-          "source": "Africa Sustainability Matters",
-          "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVVBSTzA1VDdycUs2Wk9vbDllTVBTVEJpZU81Zmx5Tmp4d2twclRvNW9IR19sNFN3cTdoOGdNN3ppOHVyVWNHUjFKOUNlRWpyTEE3dXdtRkpGZzBMelhMOHNVUzNHTHVVMV9xUDBjTUdfTnBUNllNUUs3X2FtUllqLWFxb0tvT2FrUnY1WkNCd093WFF0LWhQUzFNSTU2TlV4VVdpT19raGEyeVdLanRaRVdyd1hyTUdWTFBTYlNoV28xRm16T2Q0aTVaQlBxN01L?oc=5"
-        },
-        {
-          "title": "Why did Alphabet stock fall after the Gemini hack? Shares slid 1.6% as cybersecurity stocks rose",
-          "source": "Nacionale",
-          "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZFV6blJHZG45N1FfN1lxbzViX3hWOGRrc2VKbE43UFhsV1h2YWVWUnZ1UklwYlpWbGF4bDVFUWdlTUVzcDF5aF9SSlZqcjViTmZuSnRMdEljZU5CRFA3MkdMUzE2cFVPbi03TGJGVGJjZ2cxYVU5VVlnaXR5eVpMZTJCMThQRkVGekRTLTdWY2Nld1hXWVVVVi1BV3kwaGFQLXhBTi1QOW44QzIyVzNtM3NuVnE5MGNKaHpaNGR1Q0VaUQ?oc=5"
-        },
-        {
-          "title": "Fortinet rises as cybersecurity shares gain after Alphabet breach disclosure",
-          "source": "Quiver Quantitative",
-          "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVkpzWUt2aGxFT19Bam5Qb2ktYllpR1ZITGVhZVl1V0hjRUVXR1F1VkdGSnpYSU1ZSHJaSEJwc1RvSURXVWNHY3R2MGRJSjU1b216aUhTS2QwRTJNTWZqOUlYM3dDYlBraWdCdUk2S1FyU2kyMXFyeUtxTE9FZTJ2Z1dKNG56bVlwTFpnajJCTEdMcHB6TU8ycXo0c0FoeXZxdHFQQnpwaGVZRWZnUWc?oc=5"
-        },
-        {
-          "title": "Ransomware Attack on Dukcapil, Expert Says Year-End Holidays Are Often Exploited by Hackers",
-          "source": "Kompas.com",
-          "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd01nR1Z5MzF3alRvZndIQzBRNkUzLXlaWXczcEpzV1A4TG95MmdDQUdVZkVsTFpOLW5uUUJRTTB2bnk3THB0UzJ5djRERUN1d3M3ajFEdERObUJ6VC1SSV8zRXJ2b2E4YkN2R09UWDVna1hYUHVaZUxfN3VON1ZqWEktR2VDNGxGNGF3MVVSSkxYSjdFN0tPMUNwUkRKcWFCSnlrRTFqbWx4MUlnVEgyQkdXWGFKV2MzZDNwSFFQaE5aRHRrV0E?oc=5"
+          "title": "Ransomware Hits BESCOM, Exposing India\u2019s Digital Infrastructure Risks",
+          "source": "varindia",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR1FIOWloeVkyZ1RCMTMzVEpMZFNaekhRM01zX1hLWDZrbTNVY1lteHBHOXRwZG9LZjA2MmlHMkpKMVJKVVA0bVU2MGVMZ2tjV21RN3g5eE9YaTlLcGNOMHVOWlpuY21NeWowdzQtM3hJYTF6UjdPeHhmLWJ0VHRpVFJIamg5dGtJdG9wMnFaeVdkZjlIN0hUY1BqVXQ3cF96bUI0RERLWUh2Vm8?oc=5"
         }
       ],
       "companies": [
-        "Alphabet",
-        "Palo Alto Networks",
+        "Rubrik",
         "SentinelOne",
-        "Fortinet"
+        "CrowdStrike",
+        "Zscaler"
       ]
     },
     "robotics_automation": {
       "name": "Robotics / Industrial Automation",
-      "summary": "Tesla's Optimus robot gained the ability to learn by watching humans and the company repurposed its Model S factory for robot production, while rivals 1X and Agility Robotics began delivering humanoid robots to customers and secured over $300 million in orders respectively. China shipped 50,000 humanoid robots amid surging demand, though manufacturers face production bottlenecks and suppliers are competing for physical AI contracts at the upcoming CES 2027.",
+      "summary": "Tesla unveiled its Optimus Gen 3 humanoid with fully autonomous demonstrations and repurposed a vehicle factory for robot production, while 1X delivered its first NEO robots to users and China shipped 50,000 humanoids amid surging demand. Agility Robotics' Digit was noted as the only humanoid with paying customers currently, and XPeng's CEO predicted robots would surpass EVs in profitability.",
       "sources": [
         {
           "title": "Tesla Optimus humanoid robot learns from watching humans",
           "source": "Startup Fortune",
           "date": "2026-12-25",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaVBxZ3ZNMVlVY1duSlotX3huMXI3TEdGV2tOQzREZjBjYlVsZi1ESkZGbl9oN3VvbkoyQXRyMFhKR2VTZS1RTi1Fa3VfdlA5WWtiZXFUTFRBaHpaMHFWMDFoWHRlQVZJTGdMdXVVVDgwQXNIOUdPeVdRTGNBZTUzRHBCaHN2cDUxMFBabC1qX3BHUQ?oc=5"
+        },
+        {
+          "title": "See How Tesla Tore Down The Model S Factory To Build Robots Instead",
+          "source": "InsideEVs",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xTkhlWGc5ZzJDSG9WR3QwS3RNN3pGSkR3UVlpM0Z5UFFVUGRhWVBBam96UzVkRGtLNE8zM3NJU20wb1QycWIwTXhKVWdpS3hFN1cwUU9pTTNETThtX0VOWWNpRlMwYU43c0xSdVkyVXBYakhhRVFSOUNjOE9SUQ?oc=5"
+        },
+        {
+          "title": "Tesla Unveils Optimus Gen 3 With Fully Autonomous Demonstrations [Video]",
+          "source": "Drive Tesla Canada",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tSmFiamJ2MXUwY0gtYXlFb0l2eklBdFRfUWZPZ2h5dmVIclhqUmZBVkZpNnVFS1VIR3ZRVE52Y0REcDRYcDJyZ2txQnVPY2JNcWJuVGZjeXo4N1NKUmtPcEtnTQ?oc=5"
+        },
+        {
+          "title": "XPeng Takes Different Approach From Tesla, CEO Sees Humanoid Robots Surpassing Its EVs in Profitability W",
+          "source": "Benzinga",
+          "date": "2026-12-30",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcVI5SlIxYmlnWVNpeTJjZGo0UkRyRWdzUXNtMnJkel9KTWQ4S0hfZWJKUHZwY1VWTTk4eEFCMmRpcVlveWRsQ0pDNzlNLWswcUhBMFJxcG1CcV9HX0pMcUc4WWtvNnpiME56N1k5Z1dtemNlNTNyX25STnNvblZSRHcwODQ2am1ranFqMUc0RkxseDd4LWs3eWo5dW1rUkNtRnhLRFNHTVB3bWxvbXN6WWM1MEdjeFhJMXBCOUhVN0oxY25aQ1NmQW1WMjNYNG9zMHJ0blJPQlJ2YWZQV3lPWGhORDdhY2Y4QmRkckF4ZlRmSEF2dEhPbDhZdUh2QXc?oc=5"
         },
         {
           "title": "China's Humanoid Companion Robot Makers Face Production Hurdles as Demand Takes Off",
@@ -241,39 +288,21 @@
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdHlXTzhPM2VVeFM0WTJ1QTJUSmhfWENaX1JSWERXWmZCZW5wcENaRWpBZUFTVWEtRzNoMUJQMUpnN29aMDlsVTBab2FPMmFKQlV6YU5Sd09rR1ZXNEhTYkdNbWtNUmFJVDMxTnNnNHppYS1oenhyVV80NEJjSnF4MWdpTXU3UkpDTDU5bWplaGpRTXFzcTVfOUJRVzA5c1p2bjRqTXFidFE0REF4SHVEMGI4SDN2ZXFQS2Iw?oc=5"
         },
         {
-          "title": "See How Tesla Tore Down The Model S Factory To Build Robots Instead",
-          "source": "InsideEVs",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xTkhlWGc5ZzJDSG9WR3QwS3RNN3pGSkR3UVlpM0Z5UFFVUGRhWVBBam96UzVkRGtLNE8zM3NJU20wb1QycWIwTXhKVWdpS3hFN1cwUU9pTTNETThtX0VOWWNpRlMwYU43c0xSdVkyVXBYakhhRVFSOUNjOE9SUQ?oc=5"
-        },
-        {
           "title": "China Ships 50,000 Humanoid Robots But Bubble Fears Mount As Tesla (NASDAQ: TSLA) Optimus Remains Years From Public Sales",
           "source": "Foreign Policy Journal",
           "date": "2026-12-29",
           "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWXJ6UlRHamptODVzVk9jaTZSblJKQjA3RzhmRUEyQVNoek00ejFwQWljQUhQc3FUMnZSS3Q5aUxWNmF6bnRndENaWVlZQlNLUExOT3FIYVBHbzJuREZTYkZJVS04TW1MR05lUm94WFQ5bFp4VjRiNnNkMVpYdWdVOFFfNzVlRHFuSmFuZHlUeThTYVg4RDhhVjZRbEFFVDZsZXlLdHRWaXgxT0NsWjNhamhBN3Z0emQwd0pyRDdMN1R2YlpRcGNteXZwSWdLTTNnSnVfTDB1d1UtTWNHa2tlWGZCX3IyeWNSSnhlSTR5T240VjNlaUxLS3d3?oc=5"
-        },
-        {
-          "title": "Agility Robotics has over $300M in Digit orders while Tesla has yet to sell Optimus",
-          "source": "Crypto Briefing",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00VmFTckdvVVBvRGdQY1dHVi1PMW1xWHU2VVFsQU5Tb3ljQURDRG93alVLYnhWLU9nb0dqQWl5cDUxWTRFTHllaU9manZ4a1o3dFd6NGJ4YTU0SGJiU1NEYWpURVZJWC1WbEhrOThGOG5QbE4zbHIzNnNyUQ?oc=5"
-        },
-        {
-          "title": "Suppliers vie for physical AI orders at CES 2027",
-          "source": "Chosunbiz",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NZXZ4Q2tRcVY1T3dqM0xXMm1pVG9kcUJBN3V6TzJUSW43N0J2NnF4NEVvRGJnc2xEY2ZuZW04cXJ4dER1UmU0MUluNjBRS2J6U2FWNDFNa2ZFeHR4OHpVVlg3WTFCWUJVWGdJcVd1QzNnU3lyTEdsTzJ30gGOAUFVX3lxTFBBay1jNFM4ZkVQZk9FbDRrdHp1aktXMVhPUUd1TWVtSFdNd1lSdGRlM3cwazNfZFdzdWJpOVZ5OWkzaEZMUXNXX1VKUzJweEhCR3BuQTFNS21kVHkxWUtlYlRBbTBLT2VTMVBnVVFkM2RMRzN6ZVFpUVlYbW9fZnBTTG1pMVVIYU9vcHR2d3c?oc=5"
         }
       ],
       "companies": [
         "Tesla",
         "XPeng",
-        "iRobot"
+        "Agility Robotics"
       ]
     },
     "defense_tech": {
       "name": "Defense Tech / Drones",
-      "summary": "The Pentagon advanced new drone initiatives like X-raying warheads and prize competitions for interceptors while awarding contracts to Raytheon, Northrop Grumman, Oshkosh Defense, and Forge Nano. Simultaneously, a major $11.7 billion drone plan lacks Congressional funding and defense startups face a shakeout from delayed Pentagon orders.",
+      "summary": "The Pentagon advanced an $11.7 billion \"Elite 8\" drone plan and new X-ray drone concepts for nuclear detection, though the drone plan lacks Congressional funding. Major contracts were awarded to Palantir, RTX, Lockheed Martin, and SpaceX, including a $2.84 billion no-bid AI deal for SpaceX.",
       "sources": [
         {
           "title": "Pete Hegseth's $11.7 billion 'Elite 8' drone plan has a problem: Congress hasn\u2019t approved the money",
@@ -282,70 +311,63 @@
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWUt4ZExyQ2xLUWotM3hGSHBRc1c4aENaTGR0MWhMVkZKUlhRZ2loaG1NQjUtc3Q2VS12OXJOUm9VVzVJQnZHMVdnbzFSSS1jSlFJOEhlUWdPX190Y3gxQWd6OVUxbnRVQ1lCRkNzbF96MHhxdm56NXpHbk93UmVBWXhnVlQ0Y3B6bDNCakp3?oc=5"
         },
         {
-          "title": "Defense tech startups face a shakeout as Pentagon orders fail to arrive",
-          "source": "Startup Fortune",
-          "date": "2026-12-28",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWxzbklLZHJIR2VPOXBybmpKOTV2d3FZaHBGcFJiX1o3ay1ERlJhSk13LVE1TkRVZGhXQVVGSHdncENabldIRDVOUEVDYTNYQ3BjbDZhdTM2MkdnMnhobGVHQm96dzNyMnU4NkVOdGZKSzlFNG1yZHZkZUkwdTZrOUFaLWpqSFhWTDNfeTUxTUpLWDhLZmxPTjNfSV9nUy1K?oc=5"
+          "title": "Palantir stock hits record high as its biggest Pentagon contract surges",
+          "source": "Yahoo Finance",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYWE1SEpjT3hxZnllSEZmU1BGZVYxc25WaTA4eC1PMEdJdmd3Qm9FY0drTHUxVWstNjczVGpmT21lc2FxVjc5U0dEMGZMLVVLUnozczlDbl9iR0Y4QVdhRXpwV1RnYWlLR1hvOHZfUGtwZ0hkemtING9MQ3pGM1Y4WnBtWkl3eXBzVGJBNTN1NDhMU05mc0xfR1dCRnpkVlgxT3lERFRuSzdoSEU1MFEtYWtfYXZCdHYxTVhPZ0JIamY1VGhJSmkzemFoQQ?oc=5"
         },
         {
-          "title": "Pentagon Wants Drones to X-Ray Suspect Warheads So Bomb Techs Can Stay Away",
-          "source": "NextGen Defense",
-          "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2TEhPb0FYSHhtNkEwdk9MaW5YOTgydFgybzV3Rkk5c1h4NHVOQkIwMi1lT25GR2twOUhvOGFPcDBpUlVrQU5oRXhzdWtpOGVLR0xiTk1HZjgwUGpDQXc?oc=5"
+          "title": "Pentagon report lays out Chinese advancements in military aircraft and space systems",
+          "source": "DefenseScoop",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0OUl2Y2l6aDhWYXZWVXdZNzNYaU85X3dKeHY2Z2x1WXQxSWxERnpPWW9zenU1OVYzdzVwQW9QMFUzTGt3ZVFTQlhiWkRYY2tWd1lncEdSVll6RzN4NzBLX2lEbXB4bUdrSHdobE1PYUI1UlVTQktMNQ?oc=5"
         },
         {
-          "title": "Pentagon Picks Six Small Businesses for $1.4B Research Support Contract",
-          "source": "The SOFX Report",
-          "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT1NHbWM0Q2ZpN2xwQnlQb3lfaHU1VzJfSVRBQ0JnODB3Ym5QU2U4OW1MNWZWYmotRWZKdWR1d3ZMRWZ5TGt4dTU2V050aU11UHJnai1HXzRZNXJvTk5Nd2JDZ0czczF0VUdKU0RSWVdlT1d5b1VUdzRtUEJBME5qU1Q0bVhMT1hmS1dPRFM5S25qbEc1aUQ0?oc=5"
+          "title": "RTX lands another massive defense contract from the US Navy",
+          "source": "TheStreet",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd2psUVFQLUUybTRmYVBzMkhaZmdkLXZGdUxZZG9lSS1tVVhob29Xd0hsQUphY1paUDN0TF93MFI3czB1LW5fWEFjQ0h4Tnc0dHhHNXF5eW50MnNuSlhYQVBWUzFYY3MyQVJEbk92TERKVTdqVi1wcS1ZLXJzdlFEbEwySExjLTc2RW9YaFItaWNFWTNMUE9aN0haWUEwRk1uNklvN0h3NmNRX3hwajdzb2Vxdms5anZHZG5RRTkwZWNHbGxPSGc?oc=5"
         },
         {
-          "title": "Raytheon wins $137.4M Navy contract for F/A-18 radar warning gear",
+          "title": "U.S. Air Force Awards Lockheed Martin $293.2M Helicopter Contract",
+          "source": "Benzinga",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUE55VFB4cVMxVFpac1JoOExkMXhUM2VZQkNQQnU0LUNYb2lLTVhvU0RsVFRJbjd5ekJqWUlOUkR1TEk1Zjg3clJZMkJkSUZpMEJjNllDNFJjWDAzbklFYjYyclR5Qm9mS2pRRkhKZHNEd2RBU284TTVWeUJWYVZ3ZGw0SVY3bUIwQzlTeE5WdHNnLURkN2NoWVVmeXk5M2NiWDE1VnZ6YlJVTTJ5N2ZOVmJObHpaVFBFanJUTEtB?oc=5"
+        },
+        {
+          "title": "Pentagon Plans X-Ray Drones to Detect Nuclear Weapons",
+          "source": "\u0412\u043e\u0435\u043d\u043d\u043e\u0435 \u0434\u0435\u043b\u043e",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPandiVno0X1BHNndib3R0OVJGZkxQUnl5eEpaZURubkNBUTlDT05ZMTN5MUVxSDFFaHRKa3ZuanBrQ2JYUGprT09FM1NoaVN2djIyZE1pTktWTkwxNFJXVDhIdnpEc0JubENuaFJwS05CRHdVdF80UjZ3bTVDUWIyM21TUXpXd0V6UUNPRVc5dzY2akxzVG90aEpn?oc=5"
+        },
+        {
+          "title": "RTX's Raytheon lands $548.5M order for 12 EA-18G Growler jammer shipsets",
           "source": "MLQ.ai",
-          "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSDl1M1B6ck5RdlRBX1dHeFc4dndVd01tN054c19wYVlSR3BPOC1GSU4tXzc1LUtUX29rWVUzMXVxbllnSlZhZlZIUXYzN3hUclZWQ0xpOGxmdWNZSVYtZzJWdmEzVkNMT2ZQVXM0dnZRenpOS3JvS0pVeVgwMG9zNUZtUExSOFpZakFF?oc=5"
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdE5ycDhCWTF1Qk5WX1JjWEZUeWtRVmJsZzRRWjNFMVpjSTVsMHc4Q093ZVdSSWxrYVNST1ZtbUpDWHVwa0xOdm5KczhfZ0U1QXNveFlTZzBHd3pYQjZGYlVCTDZwYWdsV3BtbXphUTAwY3ZSRGM3TUhjc01hRDR6bTY3b0pTVEZNa1YwbERnSDdsZjRB?oc=5"
         },
         {
-          "title": "Pentagon commits $250M loan to Forge Nano for 3 GWh NC battery plant",
-          "source": "MLQ.ai",
-          "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQzdZOWdiWlM3dEVHZ2hLaTNvWFhyejZLNEwyUExtY3BUTERSYW5SemJZckF1Nm1JQlhzbFhBdEhBcWdtSV9idXRPd0tFU083VHNfQWJicHQwbXNaVFMxUjNERW50TzE3dGxnb2ZrNHI3amt4azB5Mi1WdnZxOTU4RUtiSGVYZDVFZndvLTRBbG1Gdw?oc=5"
-        },
-        {
-          "title": "Pentagon Offers Up to $300,000 Prizes for Interceptors That Can Defeat High-Speed Attack Drone",
-          "source": "Pop Smoke Media",
-          "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb0NHVzJTSUtNQVZSYzRNLW5GV2hjWm5LWGI1bEJ5TzVISXZqY3NOSjFlclZkYTdGV19TQnhrbU14cVo2NTFuSlNxWjBIN1l1OUJtNG1aTU5nWEhkd0FBOGJkRllHdzhMU294LWFWRjRCbS1IeFBlOFdlZDhkMGhXVXg1RW9zYjB3MkV2OFJQNG80MGlxZmo2MDdtQUpXVDBpNWVZUQ?oc=5"
-        },
-        {
-          "title": "Marines Award Oshkosh Defense Contract for Joint Light Tactical Vehicles",
-          "source": "Pop Smoke Media",
-          "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUxGLWN4N0hEamh2a1JodDJqUGZmWVM5TnFpYS1wR1VhWnRDa0VWWUFTX2xXX1hOZ2NTTGhoTmo0eWd1NTlrLWRhLThKOC1ydXhOSG5MN0s0dzhTYkQ2OFoySWk3VGFjQXdBclNjNGsycTdNNkw1T0kyMkZlbS0tWkptRUg2clRJU3paMHNxU0NMNFZFUk9lTVh1MXByMFhvbEdIRm5WYTh3cFk?oc=5"
-        },
-        {
-          "title": "Pentagon Awards Northrop Grumman $14.1 Million Contract to Maintain Iraqi Aircraft: 8 outlets compared",
-          "source": "NewsCord",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcjVOb0FRQ21oVVNsOGJscEx1cm5QNXVlR2VkVlE2VWMyYlNUYTI0ekRrVnNfTFBXR2F0ak12YzBBazFKUnZlaWVROUowU2VJd1hKMlh1WnJPVXBtakpWd2NMUWx3eW1ReDEyeXB2eWhIMXh5cnFCMWxWbGR5VTBBcFlMb0liN3poc21VVjI5NVBkLTI2Sm9Qc0ZTSEN0VjRJWThNeUNhY3JyS2VLdWpJRlhxLU5MNkV0ek00VGJKWTRlcEhDaktfNE9oTUcwUzdzd0JvSW14S29pclcyNjZhNDhFUUQzNDVVbUE?oc=5"
+          "title": "Pentagon AI Office Reportedly Awarded Elon Musk's SpaceX a No-Bid Deal Worth Up to $2.84B Through 2031",
+          "source": "inkl",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN2pjTmZlSW0tYWNPUzhIeVhDdzhkeGRPYU5kX19nTWo1dUxlQmNMN1E0UjVOWTM5d1dwUS1JRl9TQW4zdDFpUDQxdF9lcXpvTTVyMzJmbENpMElRbXNfWkVaNDN0UmZzeVV0NklzbzVNbGRIVHBfcnFadlVpS1c1d21GRjlBUDhoN01TcmwtcTlEVXdCVFdBckJyVmxWck5HUlMtcjJJVFNFU1ZxdXJKXzR1dHV1RGlwb0Fxc3dEcEZOTkgx?oc=5"
         }
       ],
       "companies": [
-        "Raytheon",
-        "Northrop Grumman",
-        "Oshkosh Defense",
-        "Forge Nano"
+        "Palantir",
+        "RTX",
+        "Lockheed Martin"
       ]
     },
     "networking_infra": {
       "name": "Networking / Fiber Infrastructure",
-      "summary": "D-Link launched new data center switches and optical transceivers targeting AI and cloud networks, while Applied Optoelectronics and Coherent Corp. experienced surging data center demand driving sales growth.",
+      "summary": "Surging data center demand driven by AI infrastructure growth is boosting sales for optical networking and component companies including Applied Optoelectronics, Arista Networks, and Coherent. AI infrastructure firms are increasingly betting on light-based optical solutions to solve growing data center capacity problems.",
       "sources": [
         {
-          "title": "D-Link Launches Data Center Switches and Optical Transceivers for AI and Cloud Networks",
-          "source": "PR Newswire",
+          "title": "This AI Infrastructure Company Is Betting on Light to Solve a Growing Data Center Problem",
+          "source": "The Motley Fool",
           "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTUd4dTFMQmZJRHViaWlGS1FFWkdHSmVGUTJ5UVhYUTVmR015eWttTmFRMFBZQkREOFVhVTAteHY2UDJKaXVPTHdvUVJQMkVma3VBTGdsVHl2cU5xblhLSTdTZGRIRnlDVzFIVzAzU1lZNnJuQXlXWjA0YTQzYWtrNHhhbWFjbXl2aWItdmE1aHNEUEQ5ZHdDa1V0b2FvdjhFa2ZHSzFFNTFidTFWSW42UGFZU2Fmd3JIa2VySFo1REd2Qk1KQndlR3dlZUdhM1ZkSGZwUG41SXBwTzg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSTVjN0JSVTN2UEZVRW9hYzk0b1pSRm5Cc2VuVVZ0YWxjNHhMQldicm81TmN0VDljYmkyMTVod0hTdXRmYlFqRUlPM1luaDB3cUtENEZuZzF1Q3lab3ZKallFUmctOUwzajI3dzdPWWpxbTE2S1VUQXY1WmxtSWRmcl9HajYtZXVyZGpoZ1dkeVgydVhxNFFDLUJVTHotT3NNX0JvQzhsMVhXNDQ1ZmwyRHlIaVU0QW85aXRpS1VndTJvQkRRcW9sMWM5X3k?oc=5"
         },
         {
           "title": "Applied Optoelectronics Rides Surging Data Center Sales",
@@ -358,23 +380,85 @@
           "source": "Nasdaq",
           "date": "2026-12-28",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQblF2OVlQUEVvdDUxNmZkbTgxYlNJbWFscDhkWHk3MnBBTUNJLXB6S1dSd0sxVDdlN09lcHJ2bGdJMXJZV2ZnX2dYOGRzanNrOVRFUDFya1N4cTFYWWtXeXBabUZmT3lTd184a1ZocGRSblZFRTJzcHVYYm9XVVNzYVlNc2xOX1dDZWpJM1JGdFhHYXhXMEtn?oc=5"
+        },
+        {
+          "title": "Arista Networks: Ride The Data Center Networking Boom",
+          "source": "Seeking Alpha",
+          "date": "2026-12-26",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQzFLRmxHek9aYnFydnVNY0IxeFFtYVZaM0FxXzI3TERiWmpnMG9mbVJrSUx2VTdIU3N4Nnd1WlNsWS1ZUlV5TGo3VUl4SGt4Yy1CMTJGYVh5MG5DbTFYbVkwdWRrSGMycWRPRkZLSUVGSDB4MktnM2hrWGstUDBuaVp1dW5hLXJzbUh3X3lWU1dSQTdYbmhIZg?oc=5"
         }
       ],
       "companies": [
-        "D-Link",
         "Applied Optoelectronics",
-        "Coherent Corp."
+        "Arista Networks",
+        "Coherent",
+        "Corning",
+        "Cisco",
+        "Ciena",
+        "Lumentum",
+        "Nokia",
+        "Eaton",
+        "NVIDIA",
+        "Marvell"
       ]
     },
     "mega_cap_ai": {
       "name": "Mega-Cap AI Infrastructure",
-      "summary": "Mega-cap firms are dramatically raising AI infrastructure capex toward a projected trillion-and-a-half dollars, triggering record stock declines at Alphabet and sell-offs at Meta and Microsoft as markets worry that rising depreciation will compress earnings and free cash flow, even as Amazon outperforms the Nasdaq-100.",
+      "summary": null,
       "sources": [
         {
-          "title": "Can Alphabet's Free Cash Flow Stay Healthy as AI Capex Climbs?",
+          "title": "Amazon: What I Got Wrong About AI Capex (Rating Upgrade)",
+          "source": "Seeking Alpha",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGtack5hSTlrWTJLTGpPTzZfSXducm94azQzemt4T3NuYWZaMk5mM2ZZV3hwZXcyM3pycllraTJoN3NkVVI2ajlOb0E3Vlh6YjdEb0tWaTU3eHB3N3BiUlhuZXdTYzZJa2dhSnpCWnpHRVhveFNScEp5SFNrLUgyQ2UtcVdZSFk5UnVfZ0pNbjk2UlJxWmpWZm1n?oc=5"
+        },
+        {
+          "title": "Amazon Is the Only Hyperscaler Beating the Nasdaq-100 in 2026. Here\u2019s Why.",
+          "source": "Barchart.com",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaU0tMXZwQXU5WXVrY3JLN1NLRnNQdzhSOGxDb0pjLTdqNW1yWE5teXBQSXhrYmduWWhXc0xfZ3JGWW9SNWxLQTNBbTNyZDd4emI0RVRBR1hKVVhndDZXeWFESldZbXZBZWgySTFZN083aDNkbUJ1Y2tNZHJGZW9zMllCYUo1XzJaUEtod09ZNS1VNnhEZ0JWNE14LWJ5VFJKNGNQOFZUbVdtOG9qS2tWMEc0TFkyZw?oc=5"
+        },
+        {
+          "title": "The Fund Liquidated Following Concerns Over Aggressive Data Center Capex Accounting Microsoft Corporation (MSFT)",
           "source": "Yahoo Finance",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRWQ5YXpzVk5fX2VDSk5ySFVhaUxPUWNLVHU3WXcyQS1KTFlmMzQ1Qklfc0lyNy1aU3RzejJyOTFBMnBmbE5nMGtYcnlfZXBycVlzOWNuOTZZMFZLY2RuTzNJZmxwOUxtd2NvaHFFa1JraHVIZ1ZsZ29EaUxvQVFzMjBjQzduSWpaOS1mRnE3d1Q1RmVZeFhwRy1hQl9aTEpUclFZRWR0RQ?oc=5"
+        },
+        {
+          "title": "Amazon\u2019s Anthropic Stake Is Worth About $535 Billion, More Than Its 2027 Capex. Time to Buy Amazon?",
+          "source": "TIKR.com",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TdDQxYllIRjZ1SlY1aEhlSUR3dFJwV2dsRThVaWxOcExjdTFodkZmcUF5TW1CR1FuMVkzWG03QUNpdkRON0dVZ2g5VE9kbFVyYjFSZ1ZqZzNSYVl4Nms1M2JzYWF5N01qb3I4STVyZDJ5VUU?oc=5"
+        },
+        {
+          "title": "Amazon is the only hyperscaler beating the Nasdaq-100 in 2026 (AIHY)",
+          "source": "Seeking Alpha",
+          "date": "2026-12-30",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMTJha0lkRm9wUEpTQVc1am1ScXJ3X2ZoUkFqOUJFeUxNTktkWXl3UmFld0EzRm95NWNvQXQyZmlNSUNCYVZOM18tNUFXVG1LOVNOaGMtTmhPT2FKdmVGUElNY1U5ZVo0a282LTQ3VVdKVUlUVWFWSndwajBQdzhNNFItVnJPZlVuYTFYZ0t2T09xMDVnM1NIa0VSUlNlanhTWjZLR01fdw?oc=5"
+        },
+        {
+          "title": "Amazon: Low Execution Risk In 2027 (NASDAQ:AMZN)",
+          "source": "Seeking Alpha",
+          "date": "2026-12-30",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oLXZlc3RtcENrMlhPTHpRSHd1eWNfdnN4MXp1Z01CaDVILXJlU1huZU03WnZhcHBXRVhuUXNjSFlNV0dvSU03WGxaMWZSTldob0wwdGI3d1lXdHJHNk5JLXVDMDNRQTlXUmVEUm9SMUN2LWk4NWRxUmk0UmhmdTQ?oc=5"
+        },
+        {
+          "title": "Alphabet shares suffer worst-ever single-day fall, USD 500 billion wiped off market value amid AI spending concerns",
+          "source": "DD News",
+          "date": "2026-12-30",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWWltVEpXSlQ2UUxqLXcyZEJENmRrdG1IeEJ1RlFMdTUyN2cyUnBlQ0w4dkVZTTU2UFZzV3ktUk9VclNzZ3ZLSS1BUlFhM1hzVl9wTWEtZkNoYUdOcUVhNlp5WEM3N2hka3A1VEhGZE4zcVEtVFlya3loVE9zbnBhWkZKTW1HY2pUSlV5ZXVpUElEUGJlRlR1YUh4QlJhaVBVekNVUzV0Z2ZPdUJVQTk1NTN2MHd2U2hkbzkxMEo0clhvcDNxRGRRckxlRjFBN0FUYmJSU1I5NA?oc=5"
+        },
+        {
+          "title": "Will Dividends and Buybacks Keep Microsoft Stock Appealing Amid Capex?",
+          "source": "The Globe and Mail",
           "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUW51N041VFRxMXJncHJKWmZrRDZqc2JkeWl1Q0RvNkNPNUNzcmU2MHRoczlHZ0RfaHZvR3dGWHdCYnIxTDhzekRNUThmV3poeER5Z1dlZkI1VC14dnJHU1R4RVV6ZXBiUEpBWXAxOWNxRllmYmNiRW1FMDU0eHB5LWZLeUNIMGl5SmJ1dk44NkxrdHdBaWwyMQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNUV4c1lSTHI0OS05RmRNUEp6Q0x0YXR0V0ZhbFJHTzZNMFBFVHNId0Q3OExyekJPTDBQRUxVeXA4eWlrblJkcUY3UkNQekN6Uzl5ODB1dVlfYWdZTzJDckhtMkFRUXBkNTBBcWVjUU5kMF90bHRqd3V6d0I2dUZ3Tkcyel8zVUd6NmhFbjM5aTIxaEVaVkNpVTlRSjJKVGNGTlQ2SzY2VjhrTGUxRFBFbXgwUWZORHk1SU5rMFRndDNjZmtfemJSZXllc0dmT3Q2SV9yV1RWSlJfR1Zzak5Mb0phaHM2RHpmQjJUWA?oc=5"
+        },
+        {
+          "title": "Amazon: Wall Street Wants Spending Cuts-I Don't (NASDAQ:AMZN)",
+          "source": "Seeking Alpha",
+          "date": "2026-12-29",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT1hrUVFjbFpCT3pYaFNDTnZmYjZpS0hSOWk2aE5VbWY5RFI0emlDSVpaSGhiMTFHSXV1akZZal96Y3kzNi1jN2xtMzc4N0d1WmN1ZUcyXzNPZVRfTnZPRDk3RjdvamJEcW9Ic0xlelhLYlQxajloanJLZWM3NWZROXNjUUFGRDFtWVlhVkdxQQ?oc=5"
         },
         {
           "title": "Here\u2019s What Happens to Meta and Amazon\u2019s Earnings When Depreciation Catches Up With AI Capex",
@@ -389,76 +473,39 @@
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeGZmSV9RYmx3aGxGM1BkRTdkS1dOLS1VOGgzbmxDSmF5dTVpVExUVkRRTDUxY3NGU3FhVVRJVGwzLVFGdk12TTdfMWUwU253Qkw4TVd5M2gtRTBEM01OUEZfYTNDM2NxdDczanVBaG5JN2hIY3Vub3NnbC1qcE0yUjRR?oc=5"
         },
         {
-          "title": "US markets today: Meta shares fall continues in pre-market session; Facebook parent doubles AI investment opting layoffs",
-          "source": "Livemint",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN29qdzdXUU1QR0ptVnJGcER3cVJQb1N5ZjVZbUJMckx2R2V6RHQtVER3aDRiVktMVXBzM3VaWktVQk9GQXpyUDlsVzRBcURzNWRVUG1hTEV0YkI5VFhUSnFCNkFJUV82ZUQxR2FsWkRKNGxSRlBScGlwUTRXQy1wUmtvU0hKckRZUHhTVF9CZTJ3MUh5QTZuamxka2hpNzJER3ZHd0V2RmtGcWxaSGhUNGFFOEd0UkM5UkN1SkcxMVkta1ptQ0lHM1VnRUwtNXZZbE81aEVfT01qQmduTzI2UnBHV2RaOW1mLXFOWDZXT0w4c3ZsYXAtNE5XclBua1HSAYQCQVVfeXFMTkFwWEJUSmw2dGhuaWY5Q0M3S05zZFlSQnJGSXA3SWtWRjd6ZEY3SkctRE4ta0FXSTlMbVVHaHdVVmx6eU1kSDJ5Z2JldjJqcW0zQkduc3E2dnF2RnpmemIyT1k5bmRHRmNEbFFyM2NZV183Z0hvX09hczhGbERYUTRBWE81NFhaUy1XY3dkd0xKdDdCejNvTU9iZHNWYjI3VDNlYm9IOU9MQmRIeU4yRTQ3ZTUyel9NbThpem84ejVYX0Z5Z2VzVmNIMFhaOGNoN0FqMDlZcktCdlFuLWtJZEdpcUJkM05yalV6MmVZRUFiTmJwdGRqZ2RhWVN0eGlYS2xfMWw?oc=5"
-        },
-        {
           "title": "Opinion: Expect \u201ca Trillion and a Half of Capex Spending Next Year.\u201d Nvidia\u2019s Bears Are Fighting the Budget",
           "source": "TIKR.com",
           "date": "2026-12-29",
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaHd2b3pTWHRDU2xQNHBabVVvM0t1UmJVZ0VtaUJqbTJWMXQwUTlkZEhXNXBqOGVhT1dOZURxQnUxbnc4dldVQ0xTVnFUQ2RHaWlFU2pvaVQyYW9HZVNpaXFWTmRoUVJ4bnlEWlB5Ny1wVkliX0ZrWFdMaExRaDZaZ3htLUlzZ3RZaDFIazIxd1JsWWNvR2d2aVhxQTd3MXRFeVh6SnFLZnMyY2w1RW8yaVJURU5JZ0JCNUZLYnloaWVKa0F2U3JuS3NKY0FaOEdrWjZsallCX18?oc=5"
-        },
-        {
-          "title": "Alphabet shares suffer worst-ever single-day fall, USD 500 billion wiped off market value amid AI spending concerns",
-          "source": "DD News",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWWltVEpXSlQ2UUxqLXcyZEJENmRrdG1IeEJ1RlFMdTUyN2cyUnBlQ0w4dkVZTTU2UFZzV3ktUk9VclNzZ3ZLSS1BUlFhM1hzVl9wTWEtZkNoYUdOcUVhNlp5WEM3N2hka3A1VEhGZE4zcVEtVFlya3loVE9zbnBhWkZKTW1HY2pUSlV5ZXVpUElEUGJlRlR1YUh4QlJhaVBVekNVUzV0Z2ZPdUJVQTk1NTN2MHd2U2hkbzkxMEo0clhvcDNxRGRRckxlRjFBN0FUYmJSU1I5NA?oc=5"
-        },
-        {
-          "title": "Meta Share Price Falls in Pre-Market: AI Spend and Job Cuts",
-          "source": "Univest",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNGFwOEJVS1dUS2YxMUtJbGloaXYtNVNMUmZDdVRJVGJHRS0xaTNPTzU5c1BVMWZiWVdtbzk5RHY5TEo3WjhnQXQ2NGZaOFRUaXZxX1VKaklfTWhkenhyT0Y4V21LeG5Cc1JfVDVYU0FjTnZfdGRVMjB1ZEk1aDNIcUZacnE2cGRqZTFxUWZwZ3dmbG1PYkNTR3hIX3l6c21yUzlrYm1IbHJWUG95LWNn?oc=5"
         }
       ],
-      "companies": [
-        "Alphabet",
-        "Meta",
-        "Amazon",
-        "Microsoft",
-        "Nvidia"
-      ]
+      "companies": []
     },
     "platform_network": {
       "name": "Platform / Network Effect",
-      "summary": "Mastercard said it will not fine merchants for selling ENDS products consistent with FDA guidance; Uber added $250 million as Rivian's R2 takes the lead; and the U.S. Justice Department requested more information on DoorDash's $17 billion Instacart deal, delaying its closure.",
+      "summary": "ServiceNow's stock declined 45% while Shopify's stock rose 14% during 2026, marking a sharp divergence in market performance between the two platform companies.",
       "sources": [
         {
-          "title": "Mastercard Indicates it Will Not Fine Merchants for Selling ENDS Consistent With FDA Guidance",
-          "source": "NACS",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaFR6SDZWMXRxY1dtbUY5UUFWT2p0WjdDakZHMk56WTBrV1F6YklfVUIzTUpzZE9fZEJab1BHOHpEMk1RVnM4MTlvZHdDQ0lDZVhzQlhBcWMyWXQ0VVdrd0ZCN2s2eHh1R1pOTFhlbHdiMGxocTdVVnQyelRJNFlyS2VVdVJIS3FjT0ZzYzd5SnlvU1BibjJsQ2ZqRkhJWVBsTEMzNWN6SW1oRGlqeVZPcE1kY3hLYy1JcEstVHBJcG44dWxmZFc4em9VUVktTFlxMG5mTDgzZEFzU1NJMTVGaDRnSkcxZ0FzMGNiaQ?oc=5"
-        },
-        {
-          "title": "Company File: Rivian\u2019s R2 Takes the Lead as Uber Adds $250 Million",
-          "source": "The EV Report",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JWmYxX28xY2FvRFY5Vk16ZVRSWVhNMEZSSGNzanVuc0kxVkJMT3hQQnhmWUFKR1Q4eERMUkpuMnlFZVJaRkpJZFAzbUNfZ2dNSmJHX0NkNHFLNDBWejFMTmpXeWtoNVdtaW5UN2I5UQ?oc=5"
-        },
-        {
-          "title": "Trump\u2019s Justice Department Wants More on DoorDash\u2019s $17 Billion Instacart Deal. That Delays DoorDash\u2019s Grocery Payoff",
+          "title": "ServiceNow Is Down 45% in 2026 While Shopify Is Up 14%: Which Is the Better Buy?",
           "source": "TIKR.com",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaldjeUtjTGdLaFNRUlBuMW5oN3VKamd1SDByWDkxZTJzS1RRUzhZcVhnMWt3OFdfclo2N0FQWkotTnhsanpBODN2OW91Z0tvbzF2V1FfbThqYTI1Y21nLWxZeVRHazRoa3ZmajJqVG1LM2hUODJLQS16ajJiR205OV9BYTFiUkxfUDJldGJZTUVHb1A5VnpGMEE5TW9lZ0xnWWJaZWZyanVtb0lYTHBoU3l3TlZadUU3RGV3US14Xy00eDVHVjdsR0dCZkg2dkxRak5PdUp3?oc=5"
+          "date": "2026-12-30",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZFZsZ29BdV91MnFSUkgyWG5NN2NZcFBEdWhfU2xUX0FmUXcwdGJpdll6U2R5TWhQWGhVcW13T0tvbkZJTmRwVmZFY3dyem9tZm9PdTFvcnpmbU8zclNqbjZQTU5SS0dFNGRKNFBFdUNWSU96VEd4MXpXZXFfODBwUThLOXJYeXBOUXJkbXlzVzJHZnRNcXpaU0tRNVQzRkZwX0p2NjFjMlEyNkltNXo4SmpSMkpfekR6M1hCYWFRUkJ3Z1VmN19GNUpFandiUVFUXzBveHNBWkhrd2c?oc=5"
         }
       ],
       "companies": [
-        "Mastercard",
-        "Uber",
-        "DoorDash"
+        "ServiceNow",
+        "Shopify"
       ]
     },
     "quality_compounder": {
       "name": "Quality Compounders",
-      "summary": "Costco received $489 million in tariff refunds and cut prices on popular items while reporting a 25.8% EPS jump (13.6% excluding one-time items). Danaher raised its guidance and cash flow outlook, and Paychex shares rose 14.7% over three months.",
+      "summary": "Costco received $490 million in tariff refunds and used them to cut prices on popular products like rib-eye steak and coffee, while its EPS growth of 25.8% dropped to 13.6% excluding those refunds and tax breaks. Danaher raised its guidance, and Costco proposed a new warehouse location in Davenport.",
       "sources": [
         {
-          "title": "Paychex Stock Rises 14.7% in Three Months: How Should Investors Play?",
-          "source": "The Globe and Mail",
+          "title": "Costco proposed near U.S. 27 in Davenport",
+          "source": "WESH",
           "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNa0dyd01kb2pNVzNlenJxZEdyeGdleGtYMmtqLUVmbjZGZGRFNldSRnFMTFRwSkpWamRjQTc1X0VHTnJOVW8zb3VYTGtCTlJqM1d5a2xDN0NTS056RFpZNzM4RU1OUzE4R21xdEZDN25xS0N0SUJMeHc5T1NpZ01xaXJ1Qy0zYmVnREVmclRRWlRadG5iWTZfOUFFOTJGenpXa3RRWlk0T3lMNFBWQTN0Y3dsWHZzVXItUHBZQlZzWm8zVUNMY0xrcW9BT01mbUVMMUNCUVpvS3Bac0c0eWlmSFJGbWpzakE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnNiY0EzWENZQUhnYzlQQnl5SW5WdXRVelU1b21ET0tBODBHSkdhSExqSGpTNEtkYUttNDRaZ3R5YUNsR0RpTk0xNzdIRy1FeUhadWpSZEFwVEdESmJvaUFTclZ6VmtwVGJlVFBaWUVoS01KX1RxWGVDNTBaRUllQW95UlRQS0g4X2hXbUg1TDFCWnl3MXNvTV8yUGhXbmJCaXc?oc=5"
         },
         {
           "title": "Does Danaher (DHR) Look Reasonable After Raised Guidance And Cash Flow?",
@@ -468,9 +515,15 @@
         },
         {
           "title": "Costco drops prices on popular products after receiving tariff refunds: Rib-eye steak, coffee and more",
-          "source": "NBC Boston",
+          "source": "NBC Connecticut",
           "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRThaTjVzbFB3MkhCelRCeXpOcmxaamxyemdXSURTemhXUnZUMUQwQzgxdnptb1FRazhjVjVOVWp0WHRpZVpYREVoTmIzYjV0WmpSdW9jemZNVTZhQWltM1Vic3F5anpVZkdGWWtqSWwxdy1kY3l3WHFaY1UxOENGT3k5UC1Kd0t0ZWJ6dFlfaXBIQ0JTX045LVRUdTJtNHQyUUJHdlltSElad9IBsgFBVV95cUxOeHBLdjU4dWQ3VHdvT3VUSmpoN2xZbUVhRnNMa2VEdlNaMWZuZW5UVzcxcjlLMGFNNjlQQXVWQ0s0VlNLY3VaejJ0aWloMFpOZlhHTnlrWlM1ZTcyRjByZ0szTno1VFhpdExxTFIzd3JTVUNrZTJIZDJSdXRialJJbVAyT0RVTUpmMU92NWc2LUZlNnlNaG1HNEpOakdlN2tIa1JEbkNoYXNMMU9vcWxmUUhB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc0NRcm9MYi1QbGV5cnhzc1YwNUlGRmdyallZVjFDaC10SnJ1T1NIYkllZVhrRGJqY2RlYVdwNG5PS0JhTFd3cHZCQ3pra3FHOWdKQ0lOdEFkdW1yTHNUd182cG0yUkhDTEpkUmhSc3ZwczllQzBJSzUzVEhtZmlrRThxcXRzV09nSG1VSXgweGtqZjd4ZmZlWTlpeXBOMmNvUmY4NWZhVk85bF9KT0pDZNIBuAFBVV95cUxNR3loaDFIV21fVU13NzFJUUpKUVVrYVBuSlFObnNXOEktVEh5cVhOZDJMbEpOcXRqTUJ3UGNxZE9UZllPRHJwYmpXV0FtaVRIaXMyYV8teHJyRVluWWNHbHNwb3hoNTdvVjhZVjF3ZW1SYVZtTE5pREVoLTlwd2t3SlFZS0N3S3JCSGluRVhBalVNWUpzbmZPWTNyYVJDUGlHN3c2MnFpQ29RR3pnMjd5d0IzdG5wZFBZ?oc=5"
+        },
+        {
+          "title": "COST Stock Investors \u2014 And Costco Shoppers \u2014 Get a Surprise From Tariff Refunds",
+          "source": "Webull",
+          "date": "2026-12-28",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOM2dhNGNmR0pNVEdQSVItbU94eXByMFc4MXAtZG14Sm02aDhLU21BU1RDaDZtSTBBcExvc2lhZDROdnhwMGs5YTFfaDdZd2JLTjcydy1zcWg?oc=5"
         },
         {
           "title": "Costco\u2019s EPS Jumped 25.8%. Take Out Tariff Refunds and Tax Breaks, and It\u2019s 13.6%",
@@ -479,34 +532,21 @@
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRVpreDQ1dXgxQ2tEMlVEcGFGdEF2NEg1NW1wQm1WV0JBQXBWWVp2ZXNXbE9YTkJTR05xaXhhN2RYQXp2cjhOUFhqNVpqeVlSS2huR3dreWRQLWsyRFVVc2t5eWZ0WDNqN3I1anpEY0ZTLTZfb19fLXZSU2ZGOUVYSFpabjdPWGxGd08tQkk1dkxaTHpZSXlyV2RzYXRrSWd1UkJR?oc=5"
         },
         {
-          "title": "Costco Cuts Prices After Receiving $489M in Trump Tariff Refunds",
-          "source": "Kiplinger",
-          "date": "2026-12-26",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ3U2YUNjcm93S1duSXlDcmhLS1F1V2lDemF1eUF1Ry1LYTZ6ZW5qZXJoTUtqVXM5bVNlc1ltZXJtVzJPMzF6WC1JVGd4U2xOQUlMU2I5UHNlREg2X1lTQjd1clM4Z1N5NU85Vk9jSmlkeEw4VHRhdDNPbVIzcUd1MXhZSkhRXy1pVjF2ckgyQ1o?oc=5"
+          "title": "Costco (COST) Stock Rises 0.5% as $490 Million Refunds Fund Price Cuts",
+          "source": "JournalArta",
+          "date": "2026-12-28",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNURMUFI1U0ViOHpLWmxFX1ZPRTNWSUFuOExuZWNJRVNJaGJnR3U1RUN2OFlJWDlsR1gxb0NqWHZ1R1J0ZGVuU0FyaklJU2VyQVJkemJiZnByUm5LTTdycmNoS1pDQ0R2eWw5NzliN1lFTlNYWkJYdkxQTXBHLXJSRkljN2o0amFCZkx4ZkN2VU0wVmo2RVRMaVZhSnBlTzdQQkQ1bm5qVUE?oc=5"
         }
       ],
       "companies": [
-        "Costco Wholesale",
-        "Danaher",
-        "Paychex"
+        "Costco",
+        "Danaher"
       ]
     },
     "defensive_income": {
       "name": "Defensive / Dividend Income",
-      "summary": "PepsiCo raised its dividend for the 54th consecutive year while its financial cushion thinned. General Mills appointed Dana McNabb as CEO amid growing questions about dividend strain, and Kimberly-Clark joined the Nasdaq 100.",
+      "summary": "General Mills appointed Dana McNabb as CEO amid growing questions about the sustainability of its dividend. Other headlines offered comparative analyses, income projections, or opinion pieces on consumer staple stocks like Coca-Cola, PepsiCo, Procter & Gamble, and Hershey without reporting new corporate actions.",
       "sources": [
-        {
-          "title": "PepsiCo Has Raised Its Dividend for 54 Straight Years but Its Financial Cushion Is Getting Thinner",
-          "source": "The Globe and Mail",
-          "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOQ2xvQUk1SE1GWmFoVDluM05mZVpvMDhuS1NxWVdVNVZTeVVjSkpyMUdHVHJiVDhBLVdkRFd5R3d1UVNTRTZMTkJCQXo0RHBFWWRBNlJHdjUwVkt1S01KdjZFd3Nud0lnQm5VS3NwbDg0b3lPemRZVzFtSUpuZldjUzc3LVNIOHZ6RUJtQ2dWbjZiSnBYbk1aRFBjaXlnQXphUFZxM2VtRXh2MTFyOGhYVngzWC1PaDRsemFwUVJSVEZDclBxRGtSc2FxOFdpUlB4ZDU3Z25JdDhsUGduMXVPVnhVdFZSQTluRlFQU1EteHJfY0pVSmRrRmhtYllJU05IYTVsdDcyYmRsTVNXd1E?oc=5"
-        },
-        {
-          "title": "General Mills (GIS) Appoints Dana McNabb As CEO As Dividend Questions Grow",
-          "source": "Yahoo Finance",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZlZVdHdNYm1FbEhPRkdyOXJMQ3pPQWExRGoxT3B0TFM2MXpXY2cxNVhqelJtbHZxRU9HaV9hOHZaZGd1ckpYbUMxaXJXRUFHWDZPTmJYZ1QtdkJZaU1WaXJiLUsxUTBEdkdJYTlMX294QzFvdHFQX2E0V2VFZVBIb3pzMl9ZRFhKMnJCVWx0MGEwaTMwbVpqWlJ6M1k?oc=5"
-        },
         {
           "title": "General Mills (GIS) Faces Dividend Strain, Is It Still A Bargain?",
           "source": "Yahoo Finance",
@@ -514,21 +554,50 @@
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPckc3WS1DNXNqZDk2bzQxZVFTWmpKaFkxVUp3d3ZsS0FaVVBNV3BMQ1o5SmdHV1dJRjhrRzFxa0NqV1paMWFTLTNQNFJRb1NPSGtmdkV0aDJNQWdNMUFGOFpsYlZwTjFaa3VXeDFYTTEyd2JTMUJHa1RUVDlqa0I5RUxHRzQ5WFRpU1dCN29hcE8waVM0YkNpY2VZYWcxUQ?oc=5"
         },
         {
-          "title": "Is Kimberly Clark (KMB) A Bargain After Joining The NASDAQ 100?",
+          "title": "General Mills (GIS) Appoints Dana McNabb As CEO As Dividend Questions Grow",
           "source": "Yahoo Finance",
           "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd3d1RzAwMm9UWFVvTFk2VndVSmRiazZzaUs1OHg1eU85UXdTdGlNdXZXTmVEZmxQdlFGTUlUWF80bHFtaW9DS3hlVlEyYlBhdVpzWWpnTEI3bXBMcVVza0M0alF1eGNHMGNndE1ucmdLY25fMjFTcnREWklfVjExX3g5RlFVYWlfV3NJdFlBTERQa1BBOG5qejYzbF9rTFJV?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZlZVdHdNYm1FbEhPRkdyOXJMQ3pPQWExRGoxT3B0TFM2MXpXY2cxNVhqelJtbHZxRU9HaV9hOHZaZGd1ckpYbUMxaXJXRUFHWDZPTmJYZ1QtdkJZaU1WaXJiLUsxUTBEdkdJYTlMX294QzFvdHFQX2E0V2VFZVBIb3pzMl9ZRFhKMnJCVWx0MGEwaTMwbVpqWlJ6M1k?oc=5"
         }
       ],
       "companies": [
-        "PepsiCo",
         "General Mills (GIS)"
       ]
     },
     "healthcare_innovation": {
       "name": "Healthcare Innovation",
-      "summary": "The FDA flagged a high-risk delivery system issue prompting Boston Scientific to remove certain Watchman FLX devices, while Eli Lilly secured approvals in Brazil for weekly insulin and in the U.S. for Inluriyo plus Verzenio for advanced breast cancer, and Japanese clinics began offering Lilly's new obesity pill to Korean patients.",
+      "summary": "Boston Scientific recalled certain Watchman FLX left atrial appendage devices over delivery system risks, following a similar recall by Edwards Lifesciences. Eli Lilly's retatrutide beat Zepbound in a major trial and now awaits FDA action, while Japan approved Lilly's GLP-1 obesity pill spurring cross-border demand, and China cleared Intuitive Surgical's da Vinci SP system.",
       "sources": [
+        {
+          "title": "Boston Scientific follows Edwards Lifesciences in recalling LAA devices over \u201cpotentially high-risk\u201d issue",
+          "source": "Cardiac Rhythm News",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZHJNTjN6NDZfMDlzOUJ3Qk5aM2JqV1FsSUxYYmF1NHZ5ZkxVY2xTTkNaaFdHRDBfMlI0RFFJNUlEZjU0RldUVjhObUFMMnk3SWxYRWNIZlZGU2hkTnFBMXEtZXc4cVRyMU5CXzJlQTdBQWVQZkNiYTYyM2U0YjJIaFI2bHZYUUFhT21yQmF2Mk1QeEdwYWlPVy03Y0ZPNFZ4LTV0S3gwcFI2enZkY2J5UmFOeExFWFdUR3R5Vlc1VUEtMzdKS3B3RVNTTThfOUho?oc=5"
+        },
+        {
+          "title": "Lilly\u2019s \u2018Reta\u2019 Beat Zepbound in a Major Trial. Now Comes the FDA Test.",
+          "source": "Hoosier Enquirer",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMlVEOTdPeGhwM1BvMW5Da28zSGNSa3hsLThFWUhQb29wS3loN0hFVkpSZVQwdV93d3dxTVJjX3BDZmxqQmxULW8xeE1ybnRZX2tCUkh2ZTUwNVRsd3NXVFk1V1k2aVVvOFk5Mk9FQ05IbW1rR3dKZHNtVW51X2NLbVBLSThpS1AtakRjZUhoMmVoTUtwNVJxNlJ0SU9VSDhYT2hDVzVn?oc=5"
+        },
+        {
+          "title": "Doctors fear Japan\u2019s GLP-1 pill approval could fuel Korean weight-loss drug tourism",
+          "source": "Korea Biomedical Review",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NY3M2QmMwQnVVVWNwdGdxM0hPTkhuUG5IQXcxTi1mdHVtMzlvZXJnNlpKLWFteE9obHdieUJpSDk5VGRiZWQ4UTgtRUJSWlN1MldwNDB0U2JqVjVhTkVFSWlYWW81dmtxSUI3YXNn0gFyQVVfeXFMTXIxbVVidnItQ3poa0F6RWNrSUZ0bHp6cWZMMTVwS0NjU29ydHZXdjRZbktaTVdPZUp1aXc0T0ExTUxrUGNXM1lUdmswNmZzRDFUZTVKeUdOWmgwMUxGRU01ZklyVEUtb0lNbW9KRkpYa3NB?oc=5"
+        },
+        {
+          "title": "Eli Lilly introduces $100 Zepbound discount for 2027",
+          "source": "grafa.com",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPelNFQno1RWdoYUpoRFVmMXBhMUw2dlEtLUh1ZVVFeXJLdVlwVkVfQXZKLUNpb3E4OS1Bb2xNV0kyWGtBYnVjM1VUa0JaQlhOa2xZOGVaSFVSSmJzbVRnQW9yT0x4Z0h1Nk1YMG1hNEh3Q08zbFRPTHFWaTJKSnduMzBrM3FBcXA1Q0FKa080S2FJOEhLY09lOHQxcTc2ZzI4R2tuWDZPRlpUQWpRU19yWmx6MmVWRzAzdjRwbVlrZ05FSGJCZE9RZ245cUx6bmlnNFRJUTh1dGFNRFN1NDZWLXlEUHQyb3hMdW41X3RjZw?oc=5"
+        },
+        {
+          "title": "Intuitive Surgical stock: China approves da Vinci SP system",
+          "source": "AD HOC NEWS",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc19KeW91Q2tXUG8tdGxsZUZYMlFhenRwQ3d3Sk84bzJLQV9GSEc2OWtBN2xxYUw5U0VIRW84b1dhZ0Z1RzA3QXZLaTdBR05DUkJGaXZ5dHhma1FkV2ZFeS1NRWpfemJBR3pQRTdRWWpNVjl4OU1lMmhSRThBMXlJZU9Tem1fbURaZEJFQ2dlajZ0RGFkNm9VUnY2MGYxcXlfdjdkVUwyNndFYnQxa3NhMTN6b1A2d183RmRaaDlB?oc=5"
+        },
         {
           "title": "Boston Scientific removes certain Watchman FLX devices due to high-risk issue with delivery systems",
           "source": "Cardiovascular Business",
@@ -540,81 +609,41 @@
           "source": "KED Global",
           "date": "2026-12-30",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wYTBjRkw2c0ZrUFlKcy1TNkFZamotdnlpUHpIb2xEcmI1bHM2SXZoNUUwZW9VTGJ0TXR4YXFQUWNJc0l3dlBnZENQVjUzdUlBazd4VVFGRTRBVl9QM084dHgxeTlYNHpHUDQ1dVRn?oc=5"
-        },
-        {
-          "title": "Eli Lilly and Co. stock: Anvisa approves weekly insulin in Brazil",
-          "source": "AD HOC NEWS",
-          "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVzNaNHQ3VkhDUjFxV0pBQkFlbnhaa2dXZkh5WjZtcnRTOTRfRFVnNWFLd1NLRmdwRnRhVlhZenRGaC1QR3lKZk9ac0wzR3JxRFRTX05JV2JXQ0JJZjlhVGlxTHBYQVNXLUdIdXJ1a29DdUlvZ2VXMWxaRTNUVEJEVlJPTHdOaU84SWd3UlR4OWcwdHNEd1hSQlVPSE9VSk5PMHZzaGt2QnhKUGpTb21HalV4T2ZDTkEySHFINnFqazNnNkhz?oc=5"
-        },
-        {
-          "title": "FDA issues alert on some Boston Scientific Watchman devices (BSX)",
-          "source": "Seeking Alpha",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQkp1S2xsNy1sQ2NBNDdUakE1dU50U0UtTFZuN0NEUDBaU3VoSGhoU1ZJTTNlM3FwLUxlbkVnME9Hc3RsZFVqdmNLc1dRVS1DcHl4ZkpEYjJnODRTSUhzNktuZUppTXRBOXdmeGxXd3pORS1xWU1DTGxubnN5M1FtNVlyNlhELU5Sc3A3dHlTampUZXFqaklyMjNB?oc=5"
-        },
-        {
-          "title": "FDA says Boston Scientific sent removal letter for some Watchman devices",
-          "source": "TipRanks",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSHBjV3ExNFl0S2ltMTRpMXNkUzI2RUtROXA4Szhtb1JQMnJwTFRZNkE0d3RLbXV2SmQzc2Z2MEJlTlRCVjVTMVVDU295X056alNkTVpSRktYMUozTnJLNm1jY3pqczN3UHQ4eW95ZjNOMVNTdXJ4V1NYcWZOWEYwaGlhOEFTR0ZJak9lLUtVU2JjM3hoMkpmRWFpNGQ2SE1TRzVVN3VoWWlIZEhwZWpLZ3VIM3dSbGZHRFA1bDN4MA?oc=5"
-        },
-        {
-          "title": "FDA approves Lilly's Inluriyo plus Verzenio for advanced breast cancer",
-          "source": "scanx.trade",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXNEemd1aU1wcWdpRFM3Y3Zwek5Od0FUaXJyaFlFb3JCNU5Vd3BvUHVacWZvdllOb29GME5jeHA5SWg4VnVGYmZaSU15akZBY05qUTFZeUVJNlNYbVkyM0RtdlQ2ZTJKazJ3cHBZZ3NWWVhtYVpjOHpmbmtaVWExSEVxbzBKUTBOc25CdW9LUm40UkI3dHpoT0w4dW15eXZBczRTZlcyc2I4R0pSdlBvejNwcWpmd0hueTljX2NrQjI?oc=5"
-        },
-        {
-          "title": "Penumbra stock: EU clears Boston Scientific takeover with conditions",
-          "source": "AD HOC NEWS",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWlRPbkwwY0EzNFVoeDhOQkNGLWVRRDNFRkFZa1RVSlhhcUFDWkt0VVlvaVJGdlNQbXhja2FPdzdlRzE3QjJQYXZvdnV6dWlTQTNkejFDSWFlZ1dBSzkwZGtPMFFxVWhSWDltWTlIbXFQLVc1VUZaV0hoQy1jZTNXZ2ZRTVlLV2JwbUhlVGlyNkJ1Y3BJWEQ5M3NYSWVpczBqRk1WVkVKN0tEUi1WZU9HRXdpU2x3T25JaXY4OGFxV3JlQ0lQ?oc=5"
         }
       ],
       "companies": [
         "Boston Scientific",
+        "Edwards Lifesciences",
         "Eli Lilly",
-        "Penumbra"
+        "Intuitive Surgical"
       ]
     },
     "financials": {
       "name": "Financials / Capital Markets",
-      "summary": "Gilt futures trading volume surged by \u00a34.5 billion, while MarketAxess Holdings filed an SEC Form 15-12G to terminate its registration; separately, Intercontinental Exchange completed a major office complex purchase in Cobb County, and Nasdaq halted trading in Megan Holdings Limited.",
+      "summary": "Intercontinental Exchange acquired MarketAxess to accelerate its electronic fixed-income expansion, and Charles Schwab restored access to its Thinkorswim desktop platform.",
       "sources": [
         {
-          "title": "A \u00a34.5 Billion Surge in Gilt Futures Trading Puzzles Market",
-          "source": "Bloomberg.com",
-          "date": "2026-12-24",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSDRfbDIybXZKTFVNRnJJdzZkeWhLaWo1QmJfY1J2Y0xzbi0za1lEb0ZNT3VFekhXUFMzdzJwNXhXNG9Ob0M3NGczU09WbjRfSzFpdzFENDFjYzRubFlBWUJkcGhWX3I3MnZRaUFmSVhBbmdqSVhXLTEtUGlETjctZmpGem8ydzlKSUw2RldqbnlPaFR1WkdIZVEtZ0hONjZYWWU0Wjd3am80eVlYRVE?oc=5"
+          "title": "Intercontinental Exchange (ICE) Accelerates Electronic Fixed-Income Expansion via MarketAxess Acquisition",
+          "source": "Yahoo Finance",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWlVjTi11S25Lc1A1VmxjS2RqTTl0SFBwTENyQ3NnYlZSeVFXWk5uTWJla1FlWlRmLUNmVE9yYUtyc3RCdC0yb0RKbG5BcldWYjkzeGEtYTZkdXczamxpX1VydmprLTE1VW5fbDB3TWRZOHRPSnNCcXlaZW1XNWlFTlRWQU1YSEVhS2JlNW9hV04tVFFsZWt1Q0dyeFpHUVNOazZ6di1qXzRaRWNpM2NNQmItSm0zeE5y?oc=5"
         },
         {
-          "title": "MKTX: SEC Form 15-12G filed by MarketAxess Holdings Inc.",
-          "source": "Quantisnow",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaTZJMnlvY3F1bWJfUGhwTmY0QVVFOVRqTnJrTHJGNjVfeXV4Z2NyblZoXzNZZmZCVF9Oc0NkSjIwQ3ppbWJ6QjI0TkhKWmJHMXV5UFpTQk8tcFBJYlc4QkZnX3p4S2RPZkd2a1FqRGtrVVB1WHU2dm5CQzhWNXVSaHpFRF93dnNRcjlmUmpHLTQxZWdWQkdV?oc=5"
-        },
-        {
-          "title": "Atlanta-based parent of NYSE buys Cobb office complex, completes major deal",
-          "source": "The Atlanta Journal-Constitution",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd3B3bFktMDFjR2VmeHRDamd0UFN2aVdHQ1o5V3JrZmVEM3lwQ2xVdkdKRGVjVGhFOUxadjlhVjVKLU5DakZBc0Jqc3BaV0Zzcl9oSWc3RU9fSFRZT3VjNGFXRk5GS280TGo0REhNOFZ5NmU4ekNiekVMSEc5bzdqNEJ3ZV9HQVIzU2I3VzNrdVlQZHNzVUlXTEgwY2laZWtZaThDLUJpZm5WaUwydHlF?oc=5"
-        },
-        {
-          "title": "Nasdaq Halts Megan Holdings Limited",
-          "source": "Quantisnow",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZE45UzY1Z3BUTzRxTHRpTXlscnl1WjcxYzk4bGNGNS1tdThHY0NERFh2ZU5wUHI4b3lkcUlrdHhLTnZtZHUzYkdvc1BJMjNYX3VpRHFwV3MxN21BNTBWSUdYaUIzajNUeEgwRHZWRENkaFNvbzFFcEowMUpvUnV4dGhwckM?oc=5"
+          "title": "Charles Schwab : Thinkorswim Desktop Access Restored",
+          "source": "www.marketscreener.com",
+          "date": "2026-12-31",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVG05bGZKOTR2ekMxZklDYUM1ZlBaRVlyVy02MnNMd09kWTI2SGRLRV8wNnZIdEtoMnJiTmJEUU9LQjl1ZTlpQ3JUMlRHN19nMFNhM1pCaVJLMThLRG9mN3BzWnhBQjhWUEZ3VzNFcW5vMWpubmRJRXZKVkptNVItLTRMdnNRWUdnaVplZjlIbDY2bG80LVVzRnBVNVJYRGQ0dldsWi13?oc=5"
         }
       ],
       "companies": [
-        "MarketAxess Holdings Inc.",
-        "Megan Holdings Limited"
+        "Intercontinental Exchange",
+        "MarketAxess",
+        "Charles Schwab Corp."
       ]
     },
     "real_estate": {
       "name": "Real Estate / REITs",
-      "summary": "NextDC rejected a takeover proposal from Goodman and Digital Realty, while three shopping center REITs raised their dividends in 2026. Cyberjaya now operates 17 data centers with 13 more in the pipeline, and a new housing purchase ban has been implemented that could affect single-family rental firms.",
+      "summary": "Cyberjaya now operates 17 data centres with 13 more in the pipeline, while NextDC rejected a takeover proposal from Goodman and Digital Realty and demanded a higher price for control.",
       "sources": [
         {
           "title": "Cyberjaya has 17 operational data centres, 13 more in pipeline",
@@ -623,119 +652,29 @@
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaklrR3I4TzlBVWVBWlZyb0FBdmQxdFFLU3VIS3RZYTdhNnQ5YmZXYVctZXpWaVV0U0lydnZIUnNkLXA0dlplczlQbWh1XzFpdUp2aTZLaE95LUd3YzBveWNOY3ZFZjk0VlM2Yl9aeG5pOVJaZHNHR2tTN2hOcDFnOW43U2tHbEoxa1RoSGh0TUEzMHZ6WXRzdnZ5Tm1zU2M?oc=5"
         },
         {
-          "title": "Could the New Housing Purchase Ban Give Invitation Homes a Competitive Edge?",
-          "source": "NewsBreak: Local News & Alerts",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQV1pyQUx6NThvVVQ5Zl9LYmpYS3RnSEFYUGlIcXNLb3lTWmFTOFZTanlfQnR4dWt0THRjbWo1MURESXBEZ0YzVTB6Wks0RVBFbzk4ZGdIRTJtYnBBZjZlRG5JOEVpdElsYmNYWjdpLWstV1hkT2VMNlFRazdva1VVVE1kRmtHZzdqMDNzcEpIUmtTZ0hWTDlGWEVDMkZYZ0V2SDVXT29sMHU5MzJZaEhyS0lLamVuN2wybG1KU3VzdnJJRkZZMWpxX1Zkc05SOWhTV0E?oc=5"
-        },
-        {
           "title": "NextDC Rejects Goodman-Digital Realty Proposal, Demands Premium for Control",
           "source": "Mingtiandi",
           "date": "2026-12-29",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSVY3djVYRC1VdXo2ZDduLWhjT2FyQ3cxVVAxeWNtaER4VmxlNE5TUkhleGpCajRha3FkU1ViRDh0TUJnVHlRTDI2d08zWGpiMnl2dVdGejBGckxuY0YtbWxzVVhOMnFBcS13SjBudzRjVnBWUlplNUptZVUtY2o4MjJMWjJXdVpRVTFHVEVNODE4ZmFzWm9Hc3BYVXNCOWliUzBabzFVY2g?oc=5"
-        },
-        {
-          "title": "These 3 Shopping Center REITs Raised Their Dividends in 2026 and One Has Done It for 59 Straight Years",
-          "source": "The Globe and Mail",
-          "date": "2026-12-24",
-          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNY1RSNUVGUUJ6Q2NzemhqYkFZWFlVVG5uT2VVYld2VGlGRlBGMVFNeEY4c0k0ank3cTlKTWZqVFZoMDBZbmJaTDNRbXluakdVRFBCc01wWnh3RU5ScFptaENVcFlrSGtsNDlwNEYxSGIzYXdraTBWbFBMQVB5elU1TzljajlITlVZMGJwRVVJTnBYSDhXclo1RHRsOUtiQ1NhQXpDU3VvcjdUeHM2OVNDWFktWS14VHNleElWRGdzN29JVXQyQ2Z1QXRLbEZpaUNHS01DbDcya1Q3SDdpZFJrcVg1Ry1DS3BsdnJha2R0dVNBNHk0ZExxWHdyT3BQdzIwbVV1NkVmNkRmM2szYl83UUF5UDU?oc=5"
         }
       ],
       "companies": [
         "NextDC",
         "Goodman",
-        "Digital Realty",
-        "Invitation Homes"
+        "Digital Realty"
       ]
     },
     "consumer_media": {
       "name": "Consumer / Media / Entertainment",
-      "summary": "Skydance secured a deal with Warner Bros amid market skepticism, while the TV landscape shifted toward consolidation and sports rights battles as Netflix struggled and moved toward appointment viewing. Disney+ subscribers reacted negatively to a recent platform change and the service faced holiday backlash, even as it prepared new legacy content like \"Disney's Oswald.\"",
-      "sources": [
-        {
-          "title": "Skydance Wins Warner Bros Deal, Markets Wary",
-          "source": "Briefs Finance",
-          "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeUVQa21IMG5uOWJaLVVINGlTZGhaQ2xQRmlmRUNVdi00T041aEg2bkxVVElFOEpfRmEtYnlnUTZibUVDc081eW1McE8zWnZ6UjQ1UjluV1Jwd0xNZGd3a1hQYTl2R2FGZzMyNnNUS0JLWTV4SlZISmczQnJqSzJBR2xqaw?oc=5"
-        },
-        {
-          "title": "6 Trends That Changed TV in 2026: Consolidation, Sports Rights, Netflix Struggles, and More",
-          "source": "ADWEEK",
-          "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY29OZFVickQweUJRcTBpb1RKbkc2WmhYUV9DZTVtMjQ3MXhkTUpmNzZTUlgtYjg0T3paUEcwRlo4endZeUhsOEUtX3JmbFdDbnFLNm9NdWVzRzdtNnhxalVzX2ljMW93SG40bFlzU1Bjd0JSRGN4SjIydEdONVYtU1V2NVJiMFV2SVFkTGcwOE5pdFU?oc=5"
-        },
-        {
-          "title": "Disney+ Subscribers Are NOT Happy About Recent Change",
-          "source": "Disney Food Blog",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLVJnaGllcTh5THBRTzduSFNqNTlUM0N6NTBabm43RGRhb1pCR0pGdkxTVE9Ea0xrU05GTjJCVVp0ZkVsQWZxS2NsTTVhTmdYT2NXYzdxX20za083ZFlJNllhY1Z0b3JLQWd6bjZqQTR6N25icWhOV1FfX2VwU3V4am5sQjZQT0VYLTJUaE1CMVpGNWVhaEJYeG5DTQ?oc=5"
-        },
-        {
-          "title": "Streaming giant faces holiday backlash: \u2018Isn\u2019t in the Christmas spirit\u2019",
-          "source": "Cleveland.com",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQU1VGSThXWWNlVUlTZklJcExlSEhQclhXZzhDSXdocHNZWGJnQ2FZZThCckRvUzlfNFdCZklnb0IwSG4zRFRTaWd0M1Fmc0dnTXVQOUFxU3Fpcm9tdEQxMldqR0JvVGlSRWRJQ1VBRGRyY2VVRjBPNkZtTVlHZzBnZ2lEd1J3UkJ3b2ZGMGpmRnB5SFdaR3lMTHdNTHN6R2Ric1Z5WEp5MFdoclRlSlBpT0xSLXlyOVlWTDZXdFB1QUNVYjTSAdcBQVVfeXFMUE9LdVJaUzl2bW45Z0pPU3NsVUIySHRCcUtZbUJFNG43ZkZWQ25xSVptYjZIdU9teEpYUUlGdjlLLWJudHZQN2M2VU5vbWJMbC1SaE5ZNHNGc255b24xMHNwdkVOSDZ2VDdfQ0o1c211M21uZHUyUENaLUt2XzgtMm84UEhNQlZqb2FSLVFQc2NfTGtSRG5RMmdFRnhOQVoxQzd1Ukl5OEhSUS1VTDdDME1XUUJraHUxS2J0TTJ5cTUyYkpxWHRkaDdDd21BLTREZ3Z6MWdoQ3c?oc=5"
-        },
-        {
-          "title": "Netflix: The Streaming Race Is Entering Its Appointment TV Era",
-          "source": "Seeking Alpha",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb1ZuUm9kc1hyYlo3LTRJTEpPTmlkREhCcEhuQ1BIeW91TU5mcVlDMUZtbEoxYXFTaHRsS0dXVkJwSFduZnJSWjlua3VMeHRVbzI5ZEhCSUFPamRlNGJUMFk4NHdCajNtN25uUl90Y0RmS2o3Ym1oR0ZkWFRGMjJnSFhSNUphVTg5cEQ5XzBWeTY3QVdNTjJBaWszMVFWNzlTelR5MQ?oc=5"
-        },
-        {
-          "title": "Disney+ Releases Trailer for \u2018Disney\u2019s Oswald,\u2019 Bowing Feb. 17 on Streaming Platform",
-          "source": "Media Play News",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbFVSMHZoM1lFZ2oweHhqMDFjSF9fcWVtQkRmRHBfWHB2OEFUa3phdEFvWkJjNkRHODVPdHZVTDFfS1Zwc2JOc1dhWmh3eGxyV0E0UjdZR1daRjlhbXJaQ3l4UWNodjRnYUFwVzlOVGpEYmMyWTVBcDFPenk1WUFHSHB4ZzlPOTMwVFVrTllFQ1VZT1FFZkZHWkFKVWtlbEdxS0Nnc2pQbVhrdWtlNUJlcU9HV1I?oc=5"
-        }
-      ],
-      "companies": [
-        "Netflix",
-        "Disney",
-        "Spotify"
-      ]
+      "summary": null,
+      "sources": [],
+      "companies": []
     },
     "datacenter_infra": {
       "name": "Data Center Infrastructure",
-      "summary": "Major AI data center construction contracts were awarded in South Korea and Finland, while industry analysis highlighted a shift toward contracts serving as collateral and tripling AI power demand driving focus on power and cooling infrastructure.",
-      "sources": [
-        {
-          "title": "Daewoo E&C Wins 650 Billion Won Data Center Contract in Cheonan, South Korea",
-          "source": "Businesskorea",
-          "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LY1YtSU96LUtGTFRKeG5FclNRQm1IQ01mcEl4MFZfTzV1ekxsSWVOMW5CVnhhVTNxRWJVYk5OalFCb3ZRd04yVmdiQ3l0cV9CcFp0WTdSdFlMa0J4a2NZVzNUNGFJVGJQTWkxSnZhRVZJWjhO?oc=5"
-        },
-        {
-          "title": "YIT Wins EUR290 Million Data Center Contract in Finland",
-          "source": "www.marketscreener.com",
-          "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa1kycGw0RDdSOERCeHlnQlJTeGh3U0tkSFVldjNQb1N0aUZjQVNzeHljc2c3U2NXOHFYLVhMekNTS0w3NEZndHNrXzNLbHF2X0xNSGdHbDNIeXptLUc2bXVDSXNtSHB0VUJqMHo4bFBiTUNZTHl4UDRrbEVRTVl0WU53bk4zYnV4YklLV0xBZGJzaFZSU29MTmVpX1NCQWFrNE5oblpDRGlxcmlQ?oc=5"
-        },
-        {
-          "title": "2026 in 25 Deals: The Year the Contract Became the Collateral",
-          "source": "Global Data Center Hub",
-          "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRnVKTlJTTFpPVmRKX2RFQUh0a2IxVHdwX3E2Q0tJNVEzZEcwamhnZDlQbjhpZml0M0NQR3FPZ1Zwc2s1TXR1am5jbnJrQU9RYUdsMTBEWEdkYlU3MzRSXzNKdTJBbGhmV1dxRWVYMEtaM0tST2NFYkxrdHFaN2drNDBR?oc=5"
-        },
-        {
-          "title": "80-MW-Class AI Data Center to Rise in Cheonan; Daewoo Engineering & Construction Co., Ltd. Wins 650 Billion Won Contract",
-          "source": "\ub9e4\uc77c\uacbd\uc81c",
-          "date": "2026-12-30",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XMzNkN1lHdnlyMVpWVXRQMEFidVphNGpmSzlnS3JrMnRWenpFYmJXTWxoVnJRZTRNZkUybFBWOEpsZVRnWE5zLTh6TXloVzJ3WTQ4ZndB?oc=5"
-        },
-        {
-          "title": "Tripling AI Power Demand Makes Bloom Energy (NYSE: BE), Vertiv (NYSE: VRT), And GE Vernova (NYSE: GEV) Compelling Buys",
-          "source": "Foreign Policy Journal",
-          "date": "2026-12-29",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLVdqV2VOVWtDWlNqTE5lZ2hKSWk4clh2MmhPRTBFZlhCUFc1LWNheVppTVV0NW5zTkVwZV9aSjJtRElvaldWTDE3aU9fbnFiXzdzQ0pIR1FXUmRld2VYTl9wUlEzU1VHazRaMVdkd01KdXo3Qm44cmRoTGF6VmZ4dm0xX3VqVlJvTHp1QUtfWUM1UlFYSmZIS0RjVkc3bjFCalV2dHlfUjNwM1MzSU40LUZabkZ5Um9KV1ZaZWxHR3lQNFZYdDN3SzNOYWkyR045bmVMSGtNLU5waGRNTXk4M0dLOVlNenlick5QTw?oc=5"
-        }
-      ],
-      "companies": [
-        "Daewoo Engineering & Construction",
-        "YIT",
-        "NRG",
-        "Micron"
-      ]
+      "summary": null,
+      "sources": [],
+      "companies": []
     }
   }
 }
