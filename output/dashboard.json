@@ -1,6 +1,6 @@
 {
-  "last_built": "2026-12-31T01:18:52Z",
-  "quotes_updated": "2026-12-31T01:18:13Z",
+  "last_built": "2026-12-31T02:33:28Z",
+  "quotes_updated": "2026-12-31T02:32:34Z",
   "prices_as_of": "2026-12-30T21:00:01Z",
   "prices_due": "2026-12-31T15:15:00Z",
   "health": {
@@ -10,7 +10,7 @@
         "updated_at": "2026-12-30T21:00:01Z",
         "detail": null,
         "status": "ok",
-        "age_hours": 4.3,
+        "age_hours": 5.6,
         "affects": "The market has traded since these prices"
       },
       {
@@ -18,7 +18,7 @@
         "updated_at": "2026-12-30T11:15:28Z",
         "detail": "8/8 tickers",
         "status": "ok",
-        "age_hours": 14.1,
+        "age_hours": 15.3,
         "affects": "Ratings aren't being updated"
       },
       {
@@ -26,12 +26,12 @@
         "updated_at": "2026-12-30T17:11:44Z",
         "detail": null,
         "status": "ok",
-        "age_hours": 8.1,
+        "age_hours": 9.4,
         "affects": "Upcoming earnings dates may be missing"
       },
       {
         "name": "SEC filings",
-        "updated_at": "2026-12-31T01:18:21Z",
+        "updated_at": "2026-12-31T02:32:48Z",
         "detail": null,
         "status": "ok",
         "age_hours": 0.0,
@@ -39,7 +39,7 @@
       },
       {
         "name": "Prices",
-        "updated_at": "2026-12-31T01:18:13Z",
+        "updated_at": "2026-12-31T02:32:34Z",
         "detail": "62/62 have data",
         "status": "ok",
         "age_hours": 0.0,
@@ -47,7 +47,7 @@
       },
       {
         "name": "Company figures",
-        "updated_at": "2026-12-31T01:18:13Z",
+        "updated_at": "2026-12-31T02:32:34Z",
         "detail": "62/62 have data",
         "status": "ok",
         "age_hours": 0.0,
@@ -55,7 +55,7 @@
       },
       {
         "name": "News",
-        "updated_at": "2026-12-31T01:18:29Z",
+        "updated_at": "2026-12-31T02:33:01Z",
         "detail": "62/62 have data",
         "status": "ok",
         "age_hours": 0.0,
@@ -66,7 +66,7 @@
         "updated_at": "2026-12-28T02:04:35Z",
         "detail": "53/63 have data",
         "status": "ok",
-        "age_hours": 71.2,
+        "age_hours": 72.5,
         "affects": "Insider buying won't show on stocks or the radar"
       },
       {
@@ -74,7 +74,7 @@
         "updated_at": "2026-11-15T19:48:08Z",
         "detail": "57/60 have data",
         "status": "ok",
-        "age_hours": 1085.5,
+        "age_hours": 1086.8,
         "affects": "Hedge fund holdings may be out of date"
       },
       {
@@ -82,12 +82,12 @@
         "updated_at": "2026-12-30T17:54:28Z",
         "detail": "16/16 have data",
         "status": "ok",
-        "age_hours": 7.4,
+        "age_hours": 8.7,
         "affects": "The field briefing may be out of date"
       },
       {
         "name": "Movers",
-        "updated_at": "2026-12-31T01:18:49Z",
+        "updated_at": "2026-12-31T02:33:26Z",
         "detail": "0/0 have data",
         "status": "ok",
         "age_hours": 0.0,
@@ -98,7 +98,7 @@
         "updated_at": "2026-12-30T17:54:53Z",
         "detail": "12 found",
         "status": "ok",
-        "age_hours": 7.4,
+        "age_hours": 8.6,
         "affects": "The radar may be out of date"
       },
       {
@@ -106,12 +106,12 @@
         "updated_at": "2026-12-26T17:40:41Z",
         "detail": "430 found",
         "status": "ok",
-        "age_hours": 103.6,
+        "age_hours": 104.9,
         "affects": "New stock ideas may be out of date"
       },
       {
         "name": "Home summary",
-        "updated_at": "2026-12-31T01:18:50Z",
+        "updated_at": "2026-12-31T02:33:27Z",
         "detail": "1 found",
         "status": "ok",
         "age_hours": 0.0,
@@ -119,7 +119,7 @@
       },
       {
         "name": "Summary check",
-        "updated_at": "2026-12-31T01:18:50Z",
+        "updated_at": "2026-12-31T02:33:27Z",
         "detail": "6 found",
         "status": "ok",
         "age_hours": 0.0,
@@ -127,7 +127,7 @@
       },
       {
         "name": "Company events",
-        "updated_at": "2026-12-31T01:18:48Z",
+        "updated_at": "2026-12-31T02:33:26Z",
         "detail": "62 found",
         "status": "ok",
         "age_hours": 0.0,
@@ -138,7 +138,7 @@
         "updated_at": "2026-12-30T03:46:22Z",
         "detail": "62 found",
         "status": "ok",
-        "age_hours": 21.5,
+        "age_hours": 22.8,
         "affects": "Formula prices may be missing or out of date"
       },
       {
@@ -146,7 +146,7 @@
         "updated_at": "2026-12-30T19:45:58Z",
         "detail": "6 sources passed",
         "status": "ok",
-        "age_hours": 5.5,
+        "age_hours": 6.8,
         "affects": "One of the data sources failed its daily test"
       },
       {
@@ -1591,13 +1591,20 @@
           "known": 2
         },
         "events": {
-          "serious": [],
+          "serious": [
+            {
+              "date": "2026-12-04",
+              "source": "Yahoo Finance",
+              "text": "Visa (V) Closes $2.4 Billion Fraud Intelligence Deal To Deepen Risk Services",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX2NYc1ZobVdjZG5QLW9ZOElOenAzcW9YNFZiZzFLWGd4bHVHLVJ4eS1ZdktfMzlDWkt3VVZHX1BVVUVianN3OXEwQ21YU0tGZmV4NmI3SFZsdlByTlZ1WFRBY2h3ck5xeEthQ1MxX1VpNHAzWHoxM0N5TkFGSlZVQ1dSdGJwTUc4T3c?oc=5"
+            }
+          ],
           "newer_results": null
         },
         "category": {
-          "key": "unknown",
-          "label": "Not enough data",
-          "why": "Only 2 of 5 checks have figures"
+          "key": "serious",
+          "label": "Serious news",
+          "why": "Visa (V) Closes $2.4 Billion Fraud Intelligence Deal To Deepen Risk Services (Yahoo Finance, 2026-12-04)"
         },
         "data_ok": true,
         "data_flags": []
@@ -1836,7 +1843,7 @@
         "data_flags": [
           {
             "level": "low",
-            "msg": "Reports in EUR; figures converted to USD at 1.0601. Trailing P/E may mix currencies \u2014 verify against filings"
+            "msg": "Reports in EUR; figures converted to USD at 1.0592. Trailing P/E may mix currencies \u2014 verify against filings"
           }
         ]
       },
@@ -9263,13 +9270,20 @@
             "known": 2
           },
           "events": {
-            "serious": [],
+            "serious": [
+              {
+                "date": "2026-12-04",
+                "source": "Yahoo Finance",
+                "text": "Visa (V) Closes $2.4 Billion Fraud Intelligence Deal To Deepen Risk Services",
+                "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX2NYc1ZobVdjZG5QLW9ZOElOenAzcW9YNFZiZzFLWGd4bHVHLVJ4eS1ZdktfMzlDWkt3VVZHX1BVVUVianN3OXEwQ21YU0tGZmV4NmI3SFZsdlByTlZ1WFRBY2h3ck5xeEthQ1MxX1VpNHAzWHoxM0N5TkFGSlZVQ1dSdGJwTUc4T3c?oc=5"
+              }
+            ],
             "newer_results": null
           },
           "category": {
-            "key": "unknown",
-            "label": "Not enough data",
-            "why": "Only 2 of 5 checks have figures"
+            "key": "serious",
+            "label": "Serious news",
+            "why": "Visa (V) Closes $2.4 Billion Fraud Intelligence Deal To Deepen Risk Services (Yahoo Finance, 2026-12-04)"
           },
           "data_ok": true,
           "data_flags": []
@@ -14118,7 +14132,7 @@
           "data_flags": [
             {
               "level": "low",
-              "msg": "Reports in EUR; figures converted to USD at 1.0601. Trailing P/E may mix currencies \u2014 verify against filings"
+              "msg": "Reports in EUR; figures converted to USD at 1.0592. Trailing P/E may mix currencies \u2014 verify against filings"
             }
           ]
         },
@@ -17810,7 +17824,7 @@
           "data_flags": [
             {
               "level": "low",
-              "msg": "Reports in EUR; figures converted to USD at 1.0601. Trailing P/E may mix currencies \u2014 verify against filings"
+              "msg": "Reports in EUR; figures converted to USD at 1.0592. Trailing P/E may mix currencies \u2014 verify against filings"
             }
           ]
         },
@@ -20060,13 +20074,20 @@
             "known": 2
           },
           "events": {
-            "serious": [],
+            "serious": [
+              {
+                "date": "2026-12-04",
+                "source": "Yahoo Finance",
+                "text": "Visa (V) Closes $2.4 Billion Fraud Intelligence Deal To Deepen Risk Services",
+                "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX2NYc1ZobVdjZG5QLW9ZOElOenAzcW9YNFZiZzFLWGd4bHVHLVJ4eS1ZdktfMzlDWkt3VVZHX1BVVUVianN3OXEwQ21YU0tGZmV4NmI3SFZsdlByTlZ1WFRBY2h3ck5xeEthQ1MxX1VpNHAzWHoxM0N5TkFGSlZVQ1dSdGJwTUc4T3c?oc=5"
+              }
+            ],
             "newer_results": null
           },
           "category": {
-            "key": "unknown",
-            "label": "Not enough data",
-            "why": "Only 2 of 5 checks have figures"
+            "key": "serious",
+            "label": "Serious news",
+            "why": "Visa (V) Closes $2.4 Billion Fraud Intelligence Deal To Deepen Risk Services (Yahoo Finance, 2026-12-04)"
           },
           "data_ok": true,
           "data_flags": []
@@ -24749,7 +24770,7 @@
     }
   },
   "digest": {
-    "generated_at": "2026-12-31T01:18:50Z",
+    "generated_at": "2026-12-31T02:33:27Z",
     "narrative": "Wed Dec 30: the S&P 500 fell 0.9% and the Nasdaq 100 fell 0.8%. Earnings next: STZ Wed Jan 6.",
     "buy_ready": [
       {
@@ -24982,7 +25003,7 @@
     ]
   },
   "analytics": {
-    "generated_at": "2026-12-31T01:18:49Z",
+    "generated_at": "2026-12-31T02:33:26Z",
     "funded": false,
     "total_value": 0.0,
     "total_invested": 0.0,
@@ -25079,7 +25100,7 @@
     "concentration_warnings": []
   },
   "track_record": {
-    "generated_at": "2026-12-31T01:18:49Z",
+    "generated_at": "2026-12-31T02:33:26Z",
     "tracked_since": "2026-04-25",
     "scoreboard": {
       "RESEARCH-WORTHY": {
@@ -33113,7 +33134,7 @@
     }
   },
   "asset_location": {
-    "generated_at": "2026-12-31T01:18:49Z",
+    "generated_at": "2026-12-31T02:33:26Z",
     "rules": {
       "roth": "Highest-growth convictions, REITs, and high-yield payers \u2014 shelter what is taxed hardest.",
       "taxable": "Broad-market index ETFs and anything you may need before 59.5.",
@@ -37299,6 +37320,12 @@
     "ZBH": [
       [
         "2026-12-30",
+        "Zimmer Biomet Holdings, Inc. (ZBH) Stock forecasts",
+        "Yahoo Finance Australia",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUlNINFN0TGVWSS1OTkdzQk12b2NNQno2bXMtRENZR1FPbUg0blZ0T05iWGRBcG55SE1URVFjWGw5bXFCcnVvdmlHNGRDQzRkamRSaS0xeU1LZExGNElVVk4wUnB4dVBSVi16TFRIdV9xQzZMZVptZVpyelFQZjVJenhMMms0YjdkNXJZQQ?oc=5"
+      ],
+      [
+        "2026-12-30",
         "Zimmer Biomet Holdings, Inc. (ZBH) Stock Forecasts",
         "Yahoo Finance",
         "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeVh4NlZBSVVZa2RsYldpM1FYMnVadXp4NXE0R1ExMk5ueUYwd3AzMVd3YzM0T0N4bVNUNDZUalJGMWw0Tld1aXdhbFh6X05URkJnRXlRdlo2RUNSb1o5TnBWbnBaQ09DMFJWLTAxeVp4MlhUX1V4NVF5ZVpaUl85bEFpSVVBMmU3?oc=5"
@@ -37362,12 +37389,6 @@
         "Zimmer Biomet Announces Quarterly Dividend for Fourth Quarter of 2026",
         "PR Newswire",
         "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ2pXejBfNmJxQVBqU1p3SEJGMENfN3hFVVpMZUpTdzR4cWhDWVZyLWpyMUVSN0ltdzRDa0ZxU1Y4cE9lMzFZY21YUkQzQ0I5MUlVaDZrME9vQ3hpcGlRMmFjeVJNTlI2WmtwekdrSUQ0QUVOTEduR0wwQjd6aXY3NTd5VTAzMGh0eDBrdFZWNlY2YnFUZW81XzNiV2V1djhfX1JRWWZ5Yjg3SkNiUElER1gxemlpdHZMNjdNTFdjYW15VGs?oc=5"
-      ],
-      [
-        "2026-12-18",
-        "Zimmer Biomet Announces Quarterly Dividend for Fourth Quarter of 2026",
-        "Yahoo Finance",
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZlNsQlpZZnIxMVBtbDdRMm1GRTdkWHMxMFdQbERrVjFseDNCNW1CbEtGVDVqaVZyekFzdURRczlibUl2dkdFWmJ3cXhhWnVvajh2Zl94UVk3SjBBYkFrdXlpS0ZhU2g2RkJ5cFJ2SU52dFNKNnlOblJYbHdIRXFlLWk5emhWZEcyRnhYaEZ3YWpjRW91NDhTbXc4UEpST0IxT2JqSUV3?oc=5"
       ]
     ],
     "ISRG": [
@@ -37890,6 +37911,12 @@
     ],
     "CMCSA": [
       [
+        "2026-12-31",
+        "Comcast (CMCSA) Stock Could Be A Bargain After A 31% Slide",
+        "Yahoo Finance",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVy03ZnBLMXNkWmZqSXg1aFVySDRWQVRJcHJ5eFhyX2lnU01xclRLSmtFR21aUnpZNUM1VUxCZTg4YTAybTNfVm9GcmpfeUJ5OHNENml1N0Z4VkpFVXVtQUhZQXpyUTdlXzJBaTlTSzF3ZGhZQW1LQTBHUzBOb1RHNThVUDdBNU5pR3N0U191Z28ta1puMmdDYkFkOFo5Wnc?oc=5"
+      ],
+      [
         "2026-12-30",
         "Comcast plans large-scale layoffs across cable, broadband and wireless units",
         "CEO Economy",
@@ -37954,12 +37981,6 @@
         "Comcast Rally Could Be Cut Short as 2026 Winds Down",
         "Yahoo Finance",
         "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX1pKYXJWYWdRVTBBWTlkR0l2MTI1aWNNR2tpN1RtT0hESk5pQkUzVEZfNXVlZDR4eVZ3bDRudlBPMHN4UVU0cXBsSVJ5ZzI3aTh6LVNMMjlNemhjcnNnQUFIQzdBZzNsazdCOFlibjFVLTB3bUctb2oyT08tNm5GdlRlSmNJT3ZJemoxTzJrUVZQVG1qRWQ4QVZn?oc=5"
-      ],
-      [
-        "2026-12-18",
-        "Comcast (CMCSA) Jumps 4.2%, GF Score 72/100",
-        "GuruFocus",
-        "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUUZIRVhJZG9GUW9leGljY3Z4YWpqMmJITG1MdTFGY3hPUEZuQ3Jzc0tSaDFWSW5QVVFvU1ZWWEJjQk5uVl8wdE1vNWxVSHpGNElsYVZ2MVV3R0ZQclFEUXBwOWlTZ1BwbjFMNXNuMThIaE41QUp0aVYxd1hpM3ZVRWln?oc=5"
       ]
     ],
     "LMB": [
@@ -38038,6 +38059,12 @@
     ],
     "EIX": [
       [
+        "2026-12-31",
+        "Edison International stock reaches USD 285 million Eaton Fire settlement",
+        "AD HOC NEWS",
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVWNTNzNoVUxJTmRxdTUwN2gybVFDaXJYQW5FNHZlZE1UeU5MQzF6VXRXNmF1RFZDM2VjN0VqZ0hYbkF4OXltQTZLSVV6RkpHVHN3OUtGZ1YwOXQybHFUQmtjZlVpYzFVaklSdXJqRDMyLUdCM1QxYU52V3ZmUThSX3ZEZnZGa3djT0FNNXdpSGlyMlkzZGRqcmQtY0hiWkRuZDdqSWE4ZEpURmpjS2htS2pmZ1MwSURtQVphblJBSWVPQW5DSjhPazdQQQ?oc=5"
+      ],
+      [
         "2026-12-28",
         "A $400,000 Portfolio in UPS, Altria and Edison International Pays $22,844 a Year in Dividends. Here\u2019s What Happens if One Cuts",
         "TIKR.com",
@@ -38102,12 +38129,6 @@
         "Edison International (EIX) Stock Forecasts",
         "Yahoo! Finance Canada",
         "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU0s4UEsyZjVLaUFORk5GZE45VUVXVUNtNXR3NXVTeUpiWVhPNEJ3TjI5UnVnaFVHYjVVY3lGeU9aczFyYmJGY1FHSXpPQnJxc1RqNGREYTRaelk2Q0dtWDEzWG93Ml9UWG82eldYNWR2OGV6VEIzSGxZMlZndmhlSWltbUFVT0NYZ19hcUhXeG8?oc=5"
-      ],
-      [
-        "2026-12-16",
-        "Edison International (EIX) Stock forecasts",
-        "Yahoo Finance Australia",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTy00UndlMy1HUFgxT2FuU1hqeEhmcFEwcGF4ZVFCc3cwSUpzZjJIdktidDRUSVJwV2dYbnVNeDVOUVN2WjVzQS01bFFoYXJQUXhVaXJKYWVKb0R0RnNiemJrSGwtemw0eFhCa3hZb0FKNnp3NGRncVpTMTNVYzBsLU5QZGYtNUNzendGZUtkaVI?oc=5"
       ]
     ],
     "CBRS": [
@@ -38186,6 +38207,12 @@
     ],
     "CLS": [
       [
+        "2026-12-31",
+        "Celestica (TSX:CLS) Stock Looks Underpriced Relative To Its Earnings Power",
+        "Yahoo Finance",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGtMYm9zQWlsLWFaMTdRZ1VvQzdtc19rUDBNT1ZnWEx6VjQxN2Exc0drLU1JNnpJRm9SQVk3Mkg2OTRxOXJFWXdtZE9GQ2s5OFc1THVoREdrQnN1NjZTeFhBYmpUb05KQTJBTzJpUWJ1THA1Ykw0Q3doX0Vha1A2ZEdHTUt0el9QQzFUazlsYi1vcUZBSHBVVEpn?oc=5"
+      ],
+      [
         "2026-12-29",
         "Celestica Fell 22% Year-to-Date But This Analyst Says 130% Gains Will Materialize, Others Close Behind",
         "The Globe and Mail",
@@ -38250,12 +38277,6 @@
         "9 Big Funds Bought Celestica Last Quarter. It\u2019s Down 44% Since. Time to Buy?",
         "Yahoo Finance",
         "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM1cyajNCUzE5T1FUSDR6WXRwNVkxeDRkd2NqYlhJT3h6NFRMcWJ3MGZsRkVkOHZHa1c0QkVOektLUUQ4MXZvMFM1dnktYVRNQm1GWGZ5WkRiTWIxOVZKZkRSemxBc0ozX1N3QXdnMXFmRW1mcS1nM3VpU2dzeGRiT19KZE1XV0xtT0lVVXdRRmR5YTFveGtTbw?oc=5"
-      ],
-      [
-        "2026-12-16",
-        "Celestica (CLS) Stock Jumps 8% in Tech Rally as Electronics Peers Advance",
-        "GuruFocus",
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNclFNMEdXN01zRHBpeVFXRGl2RHRNSEpqUzd4cUYwcVZJaVp6Z0NEMXhRZHdsVmxlc3BqMGVWVnhaakw0ODJGcG9FczB5WWxfbE5wamFaNjVURlNuRlY4ejB1TFcxOWJXcURmMnl5aUk5UzJyUExtdlNBR1NQZktrN0ctbWVLVUVoaFU2UTJaVmVlMWVJeWVHSUVjZ0kxMUpIdWd6Z0VGYnhDZ1NqT1E?oc=5"
       ]
     ],
     "CRDO": [
@@ -39036,6 +39057,12 @@
         "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQzVhMDB0WUVxX2piek9IbWFiTnlGUzRpN3cxb0ZlRGF6ZHg1Q1cxV2x6SVZmMURNMWhBTXV2UkRyb2NJcFJ1c1ZqeHJhV0VKMmJRbVI4N0RlS0N5dktaZTc5M0k0Q2p2b0FoZmxBY3VBTWotQi05OUxPeFUzSndrX1NQLVpUWnZyOVJmZEFqMl9rVGlZa1g4cXpNNElzX2VnRlNn?oc=5"
       ],
       [
+        "2026-12-29",
+        "Form 4 Invesco QQQ Trust For: 29 December By Investing.com",
+        "Investing.com India",
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX0NGSEZlT3FwcDNTYUtKNV9weGZoYW0yR0VhOEl5SmJmY050MWF5VWpaRHpzNnFjc0JjR0M0SzlUY2hmbzV6TWVEbGRaUjU2SWFzTUtfTFVnT2ZacXJWVTZWZU9wdWNvaEpieVZSSVhjOS14eEg5VnJrNWdQeU1CWlZvc1hvaXBjZWhZS2VPRGhMdXVuRnplSko5M2VYUS1OYjR3?oc=5"
+      ],
+      [
         "2026-12-28",
         "QQQ\u2018s price action last week was pretty encouraging. It printed a hammer candle during Christmas week, which is a\u2026",
         "Longbridge",
@@ -39064,12 +39091,6 @@
         "Invesco QQQ Trust, Series 1 (QQQ) Forecast & Price Prediction 2026\u20132030",
         "CoinCodex",
         "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UY3RESkVlYl8weVZhVTI2b1ZGOWhYdDRQbEM2dWxkTHZsZ01vQ1kyRlRZdFdlS2dpSE12V1FtNFgwR0hKOEtramR5RW5DdHNZX25OdjJUVEdUUnM?oc=5"
-      ],
-      [
-        "2026-12-25",
-        "QQQ vs. QQQM: Which Invesco ETF Is Better for Long-Term Investors?",
-        "TipRanks",
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT19kbWxMNFhiM3JqSi1WMVM0cVA0QXZjaWVSVU4tMkxHaTc3OFRxZGdEUzRuS2NhR0Ffd1VWdkVPdm5ZRC1BTUpPbnBoNVl5V3hoNlFseW14eWJ1MjRGLVgyU3czUjhMNFMweEpNb3UyT1hPSUdSVHRmUl81TGp2NkNGZVluLU9oN2l3dlBWaG5ZX0tUdWR2M3dFQTJlencyVUJv?oc=5"
       ]
     ]
   },
@@ -39078,10 +39099,10 @@
     "needed": 14,
     "day": "2026-12-30",
     "latest": {
-      "runs": 29,
+      "runs": 30,
       "failed_runs": 0,
       "claims": 6,
-      "checked_at": "2026-12-31T01:18:50Z",
+      "checked_at": "2026-12-31T02:33:27Z",
       "failures": []
     }
   },
@@ -39603,17 +39624,30 @@
         {
           "headline": "LITE label changed: Fails checks \u2192 Serious news",
           "detail": "LITE Investors Have Opportunity to Join Lumentum Holdings Inc. Fraud Investigation with SBS Law (Business Wire, 2026-12-24)"
+        },
+        {
+          "headline": "V label changed: Not enough data \u2192 Serious news",
+          "detail": "Visa (V) Closes $2.4 Billion Fraud Intelligence Deal To Deepen Risk Services (Yahoo Finance, 2026-12-04)"
         }
       ]
     }
   },
   "daily_brief": {
-    "generated_at": "2026-12-31T01:18:51Z",
+    "generated_at": "2026-12-31T02:33:28Z",
     "date": "2026-12-31",
     "first_run": false,
-    "items": [],
+    "items": [
+      {
+        "priority": 5,
+        "kind": "verdict_change",
+        "ticker": "V",
+        "headline": "V label changed: Not enough data \u2192 Serious news",
+        "detail": "Visa (V) Closes $2.4 Billion Fraud Intelligence Deal To Deepen Risk Services (Yahoo Finance, 2026-12-04)",
+        "action": null
+      }
+    ],
     "hidden_count": 0,
-    "quiet_day": true
+    "quiet_day": false
   },
   "signals": {
     "pullback_alerts": [
@@ -40324,10 +40358,18 @@
       }
     ],
     "price_movers": [],
-    "movers_updated": "2026-12-31T01:18:49Z",
+    "movers_updated": "2026-12-31T02:33:26Z",
     "target_hits": [],
     "target_approaching": [],
     "news": [
+      {
+        "ticker": "CLS",
+        "verdict": "RESEARCH-WORTHY",
+        "title": "Celestica (TSX:CLS) Stock Looks Underpriced Relative To Its Earnings Power",
+        "publisher": "Yahoo Finance",
+        "date": "2026-12-31",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGtMYm9zQWlsLWFaMTdRZ1VvQzdtc19rUDBNT1ZnWEx6VjQxN2Exc0drLU1JNnpJRm9SQVk3Mkg2OTRxOXJFWXdtZE9GQ2s5OFc1THVoREdrQnN1NjZTeFhBYmpUb05KQTJBTzJpUWJ1THA1Ykw0Q3doX0Vha1A2ZEdHTUt0el9QQzFUazlsYi1vcUZBSHBVVEpn?oc=5"
+      },
       {
         "ticker": "MSFT",
         "verdict": "RESEARCH-WORTHY",
@@ -40719,14 +40761,6 @@
         "publisher": "Yahoo Finance",
         "date": "2026-12-22",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVnJmekcxQ1pDT2pyZEpnQXB3cjFiSl9Yd1VEUVJMRUEyRWxmQ2pBZlgwNk9tWE1uRnJHMS1uUU9DaEpzTzlQaFRGSGJhb1JFOXdZMVMwV3ZDc2tBUzRHNy1SMWQ0RGZucG93ay1vZ3hQd0hSd2xHT0F3eDhsekh3Tm5uTlZhYmJLTnFFUlpSRF9ia0c2V0Rn?oc=5"
-      },
-      {
-        "ticker": "MRVL",
-        "verdict": "RESEARCH-WORTHY",
-        "title": "MRVL Stock In Focus: Marvell Wins NIST Certification For Post-Quantum Security As US Pushes Faster Cyber Upgrade",
-        "publisher": "Yahoo Finance",
-        "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc2dVTFdKbWF0a1BpV0xXLS0wa0VMM3llajJfUzIxbnFFRHk3UTdGT2hxbVVTNkM4SGdQNTV2UWFxaEduZHRybXdSZzVmVUhBR2huZm9qelVDb2YyOW1GOGNuWENrdDJ4Yk1YU05ueDVxbGFLZGFlZmR1UWpFaHBEYk15a3lOUGtOaS12WjN3MGpkbW1MYkJiUg?oc=5"
       }
     ],
     "insider_alerts": [
