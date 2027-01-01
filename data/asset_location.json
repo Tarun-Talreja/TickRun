@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T02:41:05Z",
+  "generated_at": "2027-01-01T11:52:48Z",
   "rules": {
     "roth": "Highest-growth convictions, REITs, and high-yield payers \u2014 shelter what is taxed hardest.",
     "taxable": "Broad-market index ETFs and anything you may need before 59.5.",
     "high_yield_threshold_pct": 3.0
   },
   "counts": {
-    "roth": 60,
+    "roth": 59,
     "taxable": 2
   },
   "roth": [
@@ -99,16 +99,6 @@
       "account": "ROTH",
       "priority": "high",
       "reason": "Highest-conviction growth pick (18% revenue growth) \u2014 the names most likely to compound hardest belong where the gain is never taxed."
-    },
-    {
-      "ticker": "MPC",
-      "name": "Marathon Petroleum Corporation",
-      "theme": "uncategorized",
-      "verdict": "RESEARCH-WORTHY",
-      "div_yield_pct": 1.16,
-      "account": "ROTH",
-      "priority": "high",
-      "reason": "Highest-conviction growth pick (61% revenue growth) \u2014 the names most likely to compound hardest belong where the gain is never taxed."
     },
     {
       "ticker": "MRVL",
@@ -484,7 +474,7 @@
       "ticker": "NBIS",
       "name": "Nebius Group N.V.",
       "theme": "mega_cap_ai",
-      "verdict": "WATCHLIST",
+      "verdict": "RED FLAG",
       "div_yield_pct": null,
       "account": "ROTH",
       "priority": "medium",
