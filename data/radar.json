@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:01:47Z",
+  "generated_at": "2027-01-01T18:27:06Z",
   "universe_as_of": "2026-12-26T17:40:41Z",
   "cards": [
     {
@@ -17,11 +17,6 @@
           "kind": "field_news",
           "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVzBuRVdDVV8xUm1zaW5JQzNuWUJaMUFwalJ2ZXdYZ01idUtxa2JFcFhRcDAtYlJyYVJFRnRDMWw3ekdOOUY3SEp3LXpiajVaUDdpRFBuZVowU0VnbTA4ZGdGTjY3akpYdDl2V1NwcnRGSElaUzJFR3dxZUxTbDc3cWRNbmxxTnRoUEE5ZG5mdXYtZDMxS0JlZ05IQ1BRNWctdXF1X1BXTjQxbU5KRTBsckw2MERjSHdkOFRkNWxVanlIbWNpX2J0czFQSGJfZ2ZkeHRuak1BQ0EzN2M0cTgxUE5tajJOQQ?oc=5",
           "text": "In Edge AI / Specialty Silicon news: One of China\u2019s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect"
-        },
-        {
-          "kind": "field_news",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSTVjN0JSVTN2UEZVRW9hYzk0b1pSRm5Cc2VuVVZ0YWxjNHhMQldicm81TmN0VDljYmkyMTVod0hTdXRmYlFqRUlPM1luaDB3cUtENEZuZzF1Q3lab3ZKallFUmctOUwzajI3dzdPWWpxbTE2S1VUQXY1WmxtSWRmcl9HajYtZXVyZGpoZ1dkeVgydVhxNFFDLUJVTHotT3NNX0JvQzhsMVhXNDQ1ZmwyRHlIaVU0QW85aXRpS1VndTJvQkRRcW9sMWM5X3k?oc=5",
-          "text": "In Networking / Fiber Infrastructure news: This AI Infrastructure Company Is Betting on Light to Solve a Growing Data Center Problem"
         },
         {
           "kind": "fundamentals",
@@ -63,6 +58,34 @@
       "watch_outs": [
         "Possible peak earnings: 3.8x forward earnings can mean profits are expected to fall"
       ]
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation",
+      "sector": "Technology",
+      "price": 466.63,
+      "drawdown_pct": -16.5,
+      "score": 73.0,
+      "new": false,
+      "tracked": true,
+      "rating": "RESEARCH-WORTHY",
+      "reasons": [
+        {
+          "kind": "field_news",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmtOMnRJVnZpV0VpVE1FdDZhSGJtLWtoY0Q0ODhXaVpfdzBmQU16X3A3MUw5TEo2T0VoRTBwZXlvX19kLXcyMFVXUE9yNGpxekRWcG4wOFQzYVJiMHJVWTEtY0JiOVhyeXlhaS1EX1ZaRDhPN1Q4S2tCOTlNT216eVl5WnhBeFpNa2RDOVBhWk1CdElYMWZ6eHZqSFBjN1k?oc=5",
+          "text": "In Power Grid / Electrification news: Microsoft and Chevron Sign 20-Year Power Deal For Texas Data Center"
+        },
+        {
+          "kind": "field_news",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRWQ5YXpzVk5fX2VDSk5ySFVhaUxPUWNLVHU3WXcyQS1KTFlmMzQ1Qklfc0lyNy1aU3RzejJyOTFBMnBmbE5nMGtYcnlfZXBycVlzOWNuOTZZMFZLY2RuTzNJZmxwOUxtd2NvaHFFa1JraHVIZ1ZsZ29EaUxvQVFzMjBjQzduSWpaOS1mRnE3d1Q1RmVZeFhwRy1hQl9aTEpUclFZRWR0RQ?oc=5",
+          "text": "In Mega-Cap AI Infrastructure news: The Fund Liquidated Following Concerns Over Aggressive Data Center Capex Accounting Microsoft Corporation (MSFT)"
+        },
+        {
+          "kind": "fundamentals",
+          "text": "Strong fundamentals: scores 73/100"
+        }
+      ],
+      "watch_outs": []
     },
     {
       "ticker": "MU",
@@ -110,31 +133,6 @@
       ],
       "watch_outs": [
         "Possible peak earnings: 7.4x forward earnings can mean profits are expected to fall"
-      ]
-    },
-    {
-      "ticker": "SNDK",
-      "name": "Sandisk Corporation",
-      "sector": "Technology",
-      "price": 87.46,
-      "drawdown_pct": -70.3,
-      "score": 89.1,
-      "new": false,
-      "tracked": true,
-      "rating": "WATCHLIST",
-      "reasons": [
-        {
-          "kind": "fundamentals",
-          "text": "Strong fundamentals: scores 89/100"
-        },
-        {
-          "kind": "on_sale",
-          "text": "Quality business 70% below its high"
-        }
-      ],
-      "watch_outs": [
-        "Possible peak earnings: revenue up 378% in a quarter may not last",
-        "Down 70% from its high, so find out why first"
       ]
     },
     {
@@ -238,7 +236,7 @@
       "score": 74.0,
       "new": true,
       "tracked": true,
-      "rating": "RESEARCH-WORTHY",
+      "rating": "PASS",
       "reasons": [
         {
           "kind": "fundamentals",
@@ -547,7 +545,7 @@
   "scorecard": {
     "4w": {
       "count": 20,
-      "avg_excess_pct": 2.6
+      "avg_excess_pct": 2.5
     },
     "12w": {
       "count": 0,
