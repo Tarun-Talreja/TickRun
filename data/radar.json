@@ -1,14 +1,14 @@
 {
-  "generated_at": "2027-01-01T18:27:06Z",
-  "universe_as_of": "2026-12-26T17:40:41Z",
+  "generated_at": "2027-01-02T18:26:12Z",
+  "universe_as_of": "2027-01-02T18:24:06Z",
   "cards": [
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
       "sector": "Technology",
-      "price": 141.83,
-      "drawdown_pct": -41.7,
-      "score": 89.5,
+      "price": 134.85,
+      "drawdown_pct": -44.6,
+      "score": 90.0,
       "new": false,
       "tracked": true,
       "rating": "WATCHLIST",
@@ -24,7 +24,7 @@
         },
         {
           "kind": "on_sale",
-          "text": "Quality business 42% below its high"
+          "text": "Quality business 45% below its high"
         }
       ],
       "watch_outs": [
@@ -35,20 +35,20 @@
       "ticker": "TPL",
       "name": "Texas Pacific Land Corporation",
       "sector": "Energy",
-      "price": 279.17,
-      "drawdown_pct": -49.0,
-      "score": 82.5,
+      "price": 275.18,
+      "drawdown_pct": -49.7,
+      "score": 82.7,
       "new": false,
       "tracked": true,
       "rating": "WATCHLIST",
       "reasons": [
         {
           "kind": "fundamentals",
-          "text": "Strong fundamentals: scores 82/100"
+          "text": "Strong fundamentals: scores 83/100"
         },
         {
           "kind": "on_sale",
-          "text": "Quality business 49% below its high"
+          "text": "Quality business 50% below its high"
         },
         {
           "kind": "insider",
@@ -63,9 +63,9 @@
       "ticker": "MSFT",
       "name": "Microsoft Corporation",
       "sector": "Technology",
-      "price": 466.63,
-      "drawdown_pct": -16.5,
-      "score": 73.0,
+      "price": 457.31,
+      "drawdown_pct": -18.2,
+      "score": 73.4,
       "new": false,
       "tracked": true,
       "rating": "RESEARCH-WORTHY",
@@ -88,12 +88,41 @@
       "watch_outs": []
     },
     {
+      "ticker": "VRT",
+      "name": "Vertiv Holdings Co",
+      "sector": "Industrials",
+      "price": 176.13,
+      "drawdown_pct": -53.6,
+      "score": 70.8,
+      "new": false,
+      "tracked": true,
+      "rating": "RESEARCH-WORTHY",
+      "reasons": [
+        {
+          "kind": "field_news",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb2ljYW9ZQmFxOW1CQmZnSnF2R08wM0ZlTWl5YlZTVHN6UHlEVUJUSHJZY3VHN210cWQtVjA5cWZIQzRWUXpxYzRxcm5obEFlOEswd1hLQ0ZNSXVWUXV1RVR2M0NRUDl2TklVZ3lfUU5NVF83ejQwZ29VaHFpQUFmZnVJLTBGMG1Vdm0yanhhbWxwUQ?oc=5",
+          "text": "In Data Center Infrastructure news: Quanta Services' $63.7 Billion Backlog, Explained"
+        },
+        {
+          "kind": "fundamentals",
+          "text": "Strong fundamentals: scores 71/100"
+        },
+        {
+          "kind": "on_sale",
+          "text": "Quality business 54% below its high"
+        }
+      ],
+      "watch_outs": [
+        "Down 54% from its high, so find out why first"
+      ]
+    },
+    {
       "ticker": "MU",
       "name": "Micron Technology, Inc.",
       "sector": "Technology",
-      "price": 760.19,
-      "drawdown_pct": -39.4,
-      "score": 96.1,
+      "price": 680.03,
+      "drawdown_pct": -45.8,
+      "score": 96.5,
       "new": false,
       "tracked": true,
       "rating": "RESEARCH-WORTHY",
@@ -104,7 +133,7 @@
         },
         {
           "kind": "on_sale",
-          "text": "Quality business 39% below its high"
+          "text": "Quality business 46% below its high"
         }
       ],
       "watch_outs": [
@@ -115,12 +144,12 @@
       "ticker": "APA",
       "name": "APA Corporation",
       "sector": "Energy",
-      "price": 41.91,
-      "drawdown_pct": -20.9,
-      "score": 89.8,
+      "price": 42.64,
+      "drawdown_pct": -19.5,
+      "score": 89.7,
       "new": false,
       "tracked": false,
-      "rating": null,
+      "rating": "PASS",
       "reasons": [
         {
           "kind": "fundamentals",
@@ -132,73 +161,51 @@
         }
       ],
       "watch_outs": [
-        "Possible peak earnings: 7.4x forward earnings can mean profits are expected to fall"
+        "Possible peak earnings: 7.5x forward earnings can mean profits are expected to fall"
       ]
     },
     {
       "ticker": "RDDT",
       "name": "Reddit, Inc.",
       "sector": "Communication Services",
-      "price": 115.27,
-      "drawdown_pct": -56.3,
-      "score": 84.4,
+      "price": 104.87,
+      "drawdown_pct": -60.2,
+      "score": 85.9,
       "new": false,
       "tracked": true,
       "rating": "RESEARCH-WORTHY",
       "reasons": [
         {
           "kind": "fundamentals",
-          "text": "Strong fundamentals: scores 84/100"
+          "text": "Strong fundamentals: scores 86/100"
         },
         {
           "kind": "on_sale",
-          "text": "Quality business 56% below its high"
+          "text": "Quality business 60% below its high"
         }
       ],
       "watch_outs": [
-        "Down 56% from its high, so find out why first"
+        "Down 60% from its high, so find out why first"
       ]
     },
     {
       "ticker": "DECK",
       "name": "Deckers Outdoor Corporation",
       "sector": "Consumer Cyclical",
-      "price": 76.37,
-      "drawdown_pct": -37.6,
-      "score": 77.1,
+      "price": 72.54,
+      "drawdown_pct": -40.7,
+      "score": 77.5,
       "new": false,
       "tracked": true,
       "rating": "WATCHLIST",
       "reasons": [
         {
           "kind": "fundamentals",
-          "text": "Strong fundamentals: scores 77/100"
+          "text": "Strong fundamentals: scores 78/100"
         },
         {
           "kind": "on_sale",
-          "text": "Quality business 38% below its high"
-        }
-      ],
-      "watch_outs": []
-    },
-    {
-      "ticker": "APP",
-      "name": "AppLovin Corporation",
-      "sector": "Communication Services",
-      "price": 505.65,
-      "drawdown_pct": -28.3,
-      "score": 74.5,
-      "new": false,
-      "tracked": true,
-      "rating": "WATCHLIST",
-      "reasons": [
-        {
-          "kind": "fundamentals",
-          "text": "Strong fundamentals: scores 74/100"
-        },
-        {
-          "kind": "on_sale",
-          "text": "Quality business 28% below its high"
+          "text": "Quality business 41% below its high"
         }
       ],
       "watch_outs": []
@@ -207,94 +214,89 @@
       "ticker": "PODD",
       "name": "Insulet Corporation",
       "sector": "Healthcare",
-      "price": 143.9,
-      "drawdown_pct": -52.0,
-      "score": 74.4,
+      "price": 139.16,
+      "drawdown_pct": -53.6,
+      "score": 74.8,
       "new": false,
       "tracked": true,
       "rating": "WATCHLIST",
       "reasons": [
         {
           "kind": "fundamentals",
-          "text": "Strong fundamentals: scores 74/100"
+          "text": "Strong fundamentals: scores 75/100"
         },
         {
           "kind": "on_sale",
-          "text": "Quality business 52% below its high"
+          "text": "Quality business 54% below its high"
         }
       ],
       "watch_outs": [
-        "Down 52% from its high, so find out why first"
+        "Down 54% from its high, so find out why first"
       ]
     },
     {
-      "ticker": "MPC",
-      "name": "Marathon Petroleum Corporation",
-      "sector": "Energy",
-      "price": 366.14,
-      "drawdown_pct": -25.9,
-      "score": 74.0,
-      "new": true,
+      "ticker": "APP",
+      "name": "AppLovin Corporation",
+      "sector": "Communication Services",
+      "price": 493.24,
+      "drawdown_pct": -27.4,
+      "score": 74.7,
+      "new": false,
       "tracked": true,
-      "rating": "PASS",
+      "rating": "WATCHLIST",
       "reasons": [
         {
           "kind": "fundamentals",
-          "text": "Strong fundamentals: scores 74/100"
+          "text": "Strong fundamentals: scores 75/100"
         },
         {
           "kind": "on_sale",
-          "text": "Quality business 26% below its high"
-        },
-        {
-          "kind": "new",
-          "text": "New to the radar"
+          "text": "Quality business 27% below its high"
         }
       ],
-      "watch_outs": [
-        "Possible peak earnings: 7.2x forward earnings can mean profits are expected to fall"
-      ]
+      "watch_outs": []
+    },
+    {
+      "ticker": "CVX",
+      "name": "Chevron Corporation",
+      "sector": "Energy",
+      "price": 215.87,
+      "drawdown_pct": -8.7,
+      "score": 73.5,
+      "new": false,
+      "tracked": false,
+      "rating": "WATCHLIST",
+      "reasons": [
+        {
+          "kind": "field_news",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmtOMnRJVnZpV0VpVE1FdDZhSGJtLWtoY0Q0ODhXaVpfdzBmQU16X3A3MUw5TEo2T0VoRTBwZXlvX19kLXcyMFVXUE9yNGpxekRWcG4wOFQzYVJiMHJVWTEtY0JiOVhyeXlhaS1EX1ZaRDhPN1Q4S2tCOTlNT216eVl5WnhBeFpNa2RDOVBhWk1CdElYMWZ6eHZqSFBjN1k?oc=5",
+          "text": "In Power Grid / Electrification news: Microsoft and Chevron Sign 20-Year Power Deal For Texas Data Center"
+        },
+        {
+          "kind": "fundamentals",
+          "text": "Strong fundamentals: scores 74/100"
+        }
+      ],
+      "watch_outs": []
     },
     {
       "ticker": "GOOG",
       "name": "Alphabet Inc.",
       "sector": "Communication Services",
-      "price": 289.2,
-      "drawdown_pct": -28.5,
-      "score": 72.2,
+      "price": 277.68,
+      "drawdown_pct": -31.3,
+      "score": 72.9,
       "new": false,
       "tracked": true,
       "rating": null,
       "reasons": [
         {
           "kind": "fundamentals",
-          "text": "Strong fundamentals: scores 72/100"
+          "text": "Strong fundamentals: scores 73/100"
         },
         {
           "kind": "on_sale",
-          "text": "Quality business 28% below its high"
-        }
-      ],
-      "watch_outs": []
-    },
-    {
-      "ticker": "FIX",
-      "name": "Comfort Systems USA, Inc.",
-      "sector": "Industrials",
-      "price": 1191.33,
-      "drawdown_pct": -42.6,
-      "score": 72.1,
-      "new": false,
-      "tracked": true,
-      "rating": "WATCHLIST",
-      "reasons": [
-        {
-          "kind": "fundamentals",
-          "text": "Strong fundamentals: scores 72/100"
-        },
-        {
-          "kind": "on_sale",
-          "text": "Quality business 43% below its high"
+          "text": "Quality business 31% below its high"
         }
       ],
       "watch_outs": []
@@ -305,9 +307,9 @@
       "ticker": "WDC",
       "name": "Western Digital Corporation",
       "sector": "Technology",
-      "price": 359.77,
-      "drawdown_pct": -55.0,
-      "score": 82.7,
+      "price": 346.05,
+      "drawdown_pct": -56.7,
+      "score": 83.3,
       "new": true,
       "tracked": false,
       "rating": null,
@@ -316,6 +318,130 @@
           "kind": "fundamentals",
           "text": "Strong fundamentals: scores 83/100"
         },
+        {
+          "kind": "on_sale",
+          "text": "Quality business 57% below its high"
+        },
+        {
+          "kind": "new",
+          "text": "New to the radar"
+        }
+      ],
+      "watch_outs": [
+        "Down 57% from its high, so find out why first"
+      ]
+    },
+    {
+      "ticker": "AMAT",
+      "name": "Applied Materials, Inc.",
+      "sector": "Technology",
+      "price": 286.24,
+      "drawdown_pct": -61.3,
+      "score": 78.9,
+      "new": true,
+      "tracked": false,
+      "rating": null,
+      "reasons": [
+        {
+          "kind": "fundamentals",
+          "text": "Strong fundamentals: scores 79/100"
+        },
+        {
+          "kind": "on_sale",
+          "text": "Quality business 61% below its high"
+        },
+        {
+          "kind": "new",
+          "text": "New to the radar"
+        }
+      ],
+      "watch_outs": [
+        "Down 61% from its high, so find out why first"
+      ]
+    },
+    {
+      "ticker": "LRCX",
+      "name": "Lam Research Corporation",
+      "sector": "Technology",
+      "price": 172.29,
+      "drawdown_pct": -60.7,
+      "score": 78.2,
+      "new": true,
+      "tracked": false,
+      "rating": null,
+      "reasons": [
+        {
+          "kind": "fundamentals",
+          "text": "Strong fundamentals: scores 78/100"
+        },
+        {
+          "kind": "on_sale",
+          "text": "Quality business 61% below its high"
+        },
+        {
+          "kind": "new",
+          "text": "New to the radar"
+        }
+      ],
+      "watch_outs": [
+        "Down 61% from its high, so find out why first"
+      ]
+    },
+    {
+      "ticker": "EXE",
+      "name": "Expand Energy Corporation",
+      "sector": "Energy",
+      "price": 82.69,
+      "drawdown_pct": -28.0,
+      "score": 65.0,
+      "new": true,
+      "tracked": false,
+      "rating": null,
+      "reasons": [
+        {
+          "kind": "on_sale",
+          "text": "Quality business 28% below its high"
+        },
+        {
+          "kind": "new",
+          "text": "New to the radar"
+        }
+      ],
+      "watch_outs": []
+    },
+    {
+      "ticker": "EXPE",
+      "name": "Expedia Group, Inc.",
+      "sector": "Consumer Cyclical",
+      "price": 225.03,
+      "drawdown_pct": -34.2,
+      "score": 64.4,
+      "new": true,
+      "tracked": false,
+      "rating": null,
+      "reasons": [
+        {
+          "kind": "on_sale",
+          "text": "Quality business 34% below its high"
+        },
+        {
+          "kind": "new",
+          "text": "New to the radar"
+        }
+      ],
+      "watch_outs": []
+    },
+    {
+      "ticker": "LULU",
+      "name": "lululemon athletica inc.",
+      "sector": "Consumer Cyclical",
+      "price": 98.66,
+      "drawdown_pct": -54.6,
+      "score": 62.1,
+      "new": true,
+      "tracked": false,
+      "rating": null,
+      "reasons": [
         {
           "kind": "on_sale",
           "text": "Quality business 55% below its high"
@@ -330,97 +456,19 @@
       ]
     },
     {
-      "ticker": "AMAT",
-      "name": "Applied Materials, Inc.",
-      "sector": "Technology",
-      "price": 297.52,
-      "drawdown_pct": -59.8,
-      "score": 78.2,
-      "new": true,
-      "tracked": false,
-      "rating": null,
-      "reasons": [
-        {
-          "kind": "fundamentals",
-          "text": "Strong fundamentals: scores 78/100"
-        },
-        {
-          "kind": "on_sale",
-          "text": "Quality business 60% below its high"
-        },
-        {
-          "kind": "new",
-          "text": "New to the radar"
-        }
-      ],
-      "watch_outs": [
-        "Down 60% from its high, so find out why first"
-      ]
-    },
-    {
-      "ticker": "LRCX",
-      "name": "Lam Research Corporation",
-      "sector": "Technology",
-      "price": 179.05,
-      "drawdown_pct": -59.2,
-      "score": 77.5,
-      "new": true,
-      "tracked": false,
-      "rating": null,
-      "reasons": [
-        {
-          "kind": "fundamentals",
-          "text": "Strong fundamentals: scores 78/100"
-        },
-        {
-          "kind": "on_sale",
-          "text": "Quality business 59% below its high"
-        },
-        {
-          "kind": "new",
-          "text": "New to the radar"
-        }
-      ],
-      "watch_outs": [
-        "Down 59% from its high, so find out why first"
-      ]
-    },
-    {
-      "ticker": "EXE",
-      "name": "Expand Energy Corporation",
-      "sector": "Energy",
-      "price": 86.14,
-      "drawdown_pct": -25.0,
-      "score": 64.8,
+      "ticker": "ODFL",
+      "name": "Old Dominion Freight Line, Inc.",
+      "sector": "Industrials",
+      "price": 168.6,
+      "drawdown_pct": -33.1,
+      "score": 62.1,
       "new": true,
       "tracked": false,
       "rating": null,
       "reasons": [
         {
           "kind": "on_sale",
-          "text": "Quality business 25% below its high"
-        },
-        {
-          "kind": "new",
-          "text": "New to the radar"
-        }
-      ],
-      "watch_outs": []
-    },
-    {
-      "ticker": "EXPE",
-      "name": "Expedia Group, Inc.",
-      "sector": "Consumer Cyclical",
-      "price": 235.88,
-      "drawdown_pct": -31.0,
-      "score": 64.1,
-      "new": true,
-      "tracked": false,
-      "rating": null,
-      "reasons": [
-        {
-          "kind": "on_sale",
-          "text": "Quality business 31% below its high"
+          "text": "Quality business 33% below its high"
         },
         {
           "kind": "new",
@@ -433,62 +481,16 @@
       "ticker": "FCX",
       "name": "Freeport-McMoRan Inc.",
       "sector": "Basic Materials",
-      "price": 51.18,
-      "drawdown_pct": -36.2,
-      "score": 62.7,
+      "price": 56.3,
+      "drawdown_pct": -29.8,
+      "score": 62.0,
       "new": true,
       "tracked": false,
       "rating": null,
       "reasons": [
         {
           "kind": "on_sale",
-          "text": "Quality business 36% below its high"
-        },
-        {
-          "kind": "new",
-          "text": "New to the radar"
-        }
-      ],
-      "watch_outs": []
-    },
-    {
-      "ticker": "LULU",
-      "name": "lululemon athletica inc.",
-      "sector": "Consumer Cyclical",
-      "price": 96.18,
-      "drawdown_pct": -55.7,
-      "score": 62.3,
-      "new": true,
-      "tracked": false,
-      "rating": null,
-      "reasons": [
-        {
-          "kind": "on_sale",
-          "text": "Quality business 56% below its high"
-        },
-        {
-          "kind": "new",
-          "text": "New to the radar"
-        }
-      ],
-      "watch_outs": [
-        "Down 56% from its high, so find out why first"
-      ]
-    },
-    {
-      "ticker": "ODFL",
-      "name": "Old Dominion Freight Line, Inc.",
-      "sector": "Industrials",
-      "price": 172.2,
-      "drawdown_pct": -31.7,
-      "score": 61.8,
-      "new": true,
-      "tracked": false,
-      "rating": null,
-      "reasons": [
-        {
-          "kind": "on_sale",
-          "text": "Quality business 32% below its high"
+          "text": "Quality business 30% below its high"
         },
         {
           "kind": "new",
@@ -501,9 +503,9 @@
       "ticker": "LVS",
       "name": "Las Vegas Sands Corp.",
       "sector": "Consumer Cyclical",
-      "price": 36.61,
-      "drawdown_pct": -44.6,
-      "score": 60.5,
+      "price": 35.72,
+      "drawdown_pct": -45.4,
+      "score": 60.7,
       "new": true,
       "tracked": false,
       "rating": null,
@@ -520,19 +522,19 @@
       "watch_outs": []
     },
     {
-      "ticker": "ALGN",
-      "name": "Align Technology, Inc.",
-      "sector": "Healthcare",
-      "price": 147.23,
-      "drawdown_pct": -26.5,
-      "score": 60.0,
+      "ticker": "CMI",
+      "name": "Cummins Inc.",
+      "sector": "Industrials",
+      "price": 443.19,
+      "drawdown_pct": -39.9,
+      "score": 60.5,
       "new": true,
       "tracked": false,
       "rating": null,
       "reasons": [
         {
           "kind": "on_sale",
-          "text": "Quality business 26% below its high"
+          "text": "Quality business 40% below its high"
         },
         {
           "kind": "new",
